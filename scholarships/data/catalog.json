@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-11-28",
+  "reviewed": "2026-11-29",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -16490,6 +16490,48 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-11-28"
       }
+    },
+    {
+      "id": "sipk-professional-technical-scholarship-2026",
+      "name": "SIPK Professional/Technical Scholarship",
+      "org": "Soroptimist International of Pasco-Kennewick",
+      "url": "https://www.sipk.org/scholarships-and-awards",
+      "amount": "Amount not published",
+      "value": null,
+      "status": "open",
+      "deadline": "2026-12-31",
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "gender": "women",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "requirements": "Female applicant accepted into an accredited institution for a CERTIFICATE, LICENSE or two-/four-year degree. Certificate study is a separate accepted route; no two-year program length is required for that route. Preference for residents within 75 miles of Washington’s Tri-Cities, but the FAQ explicitly welcomes applicants farther away without automatic disqualification, allowing otherwise eligible NJ applicants. SIPK members and their immediate family are excluded. Education: no previously completed degree, specific major, prior-degree exclusion or numerical age limit is published in the reviewed instructions. AIM NJ certificate students must document accreditation and acceptance/enrollment; individual eligibility is not guaranteed.",
+      "group": null,
+      "ai": "limited",
+      "kind": "scholarship",
+      "note": "Current application confirms December 31, 2026 for all materials. Submit the online qualifying form, unofficial transcript or acceptance/enrollment proof, and two unrelated academic/professional references. Further documents may be requested. Amount unpublished; paid to the school after March 2027 for tuition/approved school costs, not living expenses. One SIPK award per year; eligible Professional/Technical recipients may reapply. AI may assist brainstorming, organization or grammar; responses must be the applicant’s own work and voice. Remaining application pages were not completed or submitted.",
+      "reviewed": "2026-11-29",
+      "added": "2026-11-29",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "potential",
+      "recurring": true,
+      "monetaryAward": true,
+      "references": [
+        "https://forms.cloud.microsoft/r/MM0FdHdgLT"
+      ],
+      "eligibility": {
+        "citizenship": "No citizenship or immigration-status requirement is published in the reviewed public instructions; confirm any additional application conditions.",
+        "age": "No numerical age limit is published in the reviewed instructions.",
+        "source": "https://forms.cloud.microsoft/r/MM0FdHdgLT"
+      }
     }
   ],
   "resources": [
@@ -18028,6 +18070,16 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-11-28"
       }
+    },
+    {
+      "name": "SIPK — women’s certificate and professional-technical scholarships",
+      "url": "https://www.sipk.org/scholarships-and-awards",
+      "note": "Professional/Technical study explicitly accepts certificates and licenses. Local preference is not an automatic geographic exclusion; applicants beyond 75 miles may apply. Current qualifying form closes December 31, 2026; school payment follows March 2027. Separate Helen Cox award requires junior/senior standing in business/accounting and excludes graduate study. Live Your Dream is a separate, already closed November 15 cycle."
+    },
+    {
+      "name": "CxEnergy — Rising Professionals scholarship and career event",
+      "url": "https://www.cxenergy.com/scholarship/",
+      "note": "2027 conference award provides registration, two hotel nights and eligible coach-flight reimbursement; priority deadline December 4, 2026. Requires current college/university enrollment and at least one year of a built-environment-related bachelor’s program; PhD students excluded. Prior degree alone and AIM certificate enrollment do not satisfy this requirement. Participation, surveys and reimbursement within 30 days are required. Career fair and mentoring access are not guaranteed jobs. Event April 27–30, 2027."
     }
   ],
   "notes": [
