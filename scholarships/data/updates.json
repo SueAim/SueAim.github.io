@@ -1,9 +1,44 @@
 {
-  "lastAttempt": "2026-11-28T20:09:22.272914Z",
+  "lastAttempt": "2026-11-29T01:20:01.371274Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 329,
+  "sourcesChecked": 306,
   "sourcesTotal": 351,
   "changes": [
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-11-29T01:20:01.371274Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
+      "at": "2026-11-29T01:20:01.371274Z"
+    },
+    {
+      "provider": "The Lisa Michelle Memorial Fund",
+      "url": "https://thelmmfund.org/scholarships/how-to-apply/",
+      "at": "2026-11-29T01:20:01.371274Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-11-29T01:20:01.371274Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-11-29T01:20:01.371274Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-11-29T01:20:01.371274Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2026-11-29T01:20:01.371274Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -143,41 +178,6 @@
       "provider": "Envoy preferred A&P-school partnerships",
       "url": "https://www.envoyair.com/2025/12/03/envoy-announces-preferred-airframe-powerplant-school-partnerships/",
       "at": "2026-11-27T21:21:01.231334Z"
-    },
-    {
-      "provider": "American Welding Society Foundation",
-      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
-      "at": "2026-11-27T21:21:01.231334Z"
-    },
-    {
-      "provider": "Women in Flavor & Fragrance Commerce",
-      "url": "https://wffc.org/membership/scholarships/",
-      "at": "2026-11-27T21:21:01.231334Z"
-    },
-    {
-      "provider": "mikeroweWORKS",
-      "url": "https://mikeroweworks.org/scholarship/",
-      "at": "2026-11-27T21:21:01.231334Z"
-    },
-    {
-      "provider": "Mary E. Smith Foundation",
-      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
-      "at": "2026-11-27T21:21:01.231334Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-11-27T21:21:01.231334Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-11-27T13:53:30.891907Z"
-    },
-    {
-      "provider": "American Welding Society Foundation",
-      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
-      "at": "2026-11-27T13:53:30.891907Z"
     }
   ],
   "discovered": [],
@@ -187,6 +187,16 @@
       "provider": "AOPA / CAA · Preferred FBO Employee Scholarship",
       "error": "HTTP 403",
       "httpStatus": 403
+    },
+    {
+      "url": "https://automotivescholarships.com/",
+      "provider": "University of the Aftermarket Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://automotivescholarships.com/scholarships/women-in-auto-care",
+      "provider": "Auto Care Association / Women in Auto Care",
+      "error": "Page too short to verify content"
     },
     {
       "url": "https://awafoundation.org/How_to_Apply",
@@ -225,14 +235,79 @@
       "httpStatus": 429
     },
     {
+      "url": "https://fmfcufoundation.org/awards/",
+      "provider": "Franklin Mint Federal Credit Union Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://greenberetfoundation.org/athena-scholarship-grant/",
+      "provider": "Green Beret Foundation · Athena vocational grant",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://greenberetfoundation.org/csmr-bennie-adkins-scholarship/",
+      "provider": "Green Beret Foundation / Bennie Adkins Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "provider": "Mary E. Smith Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
       "error": "HTTP 429",
       "httpStatus": 429
     },
     {
+      "url": "https://myhspa.org/resources/purdue-university-scholarship/",
+      "provider": "Purdue / HSPA — sterile-processing correspondence scholarships",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://pacim.org/polanie-scholarship/",
+      "provider": "Polish American Cultural Institute of Minnesota",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://rickkadingfoundation.org/scholarship/",
+      "provider": "Rick Kading Trade Foundation · NJ scope confirmation",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://scholarships360.org/scholarships/search/10000-no-essay-scholarship/",
+      "provider": "Scholarships360",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://scholarships360.org/scholarships/search/follow-your-own-path-essay-scholarship/",
+      "provider": "Scholarships360",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://scholarships360.org/scholarships/search/making-waves-scholarship-for-women/",
+      "provider": "Scholarships360",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://scholarships360.org/scholarships/search/the-tia-maria-scholarship/",
+      "provider": "The Tia Maria Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://standardaero.com/aboutus/careers/",
       "provider": "StandardAero careers / technical training",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://techforce.org/students/",
+      "provider": "TechForce Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://thebrierfoundation.org/who-can-apply/",
+      "provider": "The Brier Foundation — women in transportation; confirm functioning application and current intake",
       "error": "Page too short to verify content"
     },
     {
@@ -248,10 +323,20 @@
       "httpStatus": 503
     },
     {
+      "url": "https://vfwauxiliary.org/scholarships/continuing-education/",
+      "provider": "VFW Auxiliary",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://wandaalstonfoundation.org/scholarship",
       "provider": "Wanda Alston Foundation / Tagg emergency education aid",
       "error": "HTTP 404",
       "httpStatus": 404
+    },
+    {
+      "url": "https://wispinc.org/first-time-eligibility/",
+      "provider": "WISP",
+      "error": "Page too short to verify content"
     },
     {
       "url": "https://www.aauw.org/resources/programs/fellowships-grants/career-development-grants/",
@@ -271,6 +356,11 @@
       "httpStatus": 404
     },
     {
+      "url": "https://www.connexfoundation.org/scholarship-opportunities/",
+      "provider": "Connex Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://www.delta.com/us/en/careers/techops-careers",
       "provider": "Delta TechOps / TechU",
       "error": "HTTP 444",
@@ -280,6 +370,11 @@
       "url": "https://www.firsttechfed.com/discover/scholarships",
       "provider": "First Tech | DCU",
       "error": "TimeoutError"
+    },
+    {
+      "url": "https://www.galsfoundation.org/",
+      "provider": "GALS Scholarship Foundation",
+      "error": "Page too short to verify content"
     },
     {
       "url": "https://www.gofoodservice.com/scholarship",
@@ -294,6 +389,21 @@
       "httpStatus": 403
     },
     {
+      "url": "https://www.njelks.org/index.php?Itemid=62&id=43&option=com_content&view=category",
+      "provider": "New Jersey State Elks Association",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://www.njmep.org/about-us/manufacturing-cares/mfg-cares-scholarship/",
+      "provider": "NJMEP Manufacturing Cares · cycle verification",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://www.pizzahutfoundation.org/programs/",
+      "provider": "Pizza Hut Foundation Scholarships — next-cycle announcement",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://www.rolltoroll.org/wise-scholarship",
       "provider": "WISE — women working in roll-to-roll converting",
       "error": "Page too short to verify content"
@@ -306,6 +416,11 @@
     {
       "url": "https://www.vanmeterinc.com/company/community/spark-your-success-scholarship",
       "provider": "Van Meter Inc.",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://www.wwrightfoundation.org/",
+      "provider": "W. Wright Foundation",
       "error": "Page too short to verify content"
     }
   ],
