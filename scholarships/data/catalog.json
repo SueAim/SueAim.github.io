@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-11-29",
+  "reviewed": "2026-11-30",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -16543,6 +16543,84 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-11-29"
       }
+    },
+    {
+      "id": "180-medical-college-scholarship-2027",
+      "name": "180 Medical College Scholarship · 2027",
+      "org": "180 Medical",
+      "url": "https://www.180medical.com/scholarships/",
+      "amount": "$1,000",
+      "value": 1000,
+      "status": "upcoming",
+      "deadline": "2027-06-01",
+      "opens": "2027-01-01",
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "requirements": "U.S. legal resident under a physician’s care for spinal cord injury, spina bifida, transverse myelitis, bladder exstrophy, neurogenic bladder or an ostomy. Other conditions are excluded. Education: accepted FULL-TIME into a TWO-YEAR, FOUR-YEAR or GRADUATE school program for fall of the application year; medical-school students excluded. No previously completed degree or required major is stated. Certificate eligibility is not expressly confirmed. AIM NJ’s 21-month academic program requires confirmation against the formal two-year PROGRAM condition; licensing/exam time does not establish compliance.",
+      "group": "180-medical-scholarships",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "note": "Provider explicitly announces January 1–June 1, 2027 applications; not open yet. Seven $1,000 awards, recipients announced in August. Payee/payment method and complete next-cycle application documents are not yet published. Outside confirmed AIM counts; a past degree does not replace qualifying current/fall enrollment.",
+      "reviewed": "2026-11-30",
+      "added": "2026-11-30",
+      "provider": "company",
+      "relocation": false,
+      "career": "none",
+      "fit": "degree-check",
+      "recurring": true,
+      "monetaryAward": true,
+      "eligibility": {
+        "citizenship": "U.S. legal residence required; no NJ exclusion is published.",
+        "age": "No numerical age limit is published.",
+        "source": "https://www.180medical.com/scholarships/"
+      }
+    },
+    {
+      "id": "180-medical-ron-howell-caregiver-watch",
+      "name": "Ron Howell Caregiver Scholarship · reopening watch",
+      "org": "180 Medical",
+      "url": "https://www.180medical.com/caregiver-scholarship/",
+      "amount": "$1,000",
+      "value": 1000,
+      "status": "closed",
+      "deadline": null,
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "requirements": "PRIMARY UNPAID caregiver for a family member with a chronic condition requiring ongoing in-home care. Occasional help and paid caregivers are excluded. Education: FULL-TIME college student in a TWO-YEAR, FOUR-YEAR or GRADUATE school program in fall of the application year; medical-school and nursing students excluded. No previously completed degree or other required major is published. AIM NJ’s 21-month nondegree certificate requires confirmation against the two-year program condition; a previous degree alone does not satisfy enrollment.",
+      "group": "180-medical-scholarships",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "note": "CLOSED recurring watch. Sponsor publishes annual January 1–June 1 applications and August notification, but this page does not explicitly announce the next-year round, so no future dates are assigned. One $1,000 award; payment destination and current application documents unpublished. Returning adult students expressly welcomed. Confirm residency and additional application terms when the form reopens. Outside confirmed AIM counts.",
+      "reviewed": "2026-11-30",
+      "added": "2026-11-30",
+      "provider": "company",
+      "relocation": false,
+      "career": "none",
+      "fit": "degree-check",
+      "recurring": true,
+      "monetaryAward": true,
+      "eligibility": {
+        "citizenship": "Current caregiver overview does not publish an explicit citizenship/residency rule; confirm next application. No state exclusion is stated.",
+        "age": "No numerical age limit is published; returning adult students are welcomed.",
+        "source": "https://www.180medical.com/caregiver-scholarship/"
+      }
     }
   ],
   "resources": [
@@ -18113,6 +18191,16 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-11-29"
       }
+    },
+    {
+      "name": "180 Medical — college and caregiver scholarship conditions",
+      "url": "https://www.180medical.com/scholarships/",
+      "note": "College scholarship announces January 1–June 1, 2027; separate caregiver award remains closed with an annual schedule. Both require full-time two-/four-year or graduate programs. AIM’s 21-month certificate acceptance needs provider confirmation; no associate degree or 24-month duration is assumed. Award amounts are $1,000; payment destination unpublished."
+    },
+    {
+      "name": "Foster’s Outriders — trade-school scholarship source",
+      "url": "https://fostersoutriders.com/project/scholarships-for-the-trades/",
+      "note": "Official page expands eligible schools to any U.S. trade school, welcomes career changers and states no age/education prerequisites. Need-based awards average $2,000–$5,000, not a guaranteed range. Sponsor currently lists June 30/October 30 deadlines, differing from some school summaries. Current AwardSpring cycle, applicant geographic terms, AIM acceptance and payment route need verification; not a confirmed open NJ listing."
     }
   ],
   "notes": [
