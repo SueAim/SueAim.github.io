@@ -1,9 +1,94 @@
 {
-  "lastAttempt": "2026-12-01T02:13:13.089959Z",
+  "lastAttempt": "2026-12-01T13:12:18.570694Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 329,
-  "sourcesTotal": 356,
+  "sourcesChecked": 332,
+  "sourcesTotal": 358,
   "changes": [
+    {
+      "provider": "Travers Tool · metalworking tools scholarships",
+      "url": "https://www.travers.com/scholarship",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "National Military Family Association",
+      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "Disabled American Veterans",
+      "url": "https://www.dav.org/get-involved/volunteer/dav-scholarships/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "Broomfield Aviation Scholarship Fund · 2027 watch",
+      "url": "https://www.broomfieldfoundation.org/grants-scholarships/scholarships/spartan-scholarship",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "ASME Foundation",
+      "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships/community-college-2-year-associates",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "ASME — engineering and technical-degree scholarship applications",
+      "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "Wings Over America Scholarship Foundation",
+      "url": "https://woasf.org/scholarships",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "The Lisa Michelle Memorial Fund",
+      "url": "https://thelmmfund.org/scholarships/how-to-apply/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "mikeroweWORKS",
+      "url": "https://mikeroweworks.org/scholarship/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "North American Trainer Association",
+      "url": "https://flynata.org/content.aspx?club_id=812035&module_id=286552&page_id=22",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "flyExclusive current roles",
+      "url": "https://flyexclusive.com/job-openings",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "Elliott Aviation careers",
+      "url": "https://elliottaviation.com/about-us/careers/",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -93,91 +178,6 @@
       "provider": "Green Beret Foundation · Athena vocational grant",
       "url": "https://greenberetfoundation.org/athena-scholarship-grant/",
       "at": "2026-12-01T02:13:13.089959Z"
-    },
-    {
-      "provider": "Folds of Honor",
-      "url": "https://foldsofhonor.org/scholarships/first-responder-scholarships/",
-      "at": "2026-12-01T02:13:13.089959Z"
-    },
-    {
-      "provider": "Folds of Honor",
-      "url": "https://foldsofhonor.org/scholarships/",
-      "at": "2026-12-01T02:13:13.089959Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-01T02:13:13.089959Z"
-    },
-    {
-      "provider": "C&L Aviation careers",
-      "url": "https://careers.cla.aero/",
-      "at": "2026-12-01T02:13:13.089959Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-01T02:13:13.089959Z"
-    },
-    {
-      "provider": "Beauty Changes Lives / Borboleta",
-      "url": "https://beautychangeslives.org/offer/borboleta-pro-path-esthetics-scholarship/",
-      "at": "2026-12-01T02:13:13.089959Z"
-    },
-    {
-      "provider": "PDS Health Foundation",
-      "url": "https://apply.mykaleidoscope.com/program/pdsdrghazal2027cycle1",
-      "at": "2026-12-01T02:13:13.089959Z"
-    },
-    {
-      "provider": "Travers Tool · metalworking tools scholarships",
-      "url": "https://www.travers.com/scholarship",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "NSHSS Foundation",
-      "url": "https://www.nshss.org/scholarships/s/nshss-foundation-makers-and-builders-award/",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "North Atlantic States Regional Council of Carpenters",
-      "url": "https://www.nasrcc.org/scholarship/",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "Family Resource Network NJ disability scholarships",
-      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "American Welding Society Foundation",
-      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "AWS Foundation · welding education awards",
-      "url": "https://www.aws.org/career-resources/students/scholarships/",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "Women in Flavor & Fragrance Commerce",
-      "url": "https://wffc.org/membership/scholarships/",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "The Lisa Michelle Memorial Fund",
-      "url": "https://thelmmfund.org/scholarships/how-to-apply/",
-      "at": "2026-11-30T13:48:08.133932Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-11-30T13:48:08.133932Z"
     }
   ],
   "discovered": [],
@@ -225,20 +225,15 @@
       "httpStatus": 429
     },
     {
-      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
-      "provider": "Mary E. Smith Foundation",
-      "error": "URLError"
-    },
-    {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
       "error": "HTTP 429",
       "httpStatus": 429
     },
     {
-      "url": "https://pacim.org/polanie-scholarship/",
-      "provider": "Polish American Cultural Institute of Minnesota",
-      "error": "URLError"
+      "url": "https://pbacharities.wufoo.com/forms/mec6ftc0h09vox/",
+      "provider": "Professional Beauty Association / Moroccanoil",
+      "error": "Page too short to verify content"
     },
     {
       "url": "https://standardaero.com/aboutus/careers/",
@@ -250,6 +245,12 @@
       "provider": "Women’s Industry Network · collision repair scholarship",
       "error": "HTTP 403",
       "httpStatus": 403
+    },
+    {
+      "url": "https://us-envoyair.icims.com/jobs/13086/college-intern---aircraft-maintenance/job?in_iframe=1",
+      "provider": "Envoy Air",
+      "error": "HTTP 410",
+      "httpStatus": 410
     },
     {
       "url": "https://usjcisenate.org/scholarship-program",
@@ -281,11 +282,6 @@
       "httpStatus": 404
     },
     {
-      "url": "https://www.connexfoundation.org/scholarship-opportunities/",
-      "provider": "Connex Foundation",
-      "error": "URLError"
-    },
-    {
       "url": "https://www.delta.com/us/en/careers/techops-careers",
       "provider": "Delta TechOps / TechU",
       "error": "HTTP 444",
@@ -297,8 +293,8 @@
       "error": "TimeoutError"
     },
     {
-      "url": "https://www.galsfoundation.org/",
-      "provider": "GALS Scholarship Foundation",
+      "url": "https://www.fra.org/fra/Web/Events_and_Programs/Fra_Education_Foundation_Scholarships/Web/Content/FRA_Education_Foundation.aspx",
+      "provider": "Fleet Reserve Association Education Foundation",
       "error": "URLError"
     },
     {
@@ -329,19 +325,34 @@
       "error": "Page too short to verify content"
     },
     {
-      "url": "https://www.wwrightfoundation.org/",
-      "provider": "W. Wright Foundation",
-      "error": "URLError"
+      "url": "https://www.womeninhvacr.org/scholarships",
+      "provider": "Women in HVACR",
+      "error": "HTTP 400",
+      "httpStatus": 400
     }
   ],
   "maintenance": {
-    "visibleRecords": 306,
-    "hiddenExpired": 8,
-    "hiddenMissing": 1,
+    "visibleRecords": 305,
+    "hiddenExpired": 9,
+    "hiddenMissing": 2,
     "restoredThisRun": 0,
     "timezone": "America/New_York"
   },
   "lifecycle": [
+    {
+      "id": "heatspring-women-in-the-trades-nabcep-2027",
+      "name": "Women in the Trades NABCEP Scholarship",
+      "action": "hidden",
+      "reason": "expired",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
+    {
+      "id": "envoy-air-maintenance-operations-intern-13086",
+      "name": "Aircraft Maintenance Operations Internship · degree enrollment",
+      "action": "hidden",
+      "reason": "source-missing",
+      "at": "2026-12-01T13:12:18.570694Z"
+    },
     {
       "id": null,
       "name": "Wanda Alston Foundation / Tagg emergency education aid",
