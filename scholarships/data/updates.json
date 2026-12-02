@@ -1,9 +1,79 @@
 {
-  "lastAttempt": "2026-12-02T10:57:02.885794Z",
+  "lastAttempt": "2026-12-02T13:44:25.768867Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 333,
-  "sourcesTotal": 358,
+  "sourcesChecked": 335,
+  "sourcesTotal": 360,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "IBEW Local 351 · South Jersey electrical apprenticeship intake",
+      "url": "https://www.ibew351.org/training.aspx?pID=7844&zone=training",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/welder-training-scholarship/",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "The Lisa Michelle Memorial Fund",
+      "url": "https://thelmmfund.org/scholarships/how-to-apply/",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "Nucor",
+      "url": "https://nucor.com/careers/",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "flyExclusive current roles",
+      "url": "https://flyexclusive.com/job-openings",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-02T13:44:25.768867Z"
+    },
     {
       "provider": "ShareMyToolbox",
       "url": "https://www.sharemytoolbox.com/scholarship/",
@@ -107,76 +177,6 @@
     {
       "provider": "The Lisa Michelle Memorial Fund",
       "url": "https://thelmmfund.org/scholarships/how-to-apply/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "ARA Foundation · rental-industry trade scholarship source",
-      "url": "https://thearafoundation.org/scholarships/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Stateline Community Foundation — out-of-area scholarship routes",
-      "url": "https://statelinecf.org/scholarships-info/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Stateline Community Foundation",
-      "url": "https://statelinecf.org/scholarship/noah-morris-memorial-scholarship/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Stateline Community Foundation",
-      "url": "https://statelinecf.org/scholarship/michael-g-finnegan-scholarship/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Stateline Community Foundation",
-      "url": "https://statelinecf.org/scholarship/fairbanks-morse-defense-dependent-scholarship/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Scholarships360",
-      "url": "https://scholarships360.org/scholarships/search/making-waves-scholarship-for-women/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Scholarships360",
-      "url": "https://scholarships360.org/scholarships/search/10000-no-essay-scholarship/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "JAN-PRO / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/yourfamilyfirst/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/veteranscholarship/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Sempra / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/sempra/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Modern Woodmen of America / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/modernwoodmenhs/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Modern Woodmen of America / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/modernwoodmen21/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Milliman / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/milliman-opportunity-us/",
-      "at": "2026-12-02T10:57:02.885794Z"
-    },
-    {
-      "provider": "Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/essentialvisionaries/",
       "at": "2026-12-02T10:57:02.885794Z"
     }
   ],
@@ -295,7 +295,8 @@
     {
       "url": "https://www.fra.org/fra/Web/Events_and_Programs/Fra_Education_Foundation_Scholarships/Web/Content/FRA_Education_Foundation.aspx",
       "provider": "Fleet Reserve Association Education Foundation",
-      "error": "URLError"
+      "error": "HTTP 500",
+      "httpStatus": 500
     },
     {
       "url": "https://www.gofoodservice.com/scholarship",
@@ -326,7 +327,7 @@
     }
   ],
   "maintenance": {
-    "visibleRecords": 305,
+    "visibleRecords": 306,
     "hiddenExpired": 9,
     "hiddenMissing": 2,
     "restoredThisRun": 0,
