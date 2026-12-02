@@ -78,7 +78,11 @@ assert(filter({status:"active",benefit:"money"}).some(r=>r.id==="atec-rardon-stu
 assert(filter({status:"active"}).some(r=>r.id==="aopa-maintenance-scholarship-portal"));
 
 assert(filter({status:"active",fit:"aim-nj",stage:"student"}).some(r=>r.id==="nj-foster-care-scholars-etv"));
-assert(!filter({status:"available"}).some(r=>r.id==="nj-foster-care-scholars-etv"),"December opening must not be called open now");
+const njfc=c.records.find(r=>r.id==="nj-foster-care-scholars-etv");
+assert.equal(L.status({...njfc,status:'upcoming',deadline:null},day),'upcoming','A future December announcement remains upcoming before opening');
+assert.equal(L.status({...njfc,status:'upcoming',deadline:null},'2026-12-02'),'verify','A date alone must not verify a December reopening');
+assert.equal(L.status(njfc,'2026-12-02'),'open','Current provider-confirmed Spring application is open');
+assert(L.matches(njfc,{...base,status:'available',fit:'aim-nj'},'2026-12-02'),'Verified Spring ETV route is discoverable for conditional NJ applicants');
 assert(!filter({age:"26"}).some(r=>r.id==="nj-foster-care-scholars-etv"));
 
 // Exercise the full filter matrix and visitor event flows on every maintenance run.

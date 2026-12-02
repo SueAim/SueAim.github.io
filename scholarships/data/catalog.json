@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-01",
+  "reviewed": "2026-12-02",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -5084,8 +5084,8 @@
       ],
       "amount": "Up to $5,000 per academic year",
       "value": 5000,
-      "status": "upcoming",
-      "deadline": null,
+      "status": "open",
+      "deadline": "2027-02-01",
       "opens": null,
       "opensMonth": "2026-12",
       "geo": "state",
@@ -5103,12 +5103,12 @@
       "minAge": 16,
       "maxAge": 25,
       "stage": "student",
-      "requirements": "Ages 16–25 with qualifying NJ child-welfare, foster-care, adoption or kinship history. Diploma/GED, FAFSA or accepted NJ alternative, and admission to a Title IV-eligible degree or certificate program.",
+      "requirements": "Ages 16–25 with qualifying NJ CP&P foster-care, adoption or kinship placement history. Diploma/GED (high-school seniors may apply contingent on graduation), FAFSA or accepted NJ alternative, and acceptance/enrollment at a U.S. Title IV-eligible institution. Education: eligible degree or certificate study; no particular major or completed college degree is required in published general criteria. Confirm any prior-degree condition and individual AIM NJ campus/program eligibility. ETV and public-school-only tuition-waiver routes have different case-history rules.",
       "group": "njfc",
       "ai": "unknown",
       "kind": "scholarship",
-      "note": "Spring 2026–27 application is announced for December 2026; the fall round is closed. Federal ETV support can cover eligible private/career schools, with tuition first and other educational supports by approval. Confirm your AIM campus/program and case history with embrella. The separate NJ public-school tuition waiver does not pay tuition at private AIM. Exact spring dates must be checked when the form opens.",
-      "reviewed": "2026-10-28",
+      "note": "The 2026–27 new-student form is live; complete Spring applications and documents are due February 1, 2027. This form is only for new applicants, not previously approved scholars. It requires enrollment proof, financial-aid documents, waivers and email verification. Some declarations still refer to 2025–26 despite the 2026–27 heading; confirm that wording with embrella before signing. ETV may support private/career schools: tuition is paid to school first, with other educational supports individually approved. The separate public-NJ-school tuition waiver does not pay private AIM tuition.",
+      "reviewed": "2026-12-02",
       "added": "2026-10-28",
       "addedAt": "2026-10-28T16:37:17.584Z",
       "provider": "association",
@@ -5116,7 +5116,7 @@
       "career": "none",
       "fit": "potential",
       "recurring": true,
-      "recurrenceNote": "Academic-year program; current provider announces the spring application for December. Funding route and individual eligibility require review.",
+      "recurrenceNote": "Academic-year program; new and returning applicants use separate forms. Current Spring application is live.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-02T10:57:02.885794Z",
@@ -13593,7 +13593,7 @@
       "url": "https://www.firsttechfed.com/discover/scholarships",
       "amount": "$10,000",
       "value": 10000,
-      "status": "upcoming",
+      "status": "open",
       "deadline": "2027-01-31",
       "opens": "2026-12-01",
       "geo": "national",
@@ -13610,8 +13610,8 @@
       "group": null,
       "ai": "prohibited",
       "kind": "scholarship",
-      "note": "Apply December 1 through January 31 at 11:59 p.m. Eastern. The scholarship check is payable to the student and school jointly. Endorse it and send it to the school’s financial aid office for processing by October 1, 2027. The provider restricts AI-generated and substantially AI-revised application content.",
-      "reviewed": "2026-11-16",
+      "note": "The provider now links a live 2027 application. Deadline: January 31, 2027, 11:59 p.m. Eastern. The scholarship check is payable jointly to the student and school; endorse it and send it to the school’s financial aid office for processing by October 1, 2027. Funds cannot enter a personal bank account. Current eligible STEM/trade study is required; graduate study is excluded, and a prior unrelated degree does not establish current program fit. Standalone AIM A&P certificate acceptance still needs confirmation. AI-generated or substantially AI-revised application content is prohibited.",
+      "reviewed": "2026-12-02",
       "added": "2026-11-16",
       "provider": "company",
       "relocation": false,
@@ -13627,7 +13627,8 @@
       "references": [
         "https://www.firsttechfed.com/-/media/firsttech-web/documents/social/first-tech-scholarship-program-2027-official-rules---members.pdf",
         "https://www.firsttechfed.com/-/media/firsttech-web/documents/social/first-tech-scholarship-program-2027-official-rules---employee-children.pdf",
-        "https://www.firsttechfed.com/-/media/firsttech-web/documents/social/first-tech-scholarship-program-2027---faq.pdf"
+        "https://www.firsttechfed.com/-/media/firsttech-web/documents/social/first-tech-scholarship-program-2027---faq.pdf",
+        "https://forms.benevity.org/cf28eb6d-4ac8-48e1-a807-d9c3ba345964"
       ],
       "sourceHealth": {
         "state": "unconfirmed",
@@ -16701,6 +16702,47 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-02"
       }
+    },
+    {
+      "id": "step-ahead-womens-scholarship-shelby-history-watch",
+      "name": "Step Ahead Scholarship · Shelby County connection · reopening watch",
+      "org": "A Step Ahead Foundation",
+      "url": "https://www.astepaheadfoundation.org/the-step-ahead-scholarship",
+      "amount": "Next-cycle amount not announced",
+      "value": null,
+      "status": "closed",
+      "deadline": null,
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "women",
+      "community": [
+        "Shelby County TN upbringing / high-school history"
+      ],
+      "veteran": false,
+      "parent": false,
+      "minAge": 17,
+      "maxAge": 35,
+      "stage": "student",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "potential",
+      "group": null,
+      "ai": "unknown",
+      "recurring": true,
+      "reviewed": "2026-12-02",
+      "added": "2026-12-02",
+      "requirements": "Women ages 17–35 by the deadline who either have lived in Shelby County, Tennessee for at least two years OR grew up AND attended high school there. The second route can include current NJ residents. Education: must have applied to an accredited institution; technical/vocational schools are expressly accepted. No required college degree, named major or prior-degree exclusion is published; confirm additional next-cycle terms. First-time applicants must attend provider volunteer training within the last year or by the deadline. Repeat applicants need training within two years and volunteering within the prior year.",
+      "note": "CLOSED-cycle watch: 2026–27 scholars have been selected; 2027–28 dates are not yet announced. The registry is only an interest list. Volunteer training and volunteering are required; verify location/travel and participation arrangements before relying on this route. Recipients act as reproductive-health education ambassadors, including access to long-acting reversible contraception. Maximum two awards. The provider describes scholarship checks but does not identify the payee or publish a next-cycle amount. This is conditional on the Shelby County connection and participation, not a general nationwide award.",
+      "eligibility": {
+        "citizenship": "No citizenship or permanent-residence condition published on the reviewed page; check next-cycle application.",
+        "age": "17–35 by the scholarship deadline.",
+        "source": "https://www.astepaheadfoundation.org/the-step-ahead-scholarship"
+      }
     }
   ],
   "resources": [
@@ -18319,6 +18361,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-02"
       }
+    },
+    {
+      "name": "Baloo Living · Dream Builder Grant",
+      "url": "https://balooliving.com/pages/scholarship",
+      "note": "The December 1, 2026 deadline has passed; no next round announced. U.S. accredited undergraduate/trade/vocational students actively leading a real initiative; school-paid grants and noncash bedding bundles. Do not use third-party December 2 dates or assume annual recurrence. Original work required; AI-generated submissions may be rejected."
     }
   ],
   "notes": [
