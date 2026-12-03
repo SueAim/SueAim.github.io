@@ -1,9 +1,54 @@
 {
-  "lastAttempt": "2026-12-03T13:40:35.674382Z",
+  "lastAttempt": "2026-12-03T15:05:42.633794Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
   "sourcesChecked": 342,
   "sourcesTotal": 367,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/welder-training-scholarship/",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
+    {
+      "provider": "AWS Foundation · welding education awards",
+      "url": "https://www.aws.org/career-resources/students/scholarships/",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-03T15:05:42.633794Z"
+    },
     {
       "provider": "WTS New Jersey",
       "url": "https://www.wtsinternational.org/chapters/new-jersey/scholarships",
@@ -132,51 +177,6 @@
     {
       "provider": "Offroad Xperts LLC",
       "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "Coast Guard Mutual Assistance",
-      "url": "https://mycgma.org/programs/seg/",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "mikeroweWORKS",
-      "url": "https://mikeroweworks.org/scholarship/",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "Mary E. Smith Foundation",
-      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "Green Beret Foundation / Bennie Adkins Foundation",
-      "url": "https://greenberetfoundation.org/csmr-bennie-adkins-scholarship/",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "Green Beret Foundation · Athena vocational grant",
-      "url": "https://greenberetfoundation.org/athena-scholarship-grant/",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/robert-b-oliver-scholarship",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/james-j-treat-scholarship",
-      "at": "2026-12-03T13:40:35.674382Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/charles-hellier-iii-scholarship",
       "at": "2026-12-03T13:40:35.674382Z"
     }
   ],
