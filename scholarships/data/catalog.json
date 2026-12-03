@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-02",
+  "reviewed": "2026-12-03",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -16754,6 +16754,179 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-02"
       }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "reviewed": "2026-12-03",
+      "added": "2026-12-03",
+      "recurring": true,
+      "ai": "unknown",
+      "id": "bgcf-jennifer-leigh-soper-cystic-fibrosis-2027",
+      "name": "Jennifer Leigh Soper Cystic Fibrosis Scholarship · 2027–28",
+      "org": "Blue Grass Community Foundation",
+      "url": "https://www.bgcf.org/all-scholarships/",
+      "amount": "At least $1,000 · actual award varies",
+      "value": 1000,
+      "status": "upcoming",
+      "opens": "2026-12-15",
+      "deadline": "2027-03-01",
+      "group": "bgcf-scholarships",
+      "fit": "other-program",
+      "requirements": "College-bound students with cystic fibrosis anywhere in the U.S., including NJ; full-time enrollment at an accredited college, community college or technical school. Listed in the provider’s high-school-senior section. No specific major or completed college degree is stated; prior-degree restrictions and current AIM-student eligibility need confirmation. Technical-school study is accepted, but AIM’s 21-month certificate and a current student’s entry status are not individually verified.",
+      "note": "2027–28 portal scheduled December 15, 2026–March 1, 2027, 11:59 p.m. Eastern. School-paid in August. One-year award; past recipients may reapply. Use the current timeline rather than older FAQ dates or third-party March 6 estimates. Shared eligibility form leads to scholarship-specific applications. Outside confirmed current-AIM counts.",
+      "references": [
+        "https://www.bgcf.org/scholarships/",
+        "https://www.bgcf.org/blue-grass-community-foundation-scholarships/"
+      ],
+      "eligibility": {
+        "citizenship": "U.S. residence expressly accepted nationwide; citizenship/permanent-residence condition not published.",
+        "age": "No numerical limit published; college-bound entry conditions apply.",
+        "source": "https://www.bgcf.org/all-scholarships/"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "reviewed": "2026-12-03",
+      "added": "2026-12-03",
+      "recurring": true,
+      "ai": "unknown",
+      "id": "maclellan-employee-children-education-2027",
+      "name": "MacLellan Education Fund Scholarship · 2027–28",
+      "org": "MacLellan / Blue Grass Community Foundation",
+      "url": "https://www.maclellanlive.com/maclellan-difference/maclellan-cares/scholarships",
+      "amount": "Up to $10,000 · renewable conditions apply",
+      "value": 10000,
+      "status": "upcoming",
+      "opens": "2026-12-15",
+      "deadline": "2027-03-01",
+      "group": "bgcf-scholarships",
+      "fit": "other-program",
+      "requirements": "Children or stepchildren of MacLellan Services employees in the U.S.; NJ applicants are not excluded. GPA 2.0+, financial need and an approved field of study. Education: provider explicitly supports trade schools, community colleges and universities, but current approved majors, certificate rules and prior-degree conditions require confirmation. The 2027 list places this among high-school-senior awards. AIM A&P acceptance is unverified.",
+      "note": "BGCF announces December 15, 2026–March 1, 2027, 11:59 p.m. Eastern; school payments in August. Renewable for up to four years subject to conditions. One shared BGCF portal with award-specific questions. Provider offers recipients school-break work opportunities; no guaranteed paid placement or job offer established. Outside confirmed AIM counts.",
+      "references": [
+        "https://www.bgcf.org/scholarships/",
+        "https://www.bgcf.org/blue-grass-community-foundation-scholarships/",
+        "https://www.bgcf.org/all-scholarships/"
+      ],
+      "eligibility": {
+        "citizenship": "U.S.-based employee-family applicants accepted; nationality/status requirements need confirmation.",
+        "age": "No numerical limit published; verify the current entry-stage rule.",
+        "source": "https://www.bgcf.org/blue-grass-community-foundation-scholarships/"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "reviewed": "2026-12-03",
+      "added": "2026-12-03",
+      "recurring": true,
+      "ai": "prohibited",
+      "id": "usta-college-launch-2027",
+      "name": "USTA Foundation College Launch Scholarship · 2027",
+      "org": "USTA Foundation",
+      "url": "https://ustaf.tfaforms.net/f/2027collegelaunch",
+      "amount": "Varies with financial need",
+      "value": null,
+      "status": "open",
+      "opens": "2026-11-09",
+      "deadline": "2027-02-28",
+      "fit": "other-program",
+      "group": "usta-foundation-2027",
+      "requirements": "Graduating 2026–27 high-school seniors entering full-time eligible two-year college, four-year college/university or trade/vocational study in fall 2027 immediately after graduation. Financial need required; GPA 3.0 preferred, lower GPAs may apply with context. NJTL participants/alumni receive priority; the current application welcomes all eligible students. No completed degree required. No named major restriction published; confirm particular certificate/school eligibility. Gap-year students must use College Success; this is not the route for current AIM students.",
+      "note": "Open through February 28, 2027, 11:59 p.m. Eastern. Recommender submits the required letter separately by March 7; second letter optional. School-paid award; amount unpublished. Transcript, financial information and original essay required. AI writing/rewriting prohibited; spelling/grammar checking allowed. Named donor awards are matched through this application, not counted separately. Only one USTA scholarship can be awarded per applicant.",
+      "references": [
+        "https://www.ustafoundation.com/en/home/what-we-do/college-scholarship-opportunities.html",
+        "https://www.ustafoundation.com/content/dam/usta-foundation/pdfs/2027-scholarship-program-faq.pdf"
+      ],
+      "eligibility": {
+        "citizenship": "No citizenship/green-card rule published in reviewed application; verify before applying.",
+        "age": "No numerical limit published; graduating-high-school-senior status required.",
+        "source": "https://ustaf.tfaforms.net/f/2027collegelaunch"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "reviewed": "2026-12-03",
+      "added": "2026-12-03",
+      "recurring": true,
+      "ai": "prohibited",
+      "id": "usta-college-success-2027",
+      "name": "USTA Foundation College Success Scholarship · 2027",
+      "org": "USTA Foundation",
+      "url": "https://ustaf.tfaforms.net/f/2027collegesuccess",
+      "amount": "Varies with financial need and remaining study",
+      "value": null,
+      "status": "open",
+      "opens": "2026-11-09",
+      "deadline": "2027-02-28",
+      "fit": "degree-check",
+      "group": "usta-foundation-2027",
+      "requirements": "Current college students, gap-year entrants or returning students studying full-time in fall 2027; financial need. GPA 3.0 preferred, lower grades considered with context. NJTL/organized-tennis connections or chapter work/volunteering receive consideration; NJTL alumni prioritized, current form says all eligible students may apply. Previous USTA college-award recipients excluded except Donnelly recipients. Education: FAQ includes trade/vocational programs but also requires completing a FIRST undergraduate degree. Standalone AIM nondegree study and prior-degree-holder eligibility therefore need provider confirmation; outside confirmed AIM counts.",
+      "note": "Open through February 28, 2027, 11:59 p.m. Eastern; upload one recommendation by the same date. School-paid support for remaining program years, up to four; amount unpublished. Transcript, financial information, original essay and short response required. AI writing/rewriting prohibited; spelling/grammar checking allowed. Only one USTA scholarship awarded per applicant.",
+      "references": [
+        "https://www.ustafoundation.com/en/home/what-we-do/college-scholarship-opportunities.html",
+        "https://www.ustafoundation.com/content/dam/usta-foundation/pdfs/2027-scholarship-program-faq.pdf"
+      ],
+      "eligibility": {
+        "citizenship": "No citizenship/green-card rule published in reviewed application; confirm current terms.",
+        "age": "Described for young people; no numerical age limit published.",
+        "source": "https://ustaf.tfaforms.net/f/2027collegesuccess"
+      }
     }
   ],
   "resources": [
@@ -18388,6 +18561,21 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-02"
       }
+    },
+    {
+      "name": "Blue Grass Community Foundation · current scholarship timeline",
+      "url": "https://www.bgcf.org/scholarships/",
+      "note": "2027–28 applications December 15–March 1. Some named awards expressly accept applicants nationwide; most require Kentucky connections. Check each award’s school, field and family criteria."
+    },
+    {
+      "name": "USTA Foundation · 2027 scholarship rules",
+      "url": "https://www.ustafoundation.com/content/dam/usta-foundation/pdfs/2027-scholarship-program-faq.pdf",
+      "note": "College Launch and Success include trade/vocational routes with different entry-stage rules. Current Success degree wording needs certificate confirmation. Donnelly requires four-year degree study and tennis/diabetes criteria. Amounts, application and recommendation dates differ."
+    },
+    {
+      "name": "CFP Board · Cary Carbonaro women career-changer certificate scholarship",
+      "url": "https://www.cfp.net/candidate-tools-and-resources/apply-for-a-scholarship/the-cary-carbonaro-women-and-wealth-career-changer-scholarship",
+      "note": "Current cycle closed; next dates unannounced. Up to $5,000 for women entering financial planning with financial need, U.S. citizenship/permanent residence, an already-earned undergraduate degree and approved CFP certificate study. This funds financial planning, not AIM aviation training."
     }
   ],
   "notes": [
