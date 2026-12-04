@@ -17078,6 +17078,49 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-04"
       }
+    },
+    {
+      "id": "aauw-buffalo-adult-learners-2027",
+      "name": "AAUW Buffalo Adult Learners in Transition · 2027",
+      "org": "AAUW Buffalo Branch",
+      "url": "https://aauwbuffalo.org/scholarships/adult-learners-in-transition-scholarships/",
+      "amount": "$5,000 full-time / $2,500 part-time · student check",
+      "value": 5000,
+      "minValue": 2500,
+      "status": "open",
+      "deadline": "2027-02-13",
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "cash",
+      "gender": "women",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": null,
+      "ai": "prohibited",
+      "kind": "scholarship",
+      "reviewed": "2026-12-04",
+      "added": "2026-12-04",
+      "provider": "association",
+      "relocation": false,
+      "career": "none",
+      "fit": "degree-check",
+      "recurring": true,
+      "requirements": "Women continuing or returning to postsecondary study in fall 2027, from or permanently residing in Western New York. Prior WNY residence before college may qualify for study elsewhere, including NJ; general NJ residence alone does not qualify. Education: Title IV school; a MINIMUM TWO-YEAR course leading to a degree OR certificate. No completed degree required; prior-degree exclusions unpublished. AIM NJ academics last 21 months: provider must confirm whether that program meets the formal duration rule. Licensing/final-exam time is not assumed to satisfy it.",
+      "note": "Open through February 13, 2027. Up to two $5,000 awards for 12+ credits/semester and two $2,500 awards below 12 credits. No minimum GPA; achievements considered. Transcript, two nonrelative recommendations, 1–2-page original essay and possible interview. AI writing prohibited. Student check after fall-enrollment proof, generally late August; reasonable education/living costs allowed. One branch award per year; prior recipients may receive a different award later. No U.S.-citizenship requirement. Outside confirmed AIM counts.",
+      "references": [
+        "https://aauwbuffalo.org/scholarships/aauw-scholarships-frequently-asked-questions/",
+        "https://aauwbuffalo.org/wp-content/uploads/2026/10/Adult-Learners-Scholarship-Application-Package.zip"
+      ],
+      "eligibility": {
+        "citizenship": "U.S. citizenship is not required; Western New York connection remains mandatory.",
+        "age": "No numerical age limit published; adult/returning-learner criteria apply.",
+        "source": "https://aauwbuffalo.org/scholarships/adult-learners-in-transition-scholarships/"
+      }
     }
   ],
   "resources": [
@@ -18808,6 +18851,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-04"
       }
+    },
+    {
+      "name": "AAUW Buffalo · adult learners and scholarship FAQ",
+      "url": "https://aauwbuffalo.org/scholarships/aauw-scholarships-frequently-asked-questions/",
+      "note": "Applicants from/permanently in Western New York may study elsewhere, including NJ. ALT accepts certificates but requires a minimum two-year course; AIM 21-month duration needs confirmation. Student checks; AI writing prohibited."
     }
   ],
   "notes": [
