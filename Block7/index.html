@@ -1,0 +1,655 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Block 7 oral exam flashcards for AMT students: 124 Block 7 oral exam questions and 82 Kilsar MX Final Exam questions.">
+<meta name="theme-color" content="#0a0f1f">
+<meta name="color-scheme" content="dark light">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Block 7 Cards">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>Block 7 Oral Exam Flashcards Practice</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --bg:#0a0f1f; --bg0:rgba(10,15,31,0); --panel:#131c35; --panel2:#1a2546; --line:#2a3864; --line2:#3b4d85;
+  --fg:#eef2ff; --muted:#a4afd1; --faint:#6d7aa6;
+  --accent:#ffb020; --accent-soft:rgba(255,176,32,.16); --accent-ink:#1a1200;
+  --q:#d6e2ff; --a:#ffb8a6;
+  --ok:#2ed573; --ok-ink:#03200f; --bad:#ff4d6d; --bad-ink:#2a0710;
+  --f-ui:"Fredoka","Nunito","Segoe UI",system-ui,sans-serif;
+  --f-text:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --shadow:0 12px 32px rgba(0,0,0,.45);
+  color-scheme:dark;
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#edf1f8; --bg0:rgba(237,241,248,0); --panel:#ffffff; --panel2:#f1f4fb; --line:#d4dbeb; --line2:#b7c2dd;
+    --fg:#121a35; --muted:#55628a; --faint:#8a95b8;
+    --accent:#c97a00; --accent-soft:rgba(224,138,0,.13); --accent-ink:#1a1200;
+    --q:#1f3f8f; --a:#9a2617;
+    --ok:#12a150; --ok-ink:#ffffff; --bad:#d6334f; --bad-ink:#ffffff;
+    --shadow:0 12px 32px rgba(20,30,70,.12);
+    color-scheme:light;
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--f-ui);font-size:16px;line-height:1.45;-webkit-font-smoothing:antialiased}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+button,.card,.la,select{touch-action:manipulation}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+a{color:var(--accent)}
+.wrap{max-width:680px;margin:0 auto;padding:18px 16px 28px;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:calc(28px + env(safe-area-inset-bottom))}
+
+header h1{margin:0;font-size:clamp(23px,5.6vw,31px);font-weight:700;line-height:1.15}
+header h1 span{color:var(--accent)}
+header p{margin:5px 0 0;color:var(--muted);font-size:15px}
+header{display:flex;align-items:flex-start;justify-content:space-between}
+.htext{min-width:0;margin-right:10px}
+.fsbtn{flex:none;display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 12px;font-weight:600;font-size:14.5px;margin-top:3px;white-space:nowrap}
+.fsbtn svg{width:18px;height:18px;flex:none;margin-right:6px}
+.fsbtn .i-off{display:none}
+.fsbtn[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.fsbtn[aria-pressed="true"] .i-on{display:none}
+.fsbtn[aria-pressed="true"] .i-off{display:block}
+@media (max-width:479px){.fsbtn{padding:9px}.fsbtn span{display:none}.fsbtn svg{margin-right:0}}
+.notice{display:flex;align-items:flex-start;justify-content:space-between;background:var(--accent-soft);border:1px solid var(--accent);border-radius:12px;padding:10px 12px;margin:2px 0 10px;font-family:var(--f-text);font-size:15px;line-height:1.4}
+.notice span{margin-right:10px}
+.notice .link{color:var(--fg);font-weight:700;text-decoration:none;flex:none;font-size:15px;padding:0 2px}
+.tip{margin:8px 0 0;font-size:13.5px;color:var(--faint);font-family:var(--f-text)}
+
+.sets{display:flex;margin:16px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:4px}
+.sets button{flex:1;border:0;background:transparent;padding:9px 8px;border-radius:10px;font-weight:700;font-size:16px;color:var(--muted);line-height:1.2}
+.sets button+button{margin-left:4px}
+.sets button small{display:block;font-weight:500;font-size:13px;margin-top:2px;color:var(--faint)}
+.sets button[aria-selected="true"]{background:var(--accent-soft);color:var(--fg);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.sets button[aria-selected="true"] small{color:var(--muted)}
+.tabs{display:flex;margin:10px 0 12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px}
+.tabs button{flex:1;border:0;background:transparent;padding:9px 10px;border-radius:9px;font-weight:600;color:var(--muted)}
+.tabs button+button{margin-left:4px}
+.tabs button[aria-selected="true"]{background:var(--panel2);color:var(--fg);box-shadow:inset 0 0 0 1px var(--line2)}
+
+.chips{display:flex;flex-wrap:wrap;padding:2px 0 0}
+.chip{margin:0 8px 8px 0;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 14px;font-weight:600;font-size:15px;white-space:nowrap}
+.chip small{font-weight:500;color:var(--muted);margin-left:5px;font-size:13.5px}
+.chip[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.chip.miss{border-style:dashed}
+
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:0 0 6px}
+.row>*{margin:4px 12px 4px 0}
+.row>:last-child{margin-right:0}
+.goal{display:flex;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:14.5px}
+.goal>*{margin:2px 6px 2px 0}
+.goal>:last-child{margin-right:0}
+.goal button{border:1px solid var(--line);background:var(--panel);border-radius:9px;padding:5px 10px;font-weight:600;color:var(--fg);min-width:44px}
+.goal button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.toggle{display:inline-flex;align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 13px;font-weight:600;font-size:14.5px}
+.toggle svg{width:17px;height:17px;flex:none;margin-right:7px}
+.toggle[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft)}
+.voice{display:flex;flex-wrap:wrap;margin:-2px 0 10px;font-size:14px;color:var(--muted)}
+.voice label{display:flex;align-items:center;margin:4px 14px 4px 0}
+.voice select{margin-left:6px;font-size:16px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px 8px;max-width:58vw}
+
+.progress{margin:0 0 12px}
+.bar{height:8px;background:var(--panel2);border:1px solid var(--line);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .25s ease}
+.ptext{display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:14px;color:var(--muted)}
+.ptop{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.ptop>:first-child{margin-right:10px}
+.gotc{display:flex;align-items:baseline;font-weight:600;color:var(--muted);font-size:15px}
+.gotc .gl{margin-right:6px}
+.gotc b{font-size:26px;line-height:1;color:var(--ok)}
+.gotc .gd{font-size:19px;font-weight:700;color:var(--fg)}
+.link{border:0;background:none;padding:4px 2px;color:var(--muted);text-decoration:underline;text-underline-offset:3px;font-size:14px}
+
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:18px 18px 16px;min-height:250px;display:flex;flex-direction:column;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.card.done-card{cursor:default;min-height:0}
+.meta{display:flex;align-items:center;font-size:13.5px;color:var(--muted);margin-bottom:12px}
+.tag{margin-right:8px;border:1px solid var(--line2);border-radius:99px;padding:2px 9px;font-weight:600}
+.num{font-weight:600}
+.dots{margin-left:auto;display:flex}
+.dots b+b{margin-left:5px}
+.dots b{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--line2);display:block}
+.dots b.on{background:var(--ok);border-color:var(--ok)}
+.q{font-family:var(--f-text);color:var(--q);font-weight:650;font-size:clamp(19px,4.7vw,23px);line-height:1.35;transition:font-size .15s ease}
+.card.flipped .q{font-size:16px;font-weight:600;opacity:.8}
+.a{font-family:var(--f-text);color:var(--a);font-size:clamp(18px,4.5vw,21px);line-height:1.45;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line2);white-space:pre-line;animation:rise .18s ease}
+.hint{margin-top:auto;padding-top:16px;font-size:14px;color:var(--faint)}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.actions{display:grid;grid-template-columns:1fr 1fr;grid-gap:10px;gap:10px;margin-top:2px;padding:10px 0;padding-bottom:calc(10px + env(safe-area-inset-bottom));position:-webkit-sticky;position:sticky;bottom:0;z-index:2;background:linear-gradient(to bottom,var(--bg0),var(--bg) 28%)}
+.done-card .actions{position:static;background:none;padding:6px 0 0}
+.actions.col{grid-template-columns:1fr}
+#studyView .actions{grid-template-columns:52px 1fr 1fr}
+#studyView .big.primary{grid-column:2/-1}
+.big.back{background:var(--panel);border:1px solid var(--line2);color:var(--fg);padding:0;display:grid;place-items:center}
+.big.back svg{width:24px;height:24px}
+.big.back:disabled{opacity:.35;cursor:default}
+.done-card .link{display:block;margin:12px auto 0}
+.big{border:0;border-radius:14px;padding:15px 12px;font-weight:700;font-size:17px;min-height:54px}
+.big.primary{grid-column:1/-1;background:var(--accent);color:var(--accent-ink)}
+.big.ok{background:var(--ok);color:var(--ok-ink)}
+.big.bad{background:var(--bad);color:var(--bad-ink)}
+.keys{margin:10px 0 0;font-size:13px;color:var(--faint);text-align:center}
+@media (hover:none){.keys{display:none}}
+
+.done-card h2{margin:0 0 6px;font-size:24px}
+.done-card p{margin:0 0 8px;font-family:var(--f-text)}
+.muted{color:var(--muted)}
+
+.listtools{display:flex;justify-content:flex-end;margin:0 0 6px}
+.list h2{font-size:18px;margin:22px 0 8px;color:var(--fg)}
+.list h2:first-child{margin-top:4px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 8px;font-family:var(--f-text)}
+.lq{color:var(--q);font-weight:650}
+.lq b{color:var(--muted);font-weight:700;margin-right:4px}
+.la{color:var(--a);margin-top:5px;white-space:pre-line;border-radius:6px}
+.hideans .la:not(.shown){color:transparent;background:var(--panel2);cursor:pointer;-webkit-user-select:none;user-select:none;position:relative;max-height:2.4em;overflow:hidden}
+.hideans .la:not(.shown)::after{content:"Tap to show answer";position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--faint);font-size:14px}
+
+footer{margin-top:26px;padding-top:14px;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px}
+footer h3{margin:0 0 6px;color:var(--fg);font-size:16px}
+footer ol{margin:0 0 10px;padding-left:20px}
+footer li{margin:2px 0}
+.hist{font-size:13.5px}
+@media (max-width:359px){
+  header h1{font-size:21px}
+  .chip{padding:7px 11px;font-size:14px;margin:0 6px 6px 0}
+  .goal button{min-width:38px;padding:5px 8px}
+  .big{font-size:16px;padding:12px 8px;min-height:50px}
+  #studyView .actions{grid-template-columns:44px 1fr 1fr}
+  .card{padding:15px 14px 14px}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="htext">
+      <h1>Block 7 <span>Oral Exam</span> Flashcards Practice</h1>
+      <p>124 oral questions · 82 Kilsar MX Final Exam questions</p>
+    </div>
+    <button class="fsbtn" id="fsBtn" aria-pressed="false" title="Full screen (F)" hidden>
+      <svg class="i-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></svg>
+      <svg class="i-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4v5H4"/><path d="M15 4v5h5"/><path d="M9 20v-5H4"/><path d="M15 20v-5h5"/></svg>
+      <span id="fsLabel">Full screen</span>
+    </button>
+  </header>
+  <p class="tip" id="iosTip" hidden>Full screen on iPhone: tap Share, then “Add to Home Screen”, and open the flashcards from your Home Screen.</p>
+
+  <div class="sets" role="tablist" aria-label="Question set">
+    <button role="tab" data-set="oral" aria-selected="true">Block 7 Oral<small>124 questions</small></button>
+    <button role="tab" data-set="kilsar" aria-selected="false">Kilsar MX Final Exam<small>82 questions</small></button>
+  </div>
+
+  <div class="tabs" role="tablist" aria-label="View">
+    <button role="tab" id="tabCards" aria-selected="true" aria-controls="cardsPanel">Flashcards</button>
+    <button role="tab" id="tabList" aria-selected="false" aria-controls="listPanel">List</button>
+  </div>
+
+  <div class="chips" id="chips" role="group" aria-label="Deck"></div>
+
+  <main id="cardsPanel">
+    <div class="notice" id="notice" role="status" hidden>
+      <span>Welcome back! It's a review day, so “Get each card right” is now 1× and your decks start a fresh round. (You can still pick 2× or 3×.)</span>
+      <button class="link" id="noticeOk">OK</button>
+    </div>
+    <div class="row">
+      <div class="goal" role="group" aria-label="How many times to get each card right">
+        <span>Get each card right</span>
+        <button data-goal="1" aria-pressed="false">1×</button>
+        <button data-goal="2" aria-pressed="false">2×</button>
+        <button data-goal="3" aria-pressed="false">3×</button>
+      </div>
+      <button class="toggle" id="speakBtn" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        Read aloud
+      </button>
+    </div>
+    <div class="voice" id="voiceRow" hidden>
+      <label>Voice <select id="voiceSel"></select></label>
+      <label>Speed <select id="rateSel">
+        <option value="0.85">0.85×</option><option value="1">1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option>
+      </select></label>
+    </div>
+
+    <div class="progress">
+      <div class="ptop">
+        <span class="gotc"><span class="gl">Got it</span><span class="gd"><b id="gotNum">0</b>/<span id="gotDen">124</span></span></span>
+        <button class="link" id="restartBtn">Restart deck</button>
+      </div>
+      <div class="bar"><i id="barFill"></i></div>
+      <div class="ptext"><span id="ptext"></span></div>
+    </div>
+
+    <section id="studyView">
+      <div class="card" id="card" tabindex="0">
+        <div class="meta"><span class="tag" id="cTag"></span><span class="num" id="cNum"></span><span class="dots" id="cDots" aria-hidden="true"></span></div>
+        <div class="q" id="cQ"></div>
+        <div class="a" id="cA" hidden></div>
+        <div class="hint" id="cHint">Say your answer out loud, then tap the card.</div>
+      </div>
+      <div class="actions">
+        <button class="big back" id="backBtn" aria-label="Back to the previous question" title="Back to the previous question" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></button>
+        <button class="big primary" id="showBtn">Show answer</button>
+        <button class="big bad" id="missBtn" hidden>Missed it</button>
+        <button class="big ok" id="gotBtn" hidden>Got it</button>
+      </div>
+      <p class="keys">Keyboard: Space = show answer · ← missed it · → got it · Backspace or Delete = back · F = full screen</p>
+    </section>
+
+    <section id="doneView" hidden>
+      <div class="card done-card">
+        <h2>Round done</h2>
+        <p id="doneText"></p>
+        <p class="muted">Next round: after a night of sleep, in 1–2 days.</p>
+        <div class="actions col">
+          <button class="big bad" id="practiceMissBtn"></button>
+          <button class="big primary" id="againBtn">Start this deck again</button>
+        </div>
+        <button class="link" id="doneBackBtn">← Back to the last question</button>
+      </div>
+    </section>
+  </main>
+
+  <section id="listPanel" hidden>
+    <div class="listtools"><button class="toggle" id="hideBtn" aria-pressed="false">Hide answers</button></div>
+    <div class="list" id="list"></div>
+  </section>
+
+  <footer>
+    <h3>How to study</h3>
+    <ol>
+      <li>Say the answer out loud before you flip the card.</li>
+      <li>Day 1: go through the whole set with “Get each card right 3×”.</li>
+      <li>Days 2, 4 and 7: the same set with 1×. When you come back on a new day, the page switches to 1× by itself.</li>
+      <li>Sleep between rounds. Do one last round the night before the exam.</li>
+    </ol>
+    <p class="hist" id="hist"></p>
+    <p><a href="/Block6/">Block 6 Oral Exam Flashcards →</a></p>
+  </footer>
+</div>
+
+<noscript><p style="padding:0 16px">Please turn on JavaScript to use the flashcards.</p></noscript>
+<script>
+const SETS = {"oral":{"label":"Block 7 Oral","tag":"Block 7 Oral","cards":[{"n":1,"q":"Which species of wood is considered to be the standard when comparing other woods for use in aircraft structure?","a":"Sitka spruce."},{"n":2,"q":"Why must abrupt changes in the cross-sectional area of a wooden structural member be avoided?","a":"Abrupt changes in the cross sectional area of a structural member concentrate stresses and can cause failure."},{"n":3,"q":"What is the basic difference between laminated wood and plywood?","a":"In laminated wood all of the grain runs in the same direction, in plywood the grain in the layers cross the others at a 90 degree or 45 degree angle."},{"n":4,"q":"What effect does moisture have on a wood aircraft structure?","a":"Moisture causes the wood to swell and crack as it dries out. It allows fungus to develop in the wood and cause it to decay."},{"n":5,"q":"Can northern white pine be used as a substitute for spruce?","a":"Yes, but it must be increased in size to compensate for its lower strength."},{"n":6,"q":"Which wood is more inclined to warp, flat grain or vertical grain?","a":"Flat grain."},{"n":7,"q":"How do you detect decay in a wood structure?","a":"Stick a sharp-pointed knife blade in the suspect area and pry the wood up. If the wood is good, it will come up as a long splinter; if it is decayed it will come up as a chunk."},{"n":8,"q":"Are mineral streaks in a piece of structural aircraft wood reason for rejecting the wood?","a":"No, if there is no evidence of decay in the wood."},{"n":9,"q":"How is compression wood identified?","a":"It has a high specific gravity, it appears to have an excessive growth of summerwood, and little contrast between springwood and summerwood."},{"n":10,"q":"Is a hard knot, one-half inch in diameter allowed if it is in the web of a wing spar?","a":"No, three-eighths inch diameter is the maximum allowable knot, and it must meet severe restrictions."},{"n":11,"q":"Are pin knot clusters allowable in aircraft structural wood?","a":"Yes, if they cause only a small effect on grain direction."},{"n":12,"q":"What kind of glue is recommended for making repairs to a wood aircraft structure?","a":"Synthetic resin or resorcinol glue."},{"n":13,"q":"What reference material may be used for acceptable repairs to wood aircraft structure?","a":"AC 43.13-1B, Chapter 1."},{"n":14,"q":"How is a scarf splice on a wing spar reinforced?","a":"Solid spruce or birch plywood reinforcing plates are glued to each side of the spar, centered at each end of the scarf."},{"n":15,"q":"What is the correct repair to a wooden aircraft wing spar if the wing-attach bolt holes in the spar are elongated?","a":"Splice in a new section of the spar and drill new holes."},{"n":16,"q":"What is the minimum taper to use when repairing a wood wing rib cap strip?","a":"12 times the thickness recommended, 10 times is minimum."},{"n":17,"q":"How is aircraft plywood prepared for making a compound bend?","a":"Soak the wood in hot water until it is pliable."},{"n":18,"q":"What is used to apply pressure to a glued joint when splicing a wood aircraft wing spar?","a":"Cabinetmakers’ parallel clamps."},{"n":19,"q":"How much pressure must be applied to a glue joint in a piece of softwood to produce a strong joint?","a":"125 to 150 pounds per square inch."},{"n":20,"q":"What kind of repair is recommended for a hole in the plywood skin of an aircraft wing?","a":"A scarf patch."},{"n":21,"q":"What is the recommended taper for a splayed patch in a plywood aircraft skin?","a":"5 to 1."},{"n":22,"q":"What is the recommended taper for a scarf patch in a plywood aircraft skin?","a":"12 to 1."},{"n":23,"q":"Why should sandpaper never be used when preparing a scarf joint in a wing spar for splicing?","a":"The dust caused by sanding will plug the pores of the wood so the glue cannot get in to form a good bond."},{"n":24,"q":"What is the largest hole in a plywood wing skin that can be repaired with a fabric patch?","a":"1 inch in diameter."},{"n":25,"q":"Why are light steel bushings often used in bolt holes in a wood wing spar?","a":"The bushing keeps the spar from being crushed when the nut on the attachment bolt is tightened."},{"n":26,"q":"How long should a glue joint be kept under pressure when splicing a wood aircraft wing spar?","a":"For at least 7 hours."},{"n":27,"q":"Which area of a wood wing spar must not contain any splice?","a":"There must be no splice under wing attach fittings, landing gear fittings, engine mount fittings, or lift and interplane strut fittings."},{"n":28,"q":"What is done to a splice in a wood aircraft wing spar to strengthen the splice?","a":"Reinforcing plates are glued to both sides of the splice."},{"n":29,"q":"What reference material may be used for acceptable covering methods for fabric-covered aircraft structure?","a":"AC 43.13-1B, Chapter 2."},{"n":30,"q":"What are three types of fabric that can be used to cover an aircraft?","a":"Cotton fabric, polyester fabric, and glass fabric."},{"n":31,"q":"What paperwork must be completed if an aircraft that was originally covered with Grade A cotton fabric is re-covered using a synthetic fabric?","a":"The covering must be done according to a Supplemental Type Certificate, and a Form 337 must be executed, stating that all materials and processes complied with the requirements of the STC."},{"n":32,"q":"What type of rib lacing cord is recommended for attaching cotton fabric to an aircraft structure?","a":"Waxed linen cord."},{"n":33,"q":"What is meant by the selvage edge of a piece of fabric?","a":"It is the woven edge of fabric used to prevent the material unraveling during normal handling."},{"n":34,"q":"Why are some portions of the structure of an aircraft dope proofed before they are covered with fabric?","a":"Dope proofing keeps the fabric from sticking to the structure when the first coat of dope is applied. The fabric normally sags enough to touch the structure before it begins to pull taut."},{"n":35,"q":"What material is used for inter-rib bracing in a fabric-covered aircraft wing?","a":"Cotton reinforcing tape."},{"n":36,"q":"What is the preferred seam used for machine-sewing pieces of aircraft fabric together?","a":"The French fell seam."},{"n":37,"q":"Should a sewed seam in the fabric used to cover an aircraft wing run spanwise or chordwise?","a":"Both spanwise and chordwise seams are permissible, but chordwise seams are preferred."},{"n":38,"q":"What are two methods of applying the fabric to the wing of an airplane?","a":"The blanket method and the envelope method."},{"n":39,"q":"What material is used to cover the overlapping edges of the leading edge metal to protect the fabric?","a":"Cloth tape."},{"n":40,"q":"What are two methods of attaching the fabric to the aircraft structure?","a":"By sewing and with a cement."},{"n":41,"q":"How are the wrinkles pulled out of cotton fabric?","a":"Wet the cotton with water and allow it to dry."},{"n":42,"q":"How is polyester fabric shrunk on the aircraft structure?","a":"With heat from an iron."},{"n":43,"q":"What type of knot is used for locking the stitches that are used for rib lacing on a fabric-covered aircraft wing?","a":"A modified seine knot."},{"n":44,"q":"What determines the spacing of the rib lacing stitches on a fabric-covered aircraft wing?","a":"The never-exceed speed of the aircraft."},{"n":45,"q":"When is the finishing tape applied to a fabric-covered wing when it is being re-covered?","a":"After the second coat of dope has dried and the nap of the fabric has been sanded off."},{"n":46,"q":"What is an anti-tear strip, and when are they required on a fabric-covered aircraft?","a":"An anti-tear strip is a strip of the same type of fabric as is used for covering the wings. It is laid over the rib between the reinforcing tape and the fabric. An anti-tear strip is required for aircraft that have a never-exceed speed in excess of 250 miles per hour."},{"n":47,"q":"When are drainage grommets applied when an aircraft is being re-covered?","a":"They are laid into the third coat of dope, at the same time the surface tape is applied."},{"n":48,"q":"Where are drainage grommets located on a fabric-covered aircraft wing?","a":"At the lowest point in each bay. It is customary to install a grommet on each side of a wing rib, on the underside of the wing, at the trailing edge."},{"n":49,"q":"What is done to cotton and linen fabric to protect it from mildew?","a":"The first coat of dope used on cotton and linen fabric has a mildewcide mixed in it."},{"n":50,"q":"How wide should the surface tape be that is used to cover the trailing edge of an aircraft wing?","a":"Three inches wide."},{"n":51,"q":"Why is the surface tape used on the trailing edge of control surfaces of some airplanes notched?","a":"Since the edges of this tape face into the wind, it is possible that it could start to lift and form a very effective spoiler. If the tape is notched, it will tear off at a notch."},{"n":52,"q":"What is the purpose of the reinforcing tape used between the fabric and the rib lacing on an aircraft wing?","a":"The reinforcing tape keeps the rib lacing cord from pulling through the fabric."},{"n":53,"q":"What is the minimum strength to which aircraft fabric is allowed to deteriorate before it is considered to be unairworthy?","a":"Fabric can deteriorate to 70 percent of the strength of the fabric required for the aircraft."},{"n":54,"q":"How is the strength of the fabric on an aircraft structure determined?","a":"An approximate strength test can be made with an FAA-approved fabric punch tester, but the only way to know for sure that the fabric has sufficient strength is by pull testing a one inch wide sample of the fabric."},{"n":55,"q":"What is the recommended type of repair to a fabric-covered aircraft surface when it has an L-shaped tear, with each of the legs of the tear more than 14 inches long?","a":"If the never-exceed speed of the aircraft is less than 150 miles per hour, a doped-on repair can be made."},{"n":56,"q":"What type of hand-sewing stitch is used when sewing in a panel of new fabric on an aircraft fabric-covered wing?","a":"A baseball stitch, locked every eight to ten stitches."},{"n":57,"q":"Where are the registration marks required to be placed on a fixed-wing aircraft?","a":"On a vertical tail surface or on the side of the fuselage."},{"n":58,"q":"What are the generally required dimensions of the registration numbers on the side of a fixed-wing aircraft?","a":"12 inches tall and two-thirds as wide as they are high. The letters M and W may be as wide as they are high. The numeral 1 is one-sixth as wide as it is high."},{"n":59,"q":"What is the regulation regarding the color of the registration marks?","a":"The color must contrast with the background and be legible."},{"n":60,"q":"Why should wooden wing spars be finished with a transparent varnish?","a":"The transparent finish allows any decay or rot that develops in the wood to be detected."},{"n":61,"q":"Why is retarder used in dope when the dope is being sprayed in humid conditions?","a":"The retarder slows the drying of the dope and keeps it from blushing."},{"n":62,"q":"When an aircraft is being re-covered, when is fungicidal dope applied to the fabric?","a":"With the first coat of dope that is brushed into the fabric."},{"n":63,"q":"What will happen if dope is sprayed over an enameled surface?","a":"The thinner in the dope will penetrate the enamel surface and cause it to swell."},{"n":64,"q":"What are the two basic types of dope used on fabric-covered aircraft?","a":"Nitrate dope and butyrate (cellulose acetate butyrate, or CAB) dope."},{"n":65,"q":"What kind of dope is used on polyester synthetic fabric that has been heat-shrunk on an aircraft structure?","a":"Non-tautening butyrate dope."},{"n":66,"q":"Why are some portions of the structure of an aircraft dope proofed before they are covered with fabric?","a":"Dope proofing keeps the fabric from sticking to the structure when the first coat of dope is applied. The fabric normally sags enough to touch the structure before it begins to pull taut."},{"n":67,"q":"What is meant by dope blushing, and what causes it?","a":"Blushing is a condition in dope finishes in which moisture from the atmosphere condenses on the surface and causes some of the cellulose to precipitate from the finish. Blushing leaves a porous, dull, and weak finish. Blushing may be caused by the temperature being too low, the humidity being too high, or by drafts or sudden changes in the temperature."},{"n":68,"q":"What can be done to remedy blushing that has formed on a doped surface that has just been sprayed?","a":"Spray a very light mist coat of a mixture of one part retarder to two parts of thinner over the blushed area. Allow it to dry and spray on another coat. If this does not remove the blush, the blushed dope will have to be sanded off and new dope applied."},{"n":69,"q":"What is a rejuvenator?","a":"A slow-drying finishing material that has potent solvents and plasticizers that soften a dried surface film and restore resilience to the film."},{"n":70,"q":"Does rejuvenator restore strength to the fabric?","a":"No, it only restores resilience to the finish."},{"n":71,"q":"Why is the first coat of dope brushed onto the fabric?","a":"To ensure thorough penetration and encapsulation of all of the fibers."},{"n":72,"q":"What is the general reason for runs and sags in a finish that is being sprayed onto a flat surface?","a":"Too much dope is being applied. The film is too thick."},{"n":73,"q":"What is the most common cause for dope roping?","a":"The dope was improperly thinned or it was too cold."},{"n":74,"q":"What causes pinholes in a dope finish?","a":"Excessive atomizing air pressure on the spray gun."},{"n":75,"q":"Why should the first coat of dope be thinned?","a":"To ensure thorough penetration and encapsulation of all of the fibers."},{"n":76,"q":"Why is aluminum pigmented dope used on a fabric-covered aircraft?","a":"To protect the clear dope and the fabric from the harmful effects of the sun."},{"n":77,"q":"What safety precaution must be observed when sweeping a paint room that has dried dope or lacquer overspray on the floor?","a":"The floor must be wet down with water before it is swept. Static electricity from dry sweeping can cause a fire."},{"n":78,"q":"Why should a fabric-covered surface be electrically grounded when dry sanding it?","a":"Dry-sanding can create enough static electricity on the surface that it can cause a spark and ignite the dope fumes inside the structure."},{"n":79,"q":"What instructions must be followed when covering and finishing an aircraft with materials specified in a Supplemental Type Certificate (STC)?","a":"The instructions that are a part of the STC."},{"n":80,"q":"What finishing materials must be used when re-covering an aircraft using an STC?","a":"The finishing materials specified by the STC."},{"n":81,"q":"How thick should a coat of wash primer be that is used on an aluminum alloy aircraft structure?","a":"It should be thin enough that it does not hide the surface of the metal."},{"n":82,"q":"When mixing epoxy paint, should the converter be added to the resin or the resin to the converter?","a":"The converter should always be added to the resin, never the resin to the converter."},{"n":83,"q":"What are three types of primer that may be used when painting an aircraft?","a":"Zinc chromate primer, wash primer, and epoxy primer."},{"n":84,"q":"What type of thinner is used with zinc chromate primer?","a":"Toluol or toluene."},{"n":85,"q":"What type of primer is used when the maximum protection of the metal is required?","a":"Epoxy primer."},{"n":86,"q":"What should be done to a corroded aluminum alloy surface after the corrosion has been removed by mechanical methods?","a":"The surface should be treated with a chemical conversion coating before the topcoats are applied."},{"n":87,"q":"What may be done to the surface to prevent filiform corrosion beneath the topcoat?","a":"Be sure that the primer is properly and completely cured."},{"n":88,"q":"How is the finish removed from a fiberglass aircraft component that is being repaired?","a":"The finish must be sanded off. Paint remover can soften the resin of which the component is made."},{"n":89,"q":"How can a vinyl film decal be removed from an aluminum alloy surface?","a":"Place a cloth saturated with cyclohexanone or MEK over the decal until it is softened, and scrape it off of the surface with a plastic scraper."},{"n":90,"q":"What is a cause of poor adhesion between the topcoat and the fill coats on a fabric surface?","a":"Too much aluminum powder in the aluminum pigmented dope."},{"n":91,"q":"What is a cause of a rough finish on a freshly sprayed surface?","a":"Too high atomizing air pressure on the spray gun."},{"n":92,"q":"What causes sags and runs on a surface that has just been sprayed?","a":"Too much finishing material being applied in one coat."},{"n":93,"q":"What causes orange peel, or spray mottle, in a finish?","a":"Incorrect paint viscosity or improper setting of the spray gun."},{"n":94,"q":"What causes pinholes in a finish?","a":"Excessive atomizing air on the spray gun."},{"n":95,"q":"What causes blushing in a dope finish?","a":"Too high humidity."},{"n":96,"q":"What causes fisheyes in the finish?","a":"Localized surface contamination."},{"n":97,"q":"How can water entrapped in a honeycomb structure be detected?","a":"By the use of radiographic inspection."},{"n":98,"q":"What effect can entrapped moisture have on metal honeycomb structure?","a":"Entrapped water can cause corrosion."},{"n":99,"q":"What is the simplest way to detect delamination in a composite structure?","a":"Tap the surface with the edge of a coin. If the material is sound, the tapping will result in a clear ringing sound; but if it is delaminated, the sound will be a dull thud."},{"n":100,"q":"What type of nondestructive inspection is suitable for detecting internal damage in honeycomb material?","a":"Ultrasonic inspection."},{"n":101,"q":"What kind of repair can be made to a small damage of the core material and one face sheet of a piece of aluminum alloy honeycomb structure?","a":"A potted compound repair."},{"n":102,"q":"What special precautions must be taken when repairing a radome?","a":"Nothing must be done to the radome that will affect its electrical transparency or its aerodynamic strength."},{"n":103,"q":"How do you grind the point of a twist drill that is to be used for drilling transparent acrylic material?","a":"The cutting edge should be dubbed off to a zero rake angle, and the included angle of the tip should be ground to 140 degrees."},{"n":104,"q":"What is a warp clock in a structural repair manual?","a":"An alignment indicator to show the orientation of the plies of a composite material. The ply direction is shown in relation to a reference direction."},{"n":105,"q":"What are two advantages of laminated construction over riveted sheet metal?","a":"Light weight and rigidity."},{"n":106,"q":"What are two popular types of core material used in laminated structure?","a":"Foam and honeycomb."},{"n":107,"q":"What are two popular types of matrix material used in laminated structure?","a":"Polyester and epoxy resins."},{"n":108,"q":"What are the two parts of a polyester matrix material?","a":"Resin and catalyst."},{"n":109,"q":"What are the two parts of an epoxy matrix material?","a":"Resin and hardener."},{"n":110,"q":"What are the two types of resins used in aircraft construction?","a":"Thermoplastic and thermosetting."},{"n":111,"q":"What is necessary to cure a thermosetting resin?","a":"Heat."},{"n":112,"q":"What are three materials that may be used to reinforce the matrix material for aircraft structure?","a":"Fiberglass, Kevlar, and graphite."},{"n":113,"q":"What is meant by a unidirectional fabric?","a":"A fabric in which all of the major fibers run in the same direction."},{"n":114,"q":"What is meant by the ribbon direction of a honeycomb material?","a":"The direction in a piece of honeycomb material that is parallel to the length of the strips of material that make up the core."},{"n":115,"q":"What are two types of repair to a damaged honeycomb core composite material?","a":"Room-temperature cure repair and hot-bond repair."},{"n":116,"q":"What is meant by the shelf life of a material?","a":"The normal length of time a material can be expected to keep its usable characteristics if it is stored and not used."},{"n":117,"q":"What is meant by the pot life of a resin?","a":"The length of time a resin will remain workable after the catalyst has been added."},{"n":118,"q":"What document lists the safety hazards associated with a resin used in composite structure?","a":"The Material Safety Data Sheet for that resin."},{"n":119,"q":"Of what class of resins are aircraft windows and windshields made?","a":"Thermoplastic."},{"n":120,"q":"What type of transparent plastic material is used for most aircraft windshields?","a":"Acrylic plastic."},{"n":121,"q":"How should sheets of transparent plastic material be stored?","a":"Leave the protective paper on the material and store it tilted approximately 10 degrees from the vertical."},{"n":122,"q":"How tight should the screws be tightened when installing an acrylic windshield in a channel?","a":"Tighten the screw to a firm fit and back it off one full turn."},{"n":123,"q":"What is meant by crazing of a transparent plastic material?","a":"Tiny hair-like cracks that may not extend all of the way to the surface. Crazing is caused by stresses or chemical fumes."},{"n":124,"q":"What type of material is used to remove surface damage to a piece of acrylic resin?","a":"Micro-Mesh abrasive sheets."}]},"kilsar":{"label":"Kilsar MX Final Exam","tag":"Kilsar MX Final","cards":[{"n":1,"q":"How many fabric thicknesses will be found in a French-fell seam?","a":"Four."},{"n":2,"q":"The classification for fiberglass reinforcement material that has high resistivity and is the most common is","a":"E-glass."},{"n":3,"q":"On a semi-monocoque fuselage, the skin is reinforced by longitudinal structural members called","a":"longerons and stringers."},{"n":4,"q":"When conducting a tap test on a composite panel, which of the following sounds would indicate delamination?","a":"Dull thud."},{"n":5,"q":"Which statement concerning wood decay is correct?","a":"Any form or amount of decay is not permitted."},{"n":6,"q":"A faint line running across the grain of a wood spar generally indicates","a":"compression failure."},{"n":7,"q":"Pin knot clusters are permitted in wood aircraft structure provided","a":"they produce a small effect on grain direction."},{"n":8,"q":"One of the best ways to assure that a properly prepared batch of matrix resin has been achieved is to","a":"have mixed enough for a test sample."},{"n":9,"q":"What is the most common method of cementing transparent plastics?","a":"Soak method."},{"n":10,"q":"Fungicide and mildewcide additives are important for fabric covered aircraft, such as","a":"cotton and linen."},{"n":11,"q":"When making repairs to fiberglass, cleaning of the area to be repaired is essential for a good bond. The final cleaning should be made using","a":"MEK (methyl ethyl ketone)."},{"n":12,"q":"Which statement is true regarding a cantilever wing?","a":"No external bracing is needed."},{"n":13,"q":"Finishing tape (surface tape) is used for what purpose?","a":"To provide additional wear resistance over the edges of fabric forming structures."},{"n":14,"q":"Moisture, mildew, chemicals, and acids have no effect on","a":"glass fabric."},{"n":15,"q":"If an aircraft's transparent plastic enclosures exhibit fine cracks which may extend in a network over or under the surface or through the plastic, the plastic is said to be","a":"crazing."},{"n":16,"q":"Cabin upholstery materials installed in current standard category airplanes must","a":"be at least flame resistant."},{"n":17,"q":"Any wooden member that has been overstressed is subject to which type of failure?","a":"Compression."},{"n":18,"q":"Which of the following are benefits of using microballoons when making repairs to laminated honeycomb panels?","a":"Improved strength-to-weight ratio, less density, and lower stress concentrations."},{"n":19,"q":"When dope-proofing the parts of the aircraft structure that come in contact with doped fabric, which of the following provide an acceptable protective coating?","a":"Aluminum foil and cellulose tape."},{"n":20,"q":"Fabric rejuvenator is used to","a":"restore the condition of dope coatings."},{"n":21,"q":"Hole filling fasteners (for example, MS20470 rivets) should not be used in composite structures primarily because of the","a":"possibility of causing delamination."},{"n":22,"q":"If a new safety belt is to be installed in an aircraft, the belt must conform to the strength requirements in which document?","a":"TSO C22."},{"n":23,"q":"What is the purpose of a gusset or gusset plate used in the construction and repair of aircraft structures?","a":"To join and reinforce intersecting structural members."},{"n":24,"q":"Which parts of a semi-monocoque fuselage prevent tension and compression from bending the fuselage?","a":"Longerons and stringers."},{"n":25,"q":"Fiberglass damage that extends completely through a laminated sandwich structure","a":"may be repaired."},{"n":26,"q":"When inspecting a composite panel using the ring test/tapping method, a dull thud may indicate","a":"separation of the laminates."},{"n":27,"q":"Glue deterioration in wood aircraft structure is indicated","a":"when a joint has separated and the glue surface shows only the imprint of the wood with no wood fibers clinging to the glue."},{"n":28,"q":"Repairing advanced composites using materials and techniques traditionally used for fiberglass repairs is likely to result in","a":"an unairworthy repair."},{"n":29,"q":"Sandwich panels made of honeycomb construction are used on aircraft because this type of construction","a":"saves weight while not compromising strength."},{"n":30,"q":"What type of bit should be used to drill holes in Plexiglas?","a":"A specially modified twist drill."},{"n":31,"q":"Fiberglass laminate damage that extends completely through one facing and into the core","a":"requires the replacement of the damaged core and facing."},{"n":32,"q":"The best method of repair for a fabric-covered surface which has an L-shaped tear, each leg of which is approximately 14 inches long, is to","a":"sew with a baseball stitch from the center of the tear out toward the extremity of each leg and then dope on a patch."},{"n":33,"q":"Laminated wood spars may be substituted for solid rectangular wood spars","a":"if the same quality wood is used in both."},{"n":34,"q":"For doped and overlapping span-wise seams on a wing's leading edge, overlap the fabric at least 4 inches, and","a":"cover with finishing tape at least 4 inches wide, with the tape centered at the outside edge of the overlap seam."},{"n":35,"q":"Proper prepreg composite lay-up curing is generally accomplished by","a":"applying external heat and pressure."},{"n":36,"q":"Which fiber to resin (percent) ratio for advanced composite wet lay-ups is generally considered the best for strength?","a":"60:40."},{"n":37,"q":"Which of the following are generally characteristic of carbon/graphite fiber composites?","a":"Stiffness, high compressive strength, and corrosive effect in contact with aluminum."},{"n":38,"q":"Fiberglass laminate damage not exceeding the first layer or ply can be repaired by","a":"filling with a putty consisting of a compatible resin and clean, short glass fibers."},{"n":39,"q":"In cases of elongated bolt holes in a wood spar or cracks in the vicinity of boltholes,","a":"a new section of spar should be spliced in or the spar replaced entirely."},{"n":40,"q":"When patching a plywood skin, abrupt changes in cross-sectional areas which will develop dangerous stress concentration should be avoided by using","a":"circular or elliptical patches."},{"n":41,"q":"When necessary, what type of cutting fluid is usually acceptable for machining composite laminates?","a":"Water only."},{"n":42,"q":"The cantilever wing uses","a":"no external bracing."},{"n":43,"q":"When balsa wood is used to replace a damaged honeycomb core, the plug should be cut so that","a":"the grain is perpendicular to the skin."},{"n":44,"q":"Which is an identifying characteristic of acrylic plastics?","a":"Zinc chloride will have no effect."},{"n":45,"q":"The coefficient of expansion of most plastic enclosure materials is","a":"greater than both steel and aluminum."},{"n":46,"q":"If no scratches are visible after transparent plastic enclosure materials have been cleaned, their surfaces should be","a":"covered with a thin coat of wax."},{"n":47,"q":"When installing transparent plastic enclosures which are retained by bolts extending through the plastic material and self-locking nuts, the nuts should be","a":"tightened to a firm fit, then backed off one full turn."},{"n":48,"q":"The determining factor(s) for the selection of the correct weight of textile fabric to be used in covering any type of aircraft is the","a":"speed of the aircraft and the maximum wing loading."},{"n":49,"q":"The I-beam wooden spar is routed to","a":"reduce weight."},{"n":50,"q":"Which of the following are generally characteristic of aramid fiber (Kevlar) composites?","a":"High tensile strength and flexibility."},{"n":51,"q":"The strength and stiffness of a properly constructed composite buildup depends primarily on","a":"the orientation of the plies to the load direction."},{"n":52,"q":"Which of the following conditions will determine acceptance of wood with mineral streaks?","a":"Careful inspection fails to reveal any decay."},{"n":53,"q":"Which of the following, when added to wet resins, provide strength for the repair of damaged fastener holes in composite panels?","a":"Flox and chopped fibers."},{"n":54,"q":"Which is considered good practice concerning the installation of acrylic plastics?","a":"When rivets are used, adequate spacer or other satisfactory means to prevent excessive tightening of the frame to the plastic should be provided."},{"n":55,"q":"The strength of a well-designed and properly prepared wood splice joint is provided by the","a":"glue."},{"n":56,"q":"The strength classification of fabrics used in aircraft covering is based on","a":"tensile strength."},{"n":57,"q":"Composite fabric material is considered to be the strongest in what direction?","a":"Warp."},{"n":58,"q":"One method of inspecting a laminated fiberglass structure that has been subjected to damage is to","a":"strip the damaged area of all paint and shine a strong light through the structure."},{"n":59,"q":"The length of time that a catalyzed resin will remain in a workable state is called the","a":"pot life."},{"n":60,"q":"Servicing diagrams that show the arrangement of equipment and location of quick access doors on an aircraft can be found in the","a":"aircraft manufacturer's maintenance manual."},{"n":61,"q":"What is the material layer used within the vacuum bag pressure system to absorb excess resin during curing called?","a":"Bleeder."},{"n":62,"q":"Metal fasteners used with carbon/graphite composite structures","a":"must be constructed of material such as titanium or corrosion resistant steel."},{"n":63,"q":"A category of plastic material that is capable of softening or flowing when reheated is described as a","a":"thermoplastic."},{"n":64,"q":"How does acoustic emission testing detect defects in composite materials?","a":"By picking up the 'noise' of any deterioration that may be present."},{"n":65,"q":"What reference tool is used to determine how the fiber is to be oriented for a particular ply of fabric?","a":"Warp clock (or compass)."},{"n":66,"q":"Laminated wood is sometimes used in the construction of highly stressed aircraft components. This wood can be identified by its","a":"parallel grain construction."},{"n":67,"q":"Compression failures in wood aircraft structures are characterized by buckling of the fibers that appear as streaks on the surface","a":"at right angles to the grain."},{"n":68,"q":"The preferred way to make permanent repairs on composites is by","a":"laminating on new repair plies."},{"n":69,"q":"Which of these methods may be used to inspect fiberglass/honeycomb structures for entrapped water?","a":"X-ray and backlighting."},{"n":70,"q":"Where is information found concerning acceptable species substitutions for wood materials used in aircraft repair?","a":"AC 43.13-1."},{"n":71,"q":"When and how is finishing tape applied on a fabric-covered aircraft?","a":"Doped on after the first or second coat of dope."},{"n":72,"q":"The part of a replacement honeycomb core that must line up with the adjacent original is the","a":"ribbon direction."},{"n":73,"q":"Machine-sewn seams in aircraft covering fabrics may be of which of the following types?","a":"Folded-fell, French-fell, or plain lapped."},{"n":74,"q":"The classification for high tensile strength fiberglass used in aircraft structures is","a":"S-glass."},{"n":75,"q":"The monocoque fuselage relies largely on the strength of","a":"skin or covering."},{"n":76,"q":"When repairing large, flat surfaces with polyester resins, warping of the surface is likely to occur. One method of reducing the amount of warpage is to","a":"use short strips of fiberglass in the bonded repair."},{"n":77,"q":"Which of the following drill bit types work best when drilling an aramid fiber (Kevlar) composite laminate?","a":"Carbide W-point."},{"n":78,"q":"Superficial scars, scratches, surface abrasion, or rain erosion on fiberglass laminates can generally be repaired by applying","a":"one or more coats of suitable resin (room-temperature catalyzed) to the surface."},{"n":79,"q":"Which type of monocoque structure has the skin reinforced by a complete framework of structural members?","a":"Reinforced shell."},{"n":80,"q":"A potted compound repair on honeycomb can usually be made on damages less than","a":"1 inch in diameter."},{"n":81,"q":"Which statement about wood decay is correct?","a":"Decay is not acceptable in any form or amount."},{"n":82,"q":"When testing the strength of Grade A cotton fabric covering an aircraft that requires only intermediate grade, the minimum acceptable strength the fabric must have is","a":"70 percent of the original strength for intermediate fabric."}]}};
+const SET_KEYS = ["oral", "kilsar"];
+const BYN = {};
+SET_KEYS.forEach(k => { BYN[k] = new Map(SETS[k].cards.map(c => [c.n, c])); });
+const KEY = "sueaim-block7-v1";
+const $ = id => document.getElementById(id);
+
+function freshSet(){ return {deck:"all", goal:3, started:0, autoOne:false, notice:"", sessions:{}, history:[]}; }
+function fresh(){
+  const s = {v:1, set:"oral", view:"cards", speak:false, voice:"", rate:1, hide:false, fs:false, sets:{}};
+  SET_KEYS.forEach(k => { s.sets[k] = freshSet(); });
+  return s;
+}
+function load(){
+  try {
+    const s = JSON.parse(localStorage.getItem(KEY));
+    if (!s || s.v !== 1 || !s.sets) return null;
+    const sets = {};
+    SET_KEYS.forEach(k => {
+      const t = Object.assign(freshSet(), s.sets[k] || {}), by = BYN[k];
+      for (const d in t.sessions) {           // drop anything that no longer exists
+        const x = t.sessions[d];
+        x.ids = x.ids.filter(n => by.has(n)); x.queue = x.queue.filter(n => by.has(n)); x.later = (x.later || []).filter(n => by.has(n));
+      }
+      sets[k] = t;
+    });
+    const out = Object.assign(fresh(), s); out.sets = sets;
+    if (SET_KEYS.indexOf(out.set) < 0) out.set = "oral";
+    return out;
+  } catch (e) { return null; }
+}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+let S = load() || fresh();
+function T(){ return S.sets[S.set]; }               // progress of the set that is open (each set keeps its own)
+function byN(n){ return BYN[S.set].get(n); }
+function allIds(){ return SETS[S.set].cards.map(c => c.n); }
+
+function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function deckIds(key){
+  const ts = T();
+  if (key === "miss") return (ts.sessions.miss && ts.sessions.miss.ids) || [];
+  return key === "all" ? allIds() : [];
+}
+function deckLabel(key){ return key === "miss" ? "Missed cards" : "All " + SETS[S.set].cards.length + " · mixed"; }
+function freshOrder(list, prev){    // a new random order that never starts with the same card as the last round
+  let q = shuffle(list);
+  for (let i = 0; i < 20 && prev && prev.length && q.length > 1 && q[0] === prev[0]; i++) q = shuffle(list);
+  return q;
+}
+function newSession(list, prev){ const q = freshOrder(list, prev); return {ids:list.slice(), queue:q, order:q.slice(), later:[], right:{}, missed:[], misses:0, flipped:false, finished:false, undo:[]}; }
+function nextPass(s, last){         // end of a pass: cards that still need more "Got it"s come back in a NEW random order
+  if (s.queue.length || !(s.later && s.later.length)) return;
+  const q = shuffle(s.later); s.later = [];
+  if (q.length > 1 && q[0] === last) { const j = 1 + Math.floor(Math.random() * (q.length - 1)); [q[0], q[j]] = [q[j], q[0]]; }
+  s.queue = q;
+}
+function sess(){
+  const ts = T();
+  if (!deckIds(ts.deck).length) ts.deck = "all";
+  if (!ts.sessions[ts.deck]) ts.sessions[ts.deck] = newSession(deckIds(ts.deck));
+  return ts.sessions[ts.deck];
+}
+function current(){ const s = sess(); return s.queue.length ? byN(s.queue[0]) : null; }
+function sane(){ const s = sess(); if (!s.queue.length) nextPass(s); if (!s.queue.length && !s.finished) { s.finished = true; s.flipped = false; } return s; }
+
+function applyGoal(s, goal){        // goal changed: drop finished cards, bring back unfinished ones in a new random order
+  const keep = n => (s.right[n] || 0) < goal;
+  s.queue = s.queue.filter(keep); s.later = (s.later || []).filter(keep);
+  const have = new Set(s.queue.concat(s.later));
+  s.later = s.later.concat(shuffle(s.ids.filter(n => keep(n) && !have.has(n))));
+  nextPass(s);
+  s.flipped = false;
+  s.finished = s.queue.length === 0;
+  s.undo = [];                      // can't step back across a goal change
+}
+function dayKey(t){ var d = new Date(t); return d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate(); }
+function reviewDayCheck(){          // per set: first visit on a later day (8+ hours after you first studied it): 3x -> 1x, fresh round
+  var changed = false, now = Date.now();
+  SET_KEYS.forEach(function(k){
+    var ts = S.sets[k];
+    if (!ts.started && ts.history.length) ts.started = Math.min.apply(null, ts.history.map(function(h){ return h.t; }));
+    if (!ts.started || ts.autoOne) return;
+    if (dayKey(now) > dayKey(ts.started) && now - ts.started >= 8 * 3600 * 1000) {
+      ts.autoOne = true; ts.goal = 1; ts.notice = "review";
+      for (var d in ts.sessions) ts.sessions[d] = newSession(ts.sessions[d].ids, ts.sessions[d].order);
+      changed = true;
+    }
+  });
+  if (changed) save();
+  return changed;
+}
+function finish(s, key){
+  if (s.finished) return;
+  s.finished = true; s.flipped = false;
+  const ts = T(), when = Date.now(); s.histT = when;
+  ts.history.unshift({t:when, deck:key, goal:ts.goal, n:s.ids.length, misses:s.misses});
+  ts.history = ts.history.slice(0, 6);
+}
+
+/* ---------- actions ---------- */
+let usingKeys = false;
+document.addEventListener("keydown", () => { usingKeys = true; }, true);
+["mousedown", "touchstart"].forEach(t => document.addEventListener(t, () => { usingKeys = false; }, {capture:true, passive:true}));
+function keepInView(answer){       // phones: show the answer above the sticky buttons; bring the next question back into view
+  if ($("studyView").hidden) return;
+  var vh = window.innerHeight || document.documentElement.clientHeight;
+  var acts = document.querySelector("#studyView .actions"), ah = acts ? acts.offsetHeight : 0;
+  var r = $("card").getBoundingClientRect(), y = window.pageYOffset || document.documentElement.scrollTop || 0;
+  if (r.top < 0) { window.scrollTo(0, Math.max(0, y + r.top - 10)); return; }
+  if (answer) {
+    var over = $("cA").getBoundingClientRect().bottom - (vh - ah - 6);
+    if (over > 0) window.scrollTo(0, Math.max(0, y + Math.min(over, r.top - 10)));
+  }
+}
+function refocus(){ if (!usingKeys) return; try { $("card").focus({preventScroll:true}); } catch (e) { $("card").focus(); } }
+function flip(){
+  const s = sess(); if (s.finished || !s.queue.length || s.flipped) return;
+  s.flipped = true; save(); render(); keepInView(true); speakAnswer();
+}
+function pushUndo(s){
+  (s.undo = s.undo || []).push({queue:s.queue.slice(), later:(s.later || []).slice(), right:Object.assign({}, s.right), missed:s.missed.slice(), misses:s.misses});
+  if (s.undo.length > 25) s.undo.shift();
+}
+function back(){                    // undo the last Got it / Missed it and show that question again
+  const s = sess(), ts = T(); const u = (s.undo || []).pop(); if (!u) return;
+  if (s.finished && s.histT && ts.history[0] && ts.history[0].t === s.histT) ts.history.shift();
+  Object.assign(s, {queue:u.queue, later:u.later || [], right:u.right, missed:u.missed, misses:u.misses, flipped:false, finished:false, histT:0});
+  save(); render(); keepInView(false); speakQuestion(); refocus();
+}
+function grade(ok){
+  const s = sess(), ts = T(); if (!s.flipped || !s.queue.length) return;
+  pushUndo(s);
+  if (!ts.started) ts.started = Date.now();
+  if (ts.notice) ts.notice = "";
+  const n = s.queue.shift();
+  if (ok) {
+    s.right[n] = (s.right[n] || 0) + 1;
+    if (s.right[n] < ts.goal) (s.later = s.later || []).push(n);   // comes back in the next pass, in a new random order
+  } else {
+    s.misses++; if (!s.missed.includes(n)) s.missed.push(n);
+    if (s.queue.length < 4 && s.later && s.later.length) { s.queue = s.queue.concat(shuffle(s.later)); s.later = []; }
+    s.queue.splice(Math.min(s.queue.length, 4 + Math.floor(Math.random() * 4)), 0, n);   // back in 4–7 cards
+  }
+  nextPass(s, n);
+  s.flipped = false;
+  if (!s.queue.length) finish(s, ts.deck);
+  save(); render();
+  if (!s.finished) { keepInView(false); speakQuestion(); refocus(); }
+}
+function startDeck(key, list){
+  const ts = T();
+  ts.sessions[key] = newSession(list || deckIds(key), ts.sessions[key] && ts.sessions[key].order); ts.deck = key; S.view = "cards";
+  save(); render(); speakQuestion();
+}
+function openSet(k){                // switch between the two question sets; each keeps its own place
+  if (SET_KEYS.indexOf(k) < 0) return;
+  if (synth) synth.cancel();
+  S.set = k; save(); buildList(); render();
+  if (S.view === "cards") speakQuestion();
+}
+
+/* ---------- read aloud (browser voices) ---------- */
+const synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
+let voices = [];
+function loadVoices(){
+  if (!synth) return;
+  voices = synth.getVoices().filter(v => /^en([-_]|$)/i.test(v.lang));
+  const sel = $("voiceSel"); sel.innerHTML = "";
+  if (!voices.length) { sel.innerHTML = "<option value=''>Default</option>"; return; }
+  const score = v => (/natural|neural|enhanced|premium/i.test(v.name) ? 4 : 0) + (/^en[-_]US/i.test(v.lang) ? 2 : 0) + (/google us english|samantha|aria|jenny/i.test(v.name) ? 1 : 0);
+  if (!S.voice || !voices.some(v => v.name === S.voice)) S.voice = voices.slice().sort((a, b) => score(b) - score(a))[0].name;
+  for (const v of voices) { const o = document.createElement("option"); o.value = v.name; o.textContent = v.name.replace(/^Microsoft |^Google /, "") + " (" + v.lang + ")"; sel.appendChild(o); }
+  sel.value = S.voice;
+}
+function speechText(t){             // only what the voice says; the text on screen stays as written
+  return t.replace(/(\d+):(\d+)/g, "$1 to $2")
+          .replace(/(\w)\(s\)/g, "$1s")
+          .replace(/\bMEK\b/g, "M E K").replace(/\bTSO\b/g, "T S O").replace(/\bCAB\b/g, "C A B")
+          .replace(/\s*\/\s*/g, " or ")
+          .replace(/\s*\(\s*/g, ", ").replace(/\s*\)\s*/g, ", ")
+          .replace(/,\s*([,.?!;:])/g, "$1").replace(/\s{2,}/g, " ").trim();
+}
+function speak(text){
+  if (!S.speak || !synth || !text) return;
+  const busy = synth.speaking || synth.pending;
+  if (busy) synth.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  const v = voices.find(v => v.name === S.voice);
+  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "en-US";
+  u.rate = Number(S.rate) || 1;
+  if (busy) setTimeout(() => synth.speak(u), 60); else synth.speak(u);
+}
+function speakQuestion(){ const c = current(), s = sess(); if (c && !s.finished && S.view === "cards") speak(speechText(c.q)); }
+function speakAnswer(){ const c = current(); if (c) speak(speechText(c.a)); }
+
+/* ---------- render ---------- */
+function renderSets(){
+  Array.prototype.forEach.call(document.querySelectorAll(".sets button"), b => b.setAttribute("aria-selected", String(b.dataset.set === S.set)));
+}
+function renderChips(){
+  const ts = T(), box = $("chips"); box.innerHTML = "";
+  const all = [{key:"all", label:"All " + SETS[S.set].cards.length, sub:"mixed"}];
+  if (ts.sessions.miss && ts.sessions.miss.ids.length) all.push({key:"miss", label:"Missed", sub:String(ts.sessions.miss.ids.length), miss:true});
+  for (const d of all) {
+    const b = document.createElement("button");
+    b.className = "chip" + (d.miss ? " miss" : "");
+    b.setAttribute("aria-pressed", String(ts.deck === d.key && S.view === "cards"));
+    b.innerHTML = d.label + "<small>" + d.sub + "</small>";
+    b.onclick = () => { ts.deck = d.key; S.view = "cards"; save(); render(); speakQuestion(); };
+    box.appendChild(b);
+  }
+}
+function render(){
+  const s = sane(), ts = T(), goal = ts.goal;
+  renderSets(); renderChips();
+  $("tabCards").setAttribute("aria-selected", String(S.view === "cards"));
+  $("tabList").setAttribute("aria-selected", String(S.view === "list"));
+  $("cardsPanel").hidden = S.view !== "cards";
+  $("listPanel").hidden = S.view !== "list";
+  $("chips").hidden = S.view !== "cards";
+  Array.prototype.forEach.call(document.querySelectorAll(".goal button"), b => b.setAttribute("aria-pressed", String(Number(b.dataset.goal) === goal)));
+  $("speakBtn").hidden = !synth;
+  $("speakBtn").setAttribute("aria-pressed", String(!!S.speak));
+  $("voiceRow").hidden = !(synth && S.speak);
+  $("rateSel").value = String(S.rate);
+  $("hideBtn").setAttribute("aria-pressed", String(!!S.hide));
+  $("list").classList.toggle("hideans", !!S.hide);
+  $("notice").hidden = !(ts.notice === "review" && S.view === "cards");
+
+  const n = s.ids.length, left = new Set(s.queue.concat(s.later || [])).size, doneCount = n - left;
+  const credit = s.ids.reduce((t, id) => t + Math.min(s.right[id] || 0, goal), 0);
+  $("barFill").style.width = (n ? (s.finished ? 100 : 100 * credit / (n * goal)) : 0) + "%";
+  const got = s.ids.filter(id => (s.right[id] || 0) > 0).length;
+  $("gotNum").textContent = got; $("gotDen").textContent = n;
+  $("ptext").textContent = deckLabel(ts.deck) + " · " + (goal > 1 ? doneCount + "/" + n + " finished (" + goal + "×) · " : "") + s.misses + (s.misses === 1 ? " miss" : " misses");
+  const canBack = !!(s.undo && s.undo.length);
+  $("backBtn").disabled = !canBack;
+  $("doneBackBtn").hidden = !canBack;
+
+  $("studyView").hidden = s.finished;
+  $("doneView").hidden = !s.finished;
+  if (s.finished) {
+    $("doneText").textContent = SETS[S.set].label + ", " + deckLabel(ts.deck) + ": all " + n + " cards right " + goal + "× · " + s.misses + (s.misses === 1 ? " miss." : " misses.");
+    const pm = $("practiceMissBtn");
+    pm.hidden = !s.missed.length;
+    pm.textContent = "Practice the " + s.missed.length + (s.missed.length === 1 ? " card" : " cards") + " you missed";
+  } else {
+    const c = current(), card = $("card");
+    card.classList.toggle("flipped", s.flipped);
+    $("cTag").textContent = SETS[S.set].tag;
+    $("cNum").textContent = "#" + c.n;
+    $("cDots").innerHTML = Array.from({length:goal}, (_, i) => "<b class='" + (i < (s.right[c.n] || 0) ? "on" : "") + "'></b>").join("");
+    $("cQ").textContent = c.q;
+    $("cA").textContent = c.a;
+    $("cA").hidden = !s.flipped;
+    $("cHint").textContent = s.flipped ? "Were you right? Be honest." : "Say your answer out loud, then tap the card.";
+    $("showBtn").hidden = s.flipped;
+    $("missBtn").hidden = !s.flipped;
+    $("gotBtn").hidden = !s.flipped;
+  }
+
+  const fmt = t => new Date(t).toLocaleDateString(undefined, {weekday:"short", month:"short", day:"numeric"});
+  $("hist").textContent = ts.history.length ? "Rounds finished (" + SETS[S.set].label + "): " + ts.history.slice(0, 4).map(h => fmt(h.t) + " – " + deckLabel(h.deck) + " (" + h.goal + "×)").join("; ") : "";
+}
+function buildList(){
+  const box = $("list"), set = SETS[S.set]; box.innerHTML = "";
+  const h = document.createElement("h2"); h.textContent = set.label + " · " + set.cards.length + " questions"; box.appendChild(h);
+  for (const card of set.cards) {
+    const it = document.createElement("div"); it.className = "item";
+    const q = document.createElement("div"); q.className = "lq";
+    const b = document.createElement("b"); b.textContent = card.n + "."; q.appendChild(b); q.appendChild(document.createTextNode(card.q));
+    const a = document.createElement("div"); a.className = "la"; a.textContent = card.a;
+    a.onclick = () => { if (S.hide) a.classList.toggle("shown"); };
+    it.appendChild(q); it.appendChild(a); box.appendChild(it);
+  }
+}
+
+/* ---------- full screen ---------- */
+// Browsers only allow full screen right after a tap/click/key press, so "automatic" means:
+// once you turn it on, the page goes full screen again on your first tap after reopening it.
+var docEl = document.documentElement;
+var fsCan = !!((docEl.requestFullscreen || docEl.webkitRequestFullscreen) && (document.fullscreenEnabled || document.webkitFullscreenEnabled));
+var fsWasOn = false, fsAutoDone = false, leaving = false;
+function fsEl(){ return document.fullscreenElement || document.webkitFullscreenElement || null; }
+function fsShow(){
+  var on = !!fsEl();
+  $("fsBtn").setAttribute("aria-pressed", String(on));
+  $("fsLabel").textContent = on ? "Exit full screen" : "Full screen";
+  $("fsBtn").title = (on ? "Exit full screen" : "Full screen") + " (F)";
+}
+function fsEnter(){
+  try {
+    var r = docEl.requestFullscreen ? docEl.requestFullscreen() : docEl.webkitRequestFullscreen();
+    if (r && r.catch) r.catch(function(){ S.fs = false; save(); fsShow(); });
+  } catch (e) {}
+}
+function fsExit(){
+  try { var r = document.exitFullscreen ? document.exitFullscreen() : document.webkitExitFullscreen(); if (r && r.catch) r.catch(function(){}); } catch (e) {}
+}
+function fsToggle(){ fsAutoDone = true; if (fsEl()) { S.fs = false; save(); fsExit(); } else { S.fs = true; save(); fsEnter(); } }
+function fsChanged(){
+  var on = !!fsEl();
+  if (fsWasOn && !on && !leaving) { S.fs = false; save(); }   // you left full screen (Esc or X): stay out next time
+  fsWasOn = on; fsShow();
+}
+function fsAuto(){ if (fsAutoDone) return; fsAutoDone = true; if (S.fs && !fsEl()) fsEnter(); }
+if (fsCan) {
+  $("fsBtn").hidden = false;
+  $("fsBtn").onclick = fsToggle;
+  document.addEventListener("fullscreenchange", fsChanged);
+  document.addEventListener("webkitfullscreenchange", fsChanged);
+  window.addEventListener("pagehide", function(){ leaving = true; });
+  window.addEventListener("beforeunload", function(){ leaving = true; });
+  window.addEventListener("pageshow", function(e){ leaving = false; if (e.persisted) fsAutoDone = false; });
+  document.addEventListener("click", function(e){ if (!(e.target.closest && e.target.closest("#fsBtn"))) fsAuto(); }, true);
+  document.addEventListener("keydown", function(e){
+    if (e.altKey || e.ctrlKey || e.metaKey || (e.target.closest && e.target.closest("select, input, textarea"))) return;
+    if (e.key === "f" || e.key === "F") { e.preventDefault(); fsToggle(); return; }
+    if ([" ", "Enter", "ArrowLeft", "ArrowRight", "1", "2", "Backspace", "Delete"].indexOf(e.key) >= 0) fsAuto();
+  }, true);
+  fsShow();
+} else if (/iPhone|iPod/.test(navigator.userAgent) && !navigator.standalone) {
+  $("iosTip").hidden = false;                      // iPhone: Apple only allows full screen from the Home Screen
+}
+
+/* ---------- wire up ---------- */
+$("card").addEventListener("click", flip);
+$("card").addEventListener("keydown", e => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); flip(); } });
+$("showBtn").onclick = flip;
+$("gotBtn").onclick = () => grade(true);
+$("missBtn").onclick = () => grade(false);
+$("backBtn").onclick = back;
+$("doneBackBtn").onclick = back;
+$("againBtn").onclick = () => startDeck(T().deck, deckIds(T().deck));
+$("practiceMissBtn").onclick = () => startDeck("miss", sess().missed);
+let restartArmed = null;
+$("restartBtn").onclick = () => {
+  const btn = $("restartBtn");
+  if (!restartArmed) { btn.textContent = "Tap again to restart"; restartArmed = setTimeout(() => { restartArmed = null; btn.textContent = "Restart deck"; }, 3000); return; }
+  clearTimeout(restartArmed); restartArmed = null; btn.textContent = "Restart deck";
+  startDeck(T().deck, deckIds(T().deck));
+};
+Array.prototype.forEach.call(document.querySelectorAll(".goal button"), b => b.onclick = () => { const ts = T(); ts.goal = Number(b.dataset.goal); ts.notice = ""; for (const k in ts.sessions) applyGoal(ts.sessions[k], ts.goal); save(); render(); });
+Array.prototype.forEach.call(document.querySelectorAll(".sets button"), b => b.onclick = () => openSet(b.dataset.set));
+$("tabCards").onclick = () => { S.view = "cards"; save(); render(); };
+$("tabList").onclick = () => { S.view = "list"; if (synth) synth.cancel(); save(); render(); };
+$("hideBtn").onclick = () => { S.hide = !S.hide; Array.prototype.forEach.call(document.querySelectorAll(".la.shown"), x => x.classList.remove("shown")); save(); render(); };
+$("speakBtn").onclick = () => { if (!voices.length) loadVoices(); S.speak = !S.speak; if (!S.speak && synth) synth.cancel(); save(); render(); if (S.speak) { const s = sess(); s.flipped ? speakAnswer() : speakQuestion(); } };
+$("voiceSel").onchange = e => { S.voice = e.target.value; save(); speakQuestion(); };
+$("rateSel").onchange = e => { S.rate = Number(e.target.value); save(); speakQuestion(); };
+document.addEventListener("keydown", e => {
+  if (S.view !== "cards" || e.altKey || e.ctrlKey || e.metaKey) return;
+  if (e.target.closest && e.target.closest("button, select, input, textarea")) return;
+  const s = sess();
+  if ((e.key === " " || e.key === "Enter") && e.target === document.body && !s.flipped) { e.preventDefault(); flip(); }
+  else if (s.flipped && (e.key === "ArrowRight" || e.key === "2")) { e.preventDefault(); grade(true); }
+  else if (s.flipped && (e.key === "ArrowLeft" || e.key === "1")) { e.preventDefault(); grade(false); }
+  else if (e.key === "Backspace" || e.key === "Delete") { e.preventDefault(); back(); }
+});
+if (synth) { loadVoices(); if (typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", loadVoices); else synth.onvoiceschanged = loadVoices; }
+$("noticeOk").onclick = () => { T().notice = ""; save(); render(); };
+document.addEventListener("visibilitychange", () => { if (!document.hidden && reviewDayCheck()) render(); });
+window.addEventListener("pageshow", () => { if (reviewDayCheck()) render(); });
+reviewDayCheck();
+buildList();
+render();
+</script>
+</body>
+</html>
