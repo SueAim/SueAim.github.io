@@ -171,6 +171,60 @@ footer li{margin:2px 0}
   #studyView .actions{grid-template-columns:44px 1fr 1fr}
   .card{padding:15px 14px 14px}
 }
+.sets button small b{font-weight:800;color:var(--fg)}
+/* ---- bigger screens (iPad, Fold inner screen, laptops): wider page, bigger text, bigger card ---- */
+@media (min-width:600px){
+  body{font-size:17px}
+  .wrap{max-width:980px;padding-top:22px;padding-left:28px;padding-right:28px;padding-left:max(28px,env(safe-area-inset-left));padding-right:max(28px,env(safe-area-inset-right))}
+  header h1{font-size:34px}
+  header p{font-size:17px}
+  .sets button{font-size:18px;padding:12px 10px}
+  .sets button small{font-size:15px}
+  .tabs button{font-size:17px;padding:11px 12px}
+  .chip{font-size:17px;padding:9px 17px}
+  .chip small{font-size:15px}
+  .goal{font-size:16.5px}
+  .goal button{min-width:54px;padding:7px 12px;font-size:17px}
+  .toggle{font-size:16.5px;padding:8px 15px}
+  .gotc{font-size:17px}
+  .gotc b{font-size:34px}
+  .gotc .gd{font-size:23px}
+  .ptext,.link{font-size:15.5px}
+  .card{padding:26px 30px 22px;border-radius:22px;min-height:44vh}
+  .meta{font-size:16px;margin-bottom:16px}
+  .dots b{width:13px;height:13px}
+  .q{font-size:clamp(25px,3.3vw,34px)}
+  .card.flipped .q{font-size:clamp(18px,2.3vw,22px)}
+  .a{font-size:clamp(23px,3vw,31px);margin-top:18px;padding-top:18px}
+  .hint{font-size:16px}
+  #studyView .card .q{margin-top:auto}
+  .big{font-size:20px;min-height:62px;border-radius:16px}
+  .big.back svg{width:28px;height:28px}
+  #studyView .actions{grid-template-columns:66px 1fr 1fr;grid-gap:14px;gap:14px}
+  .keys{font-size:14.5px}
+  .done-card h2{font-size:30px}
+  .done-card p{font-size:19px}
+  .item{font-size:18px;padding:15px 18px}
+  .list h2{font-size:22px}
+  footer{font-size:16px}
+}
+/* ---- wide landscape screens (iPad sideways, laptops, desktops): choices on the left, the card fills the rest ---- */
+@media (min-width:1024px) and (orientation:landscape){
+  .wrap{max-width:1700px;padding-left:40px;padding-right:40px;padding-left:max(40px,env(safe-area-inset-left));padding-right:max(40px,env(safe-area-inset-right))}
+  .layout{display:grid;grid-template-columns:minmax(300px,380px) minmax(0,1fr);grid-gap:36px;gap:36px;align-items:start}
+  .side{position:-webkit-sticky;position:sticky;top:14px}
+  .sets{margin-top:6px}
+  .voice select{max-width:200px}
+  .card{min-height:calc(100vh - 250px)}
+  .q{font-size:clamp(28px,2.5vw,48px)}
+  .card.flipped .q{font-size:clamp(20px,1.6vw,28px)}
+  .a{font-size:clamp(26px,2.3vw,44px)}
+  .big{font-size:22px;min-height:70px}
+  #studyView .actions{grid-template-columns:80px 1fr 1fr}
+  .list{display:grid;grid-template-columns:1fr 1fr;grid-gap:12px;gap:12px;align-items:start}
+  .list h2{grid-column:1/-1;margin:4px 0 0}
+  .list .item{margin:0}
+}
 @media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -189,85 +243,94 @@ footer li{margin:2px 0}
   </header>
   <p class="tip" id="iosTip" hidden>Full screen on iPhone: tap Share, then “Add to Home Screen”, and open the flashcards from your Home Screen.</p>
 
-  <div class="sets" role="tablist" aria-label="Question set">
-    <button role="tab" data-set="oral" aria-selected="true">Block 7 Oral<small>124 questions</small></button>
-    <button role="tab" data-set="kilsar" aria-selected="false">Kilsar MX Final Exam<small>82 questions</small></button>
-  </div>
-
-  <div class="tabs" role="tablist" aria-label="View">
-    <button role="tab" id="tabCards" aria-selected="true" aria-controls="cardsPanel">Flashcards</button>
-    <button role="tab" id="tabList" aria-selected="false" aria-controls="listPanel">List</button>
-  </div>
-
-  <div class="chips" id="chips" role="group" aria-label="Deck"></div>
-
-  <main id="cardsPanel">
-    <div class="notice" id="notice" role="status" hidden>
-      <span>Welcome back! It's a review day, so “Get each card right” is now 1× and your decks start a fresh round. (You can still pick 2× or 3×.)</span>
-      <button class="link" id="noticeOk">OK</button>
-    </div>
-    <div class="row">
-      <div class="goal" role="group" aria-label="How many times to get each card right">
-        <span>Get each card right</span>
-        <button data-goal="1" aria-pressed="false">1×</button>
-        <button data-goal="2" aria-pressed="false">2×</button>
-        <button data-goal="3" aria-pressed="false">3×</button>
+  <div class="layout">
+    <aside class="side">
+      <div class="sets" role="tablist" aria-label="Question set">
+        <button role="tab" data-set="oral" aria-selected="true">Block 7 Oral<small><b>124</b> total</small></button>
+        <button role="tab" data-set="kilsar" aria-selected="false">Kilsar MX Final Exam<small><b>82</b> total</small></button>
       </div>
-      <button class="toggle" id="speakBtn" aria-pressed="false" hidden>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
-        Read aloud
-      </button>
-    </div>
-    <div class="voice" id="voiceRow" hidden>
-      <label>Voice <select id="voiceSel"></select></label>
-      <label>Speed <select id="rateSel">
-        <option value="0.85">0.85×</option><option value="1">1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option>
-      </select></label>
-    </div>
 
-    <div class="progress">
-      <div class="ptop">
-        <span class="gotc"><span class="gl">Got it</span><span class="gd"><b id="gotNum">0</b>/<span id="gotDen">124</span></span></span>
-        <button class="link" id="restartBtn">Restart deck</button>
+      <div class="tabs" role="tablist" aria-label="View">
+        <button role="tab" id="tabCards" aria-selected="true" aria-controls="cardsPanel">Flashcards</button>
+        <button role="tab" id="tabList" aria-selected="false" aria-controls="listPanel">List</button>
       </div>
-      <div class="bar"><i id="barFill"></i></div>
-      <div class="ptext"><span id="ptext"></span></div>
-    </div>
 
-    <section id="studyView">
-      <div class="card" id="card" tabindex="0">
-        <div class="meta"><span class="tag" id="cTag"></span><span class="num" id="cNum"></span><span class="dots" id="cDots" aria-hidden="true"></span></div>
-        <div class="q" id="cQ"></div>
-        <div class="a" id="cA" hidden></div>
-        <div class="hint" id="cHint">Say your answer out loud, then tap the card.</div>
-      </div>
-      <div class="actions">
-        <button class="big back" id="backBtn" aria-label="Back to the previous question" title="Back to the previous question" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></button>
-        <button class="big primary" id="showBtn">Show answer</button>
-        <button class="big bad" id="missBtn" hidden>Missed it</button>
-        <button class="big ok" id="gotBtn" hidden>Got it</button>
-      </div>
-      <p class="keys">Keyboard: Space = show answer · ← missed it · → got it · Backspace or Delete = back · F = full screen</p>
-    </section>
+      <div class="chips" id="chips" role="group" aria-label="Deck"></div>
 
-    <section id="doneView" hidden>
-      <div class="card done-card">
-        <h2>Round done</h2>
-        <p id="doneText"></p>
-        <p class="muted">Next round: after a night of sleep, in 1–2 days.</p>
-        <div class="actions col">
-          <button class="big bad" id="practiceMissBtn"></button>
-          <button class="big primary" id="againBtn">Start this deck again</button>
+      <div id="cardControls">
+        <div class="notice" id="notice" role="status" hidden>
+          <span>Welcome back! It's a review day, so “Get each card right” is now 1× and your decks start a fresh round. (You can still pick 2× or 3×.)</span>
+          <button class="link" id="noticeOk">OK</button>
         </div>
-        <button class="link" id="doneBackBtn">← Back to the last question</button>
-      </div>
-    </section>
-  </main>
+        <div class="row">
+          <div class="goal" role="group" aria-label="How many times to get each card right">
+            <span>Get each card right</span>
+            <button data-goal="1" aria-pressed="false">1×</button>
+            <button data-goal="2" aria-pressed="false">2×</button>
+            <button data-goal="3" aria-pressed="false">3×</button>
+          </div>
+          <button class="toggle" id="speakBtn" aria-pressed="false" hidden>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+            Read aloud
+          </button>
+        </div>
+        <div class="voice" id="voiceRow" hidden>
+          <label>Voice <select id="voiceSel"></select></label>
+          <label>Speed <select id="rateSel">
+            <option value="0.85">0.85×</option><option value="1">1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option>
+          </select></label>
+        </div>
 
-  <section id="listPanel" hidden>
-    <div class="listtools"><button class="toggle" id="hideBtn" aria-pressed="false">Hide answers</button></div>
-    <div class="list" id="list"></div>
-  </section>
+        <div class="progress">
+          <div class="ptop">
+            <span class="gotc"><span class="gl">Got it</span><span class="gd"><b id="gotNum">0</b>/<span id="gotDen">124</span></span></span>
+            <button class="link" id="restartBtn">Restart deck</button>
+          </div>
+          <div class="bar"><i id="barFill"></i></div>
+          <div class="ptext"><span id="ptext"></span></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="stage">
+      <div id="cardsPanel">
+        <section id="studyView">
+          <div class="card" id="card" tabindex="0">
+            <div class="meta"><span class="tag" id="cTag"></span><span class="num" id="cNum"></span><span class="dots" id="cDots" aria-hidden="true"></span></div>
+            <div class="q" id="cQ"></div>
+            <div class="a" id="cA" hidden></div>
+            <div class="hint" id="cHint">Say your answer out loud, then tap the card.</div>
+          </div>
+          <div class="actions">
+            <button class="big back" id="backBtn" aria-label="Back to the previous question" title="Back to the previous question" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></button>
+            <button class="big primary" id="showBtn">Show answer</button>
+            <button class="big bad" id="missBtn" hidden>Missed it</button>
+            <button class="big ok" id="gotBtn" hidden>Got it</button>
+          </div>
+          <p class="keys">Keyboard: Space = show answer · ← missed it · → got it · Backspace or Delete = back · F = full screen</p>
+        </section>
+
+        <section id="doneView" hidden>
+          <div class="card done-card">
+            <h2>Round done</h2>
+            <p id="doneText"></p>
+            <p class="muted">Next round: after a night of sleep, in 1–2 days.</p>
+            <div class="actions col">
+              <button class="big bad" id="practiceMissBtn"></button>
+              <button class="big primary" id="againBtn">Start this deck again</button>
+            </div>
+            <button class="link" id="doneBackBtn">← Back to the last question</button>
+          </div>
+        </section>
+      </div>
+
+    <section id="listPanel" hidden>
+      <div class="listtools"><button class="toggle" id="hideBtn" aria-pressed="false">Hide answers</button></div>
+      <div class="list" id="list"></div>
+    </section>
+    </main>
+  </div>
+
 
   <footer>
     <h3>How to study</h3>
@@ -502,6 +565,7 @@ function render(){
   $("tabCards").setAttribute("aria-selected", String(S.view === "cards"));
   $("tabList").setAttribute("aria-selected", String(S.view === "list"));
   $("cardsPanel").hidden = S.view !== "cards";
+  $("cardControls").hidden = S.view !== "cards";
   $("listPanel").hidden = S.view !== "list";
   $("chips").hidden = S.view !== "cards";
   Array.prototype.forEach.call(document.querySelectorAll(".goal button"), b => b.setAttribute("aria-pressed", String(Number(b.dataset.goal) === goal)));
@@ -534,7 +598,7 @@ function render(){
     const c = current(), card = $("card");
     card.classList.toggle("flipped", s.flipped);
     $("cTag").textContent = SETS[S.set].tag;
-    $("cNum").textContent = "#" + c.n;
+    $("cNum").textContent = "#" + c.n + " of " + SETS[S.set].cards.length;
     $("cDots").innerHTML = Array.from({length:goal}, (_, i) => "<b class='" + (i < (s.right[c.n] || 0) ? "on" : "") + "'></b>").join("");
     $("cQ").textContent = c.q;
     $("cA").textContent = c.a;
@@ -550,7 +614,7 @@ function render(){
 }
 function buildList(){
   const box = $("list"), set = SETS[S.set]; box.innerHTML = "";
-  const h = document.createElement("h2"); h.textContent = set.label + " · " + set.cards.length + " questions"; box.appendChild(h);
+  const h = document.createElement("h2"); h.textContent = set.label + " · " + set.cards.length + " total"; box.appendChild(h);
   for (const card of set.cards) {
     const it = document.createElement("div"); it.className = "item";
     const q = document.createElement("div"); q.className = "lq";
