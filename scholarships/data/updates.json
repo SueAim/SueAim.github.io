@@ -1,9 +1,29 @@
 {
-  "lastAttempt": "2026-12-04T14:03:14.408225Z",
+  "lastAttempt": "2026-12-04T14:06:19.623474Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 341,
-  "sourcesTotal": 370,
+  "sourcesChecked": 345,
+  "sourcesTotal": 372,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-04T14:06:19.623474Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/welder-training-scholarship/",
+      "at": "2026-12-04T14:06:19.623474Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
+      "at": "2026-12-04T14:06:19.623474Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-04T14:06:19.623474Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -158,26 +178,6 @@
       "provider": "mikeroweWORKS",
       "url": "https://mikeroweworks.org/scholarship/",
       "at": "2026-12-04T10:16:46.632961Z"
-    },
-    {
-      "provider": "Mary E. Smith Foundation",
-      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
-      "at": "2026-12-04T10:16:46.632961Z"
-    },
-    {
-      "provider": "Coast Guard Foundation",
-      "url": "https://coastguardfoundation.org/relief/honoring-fallen-heroes",
-      "at": "2026-12-04T10:16:46.632961Z"
-    },
-    {
-      "provider": "Coast Guard Foundation",
-      "url": "https://coastguardfoundation.org/news/apply-now-grants-for-enlisted-coast-guard-members-to-support-education-professional-training",
-      "at": "2026-12-04T10:16:46.632961Z"
-    },
-    {
-      "provider": "Coast Guard Foundation",
-      "url": "https://coastguardfoundation.org/news/apply-now-coast-guard-spouse-grants-for-education-training",
-      "at": "2026-12-04T10:16:46.632961Z"
     }
   ],
   "discovered": [],
@@ -277,11 +277,6 @@
       "httpStatus": 403
     },
     {
-      "url": "https://www.broomfieldfoundation.org/grants-scholarships/scholarships/spartan-scholarship",
-      "provider": "Broomfield Aviation Scholarship Fund · 2027 watch",
-      "error": "URLError"
-    },
-    {
       "url": "https://www.capeair.com/careers/",
       "provider": "Cape Air maintenance / TechOps careers",
       "error": "Page too short to verify content"
@@ -291,11 +286,6 @@
       "provider": "Johnson & Johnson",
       "error": "HTTP 404",
       "httpStatus": 404
-    },
-    {
-      "url": "https://www.danishsisterhood.org/scholarshipsandgrants",
-      "provider": "Danish Sisterhood · vocational certificate funding",
-      "error": "URLError"
     },
     {
       "url": "https://www.delta.com/us/en/careers/techops-careers",
@@ -349,7 +339,7 @@
     }
   ],
   "maintenance": {
-    "visibleRecords": 311,
+    "visibleRecords": 312,
     "hiddenExpired": 10,
     "hiddenMissing": 2,
     "restoredThisRun": 0,
