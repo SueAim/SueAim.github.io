@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-03",
+  "reviewed": "2026-12-04",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -16971,6 +16971,91 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-04"
       }
+    },
+    {
+      "geo": "unknown",
+      "states": [],
+      "benefit": "unconfirmed",
+      "gender": "women",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "check",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-04",
+      "added": "2026-12-04",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "id": "jlbc-volunteerism-2027",
+      "name": "Junior League of Bergen County Volunteerism Scholarship · 2027",
+      "org": "Junior League of Bergen County",
+      "url": "https://www.thejlbc.org/in-action/college-scholarships/",
+      "amount": "$1,500 · check payee unconfirmed",
+      "value": 1500,
+      "status": "upcoming",
+      "opens": "2027-01-01",
+      "deadline": "2027-03-15",
+      "monetaryAward": true,
+      "requirements": "Female HIGH-SCHOOL SENIOR demonstrating community service, planning accredited college, university or trade school after graduation. Children of JLBC members excluded. Education: trade-school study expressly accepted; no completed college degree required. This high-school entry route is separate from current AIM enrollment. No county/state residence rule or named major restriction appears in the reviewed terms; confirm particular school/program acceptance and citizenship conditions.",
+      "note": "Sponsor announces January 1–March 15, 2027; not open yet. Page calls it a 2026 window, but dates and the 2027 application agree. Submit one PDF with volunteer history, essays, activities/work, recommendation, transcript and signatures; finalists may interview in person or by Zoom. Winner notified mid-April and invited to receive a check; payee/payment destination unspecified. Outside confirmed AIM counts.",
+      "references": [
+        "https://resources.finalsite.net/images/v1794938471/bectonhsorg/bjmhtelfoh2htbb4fskp/JLBC2026-2027ScholarshipApplication.pdf"
+      ],
+      "eligibility": {
+        "citizenship": "Not published in reviewed criteria; confirm current rules.",
+        "age": "Female high-school senior; numerical age limit not published.",
+        "source": "https://www.thejlbc.org/in-action/college-scholarships/"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "training",
+      "gender": "women",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": 18,
+      "maxAge": null,
+      "stage": "check",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-04",
+      "added": "2026-12-04",
+      "provider": "foundation",
+      "relocation": true,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "id": "rvwa-bill-stewart-scholarship-watch",
+      "name": "RVWA Bill Stewart Scholarship · reopening watch",
+      "org": "RV Women's Alliance Charitable Foundation",
+      "url": "https://rvwa.org/rvwa-charitable-foundation/bill-stewart-scholarship/",
+      "amount": "RVWA Level 1 or 2 course and initial tests · no independent cash value",
+      "value": null,
+      "status": "closed",
+      "opens": null,
+      "deadline": "2026-10-31",
+      "workLocation": "Five online weeks plus one in-person week at RVTI, Elkhart, Indiana.",
+      "requirements": "Women 18+ in the RV industry; RVWA membership required for the classes. New technicians and other RV-industry roles may qualify. Education: RVWA/RVTI Level 1 or 2 technician certification, not AIM tuition. Level 2 requires Level 1 certification. College-degree level, major and prior-degree exclusions are not published; confirm current rules. No NJ exclusion is published; hybrid training requires Indiana attendance.",
+      "note": "CLOSED: last published scholarship deadline October 31, 2026; next funding dates unannounced. Course admission for January/February 2027 does not establish reopened funding. Award covers a Level 1 OR Level 2 class and initial tests; no independent monetary value or retest coverage. PDF requires enrollment within 180 days, while course page says one calendar year: confirm before relying on either. Recommendation required. Participants arrange transport; travel/lodging funding unverified. No wages or guaranteed employment. Outside confirmed AIM counts.",
+      "references": [
+        "https://rvwa.org/wp-content/uploads/2025/12/BSS-application.pdf",
+        "https://rvwa.org/events/rv-systems-classes/"
+      ],
+      "eligibility": {
+        "citizenship": "No citizenship/permanent-residence rule published; verify before applying.",
+        "age": "18 or older.",
+        "source": "https://rvwa.org/wp-content/uploads/2025/12/BSS-application.pdf"
+      }
     }
   ],
   "resources": [
@@ -18653,6 +18738,21 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-04"
       }
+    },
+    {
+      "name": "Junior League of Bergen County · volunteerism scholarship",
+      "url": "https://www.thejlbc.org/in-action/college-scholarships/",
+      "note": "Female high-school seniors; accredited trade schools accepted. January 1–March 15, 2027 announced; outside current-AIM counts."
+    },
+    {
+      "name": "RVWA Charitable Foundation · Bill Stewart Scholarship",
+      "url": "https://rvwa.org/rvwa-charitable-foundation/bill-stewart-scholarship/",
+      "note": "Women RV-industry members; RVWA/RVTI course and initial testing award. Published 2026 funding deadlines passed; watch next scholarship cycle, separately from course admission."
+    },
+    {
+      "name": "RVWA · women's RV systems classes",
+      "url": "https://rvwa.org/events/rv-systems-classes/",
+      "note": "Hybrid classes include Indiana attendance. Current course applications do not prove scholarship funding is open. RV certification is separate from AIM A&P study."
     }
   ],
   "notes": [
