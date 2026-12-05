@@ -1,9 +1,59 @@
 {
-  "lastAttempt": "2026-12-05T13:12:28.743815Z",
+  "lastAttempt": "2026-12-05T20:33:08.192454Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 348,
+  "sourcesChecked": 347,
   "sourcesTotal": 374,
   "changes": [
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "Family Resource Network NJ disability scholarships",
+      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "The Lisa Michelle Memorial Fund",
+      "url": "https://thelmmfund.org/scholarships/how-to-apply/",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2026-12-05T20:33:08.192454Z"
+    },
     {
       "provider": "Military OneSource SpouseWorks · credential funding",
       "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
@@ -127,56 +177,6 @@
     {
       "provider": "Scholarship America",
       "url": "https://scholarshipamerica.org/scholarship/veteranscholarship/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "Sempra / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/sempra/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "Modern Woodmen of America / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/modernwoodmenhs/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "Modern Woodmen of America / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/modernwoodmen21/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "Milliman / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/milliman-opportunity-us/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/essentialvisionaries/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "Burger King Foundation / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/burgerking/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "Point Foundation",
-      "url": "https://pointfoundation.org/scholarships/cte",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
       "at": "2026-12-04T20:53:58.219823Z"
     }
   ],
@@ -308,6 +308,11 @@
       "provider": "NGPA",
       "error": "HTTP 403",
       "httpStatus": 403
+    },
+    {
+      "url": "https://www.pwanj.com/scholarships/",
+      "provider": "Public Works Association of New Jersey",
+      "error": "URLError"
     },
     {
       "url": "https://www.rolltoroll.org/wise-scholarship",
