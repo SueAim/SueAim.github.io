@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-04",
+  "reviewed": "2026-12-05",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -17132,6 +17132,90 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-04"
       }
+    },
+    {
+      "org": "Ball Corporation",
+      "url": "https://scholarships.ball.com/apply/",
+      "amount": "$5,000 USD annually · renewal conditions apply",
+      "value": 5000,
+      "status": "open",
+      "opens": null,
+      "deadline": "2027-02-19",
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": "ball-employee-family-2027",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-05",
+      "added": "2026-12-05",
+      "provider": "parts",
+      "relocation": false,
+      "career": "none",
+      "fit": "degree-check",
+      "recurring": true,
+      "references": [
+        "https://scholarships.ball.com/"
+      ],
+      "eligibility": {
+        "citizenship": "Not specified.",
+        "age": "See education-stage requirements.",
+        "source": "https://scholarships.ball.com/apply/"
+      },
+      "id": "ball-john-w-fisher-2027",
+      "name": "Ball John W. Fisher Scholarship · 2027",
+      "gender": "all",
+      "requirements": "Ball employee’s child: parent full-time >6 months; stepchild support/household conditions; officers’ children excluded. Secondary final-year or beyond, academic merit, next-year study. Education: trade school accepted, no degree enrollment mandated. Second-bachelor/advanced study after bachelor’s excluded; prior-degree certificate eligibility and AIM campus approval unconfirmed. No named major restriction published.",
+      "note": "Deadline February 19, 2027, 11:59 p.m. MST includes recommendation/transcripts. Shared portal, one award/person. Continued parental employment required, exceptions apply. Renewable up to four years or bachelor’s completion; education/living costs allowed. Payment destination unpublished. Outside confirmed AIM counts."
+    },
+    {
+      "org": "Ball Corporation",
+      "url": "https://scholarships.ball.com/apply/",
+      "amount": "$5,000 USD annually · renewal conditions apply",
+      "value": 5000,
+      "status": "open",
+      "opens": null,
+      "deadline": "2027-02-19",
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": "ball-employee-family-2027",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-05",
+      "added": "2026-12-05",
+      "provider": "parts",
+      "relocation": false,
+      "career": "none",
+      "fit": "degree-check",
+      "recurring": true,
+      "references": [
+        "https://scholarships.ball.com/"
+      ],
+      "eligibility": {
+        "citizenship": "Not specified.",
+        "age": "See education-stage requirements.",
+        "source": "https://scholarships.ball.com/apply/"
+      },
+      "id": "ball-lisa-pauley-women-manufacturing-2027",
+      "name": "Ball Lisa Pauley Women in Manufacturing Scholarship · 2027",
+      "gender": "women",
+      "requirements": "Ball employee’s child: parent full-time >6 months; stepchild support/household conditions; officers’ children excluded. Secondary final-year or beyond, academic merit, next-year study. Education: trade school accepted, no degree enrollment mandated. Second-bachelor/advanced study after bachelor’s excluded; prior-degree certificate eligibility and AIM campus approval unconfirmed. Women pursuing business, science, technology, engineering, math or manufacturing careers; A&P field approval unconfirmed.",
+      "note": "Deadline February 19, 2027, 11:59 p.m. MST includes recommendation/transcripts. Shared portal, one award/person. Continued parental employment required, exceptions apply. Renewable up to four years or bachelor’s completion; education/living costs allowed. Payment destination unpublished. Outside confirmed AIM counts."
     }
   ],
   "resources": [
@@ -18878,6 +18962,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-04"
       }
+    },
+    {
+      "name": "Ball Corporation · employee-family scholarships",
+      "url": "https://scholarships.ball.com/",
+      "note": "John W. Fisher and women-focused Lisa Pauley awards accept trade schools for eligible employee children. Separate from Ball Foundation/SKILLED Nation; shared portal, one award per applicant. Current deadline February 19, 2027."
     }
   ],
   "notes": [
