@@ -1,9 +1,74 @@
 {
-  "lastAttempt": "2026-12-06T13:22:26.273868Z",
+  "lastAttempt": "2026-12-06T20:35:20.251196Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
   "sourcesChecked": 349,
   "sourcesTotal": 375,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "National Military Family Association",
+      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "Schneider Electric / SKILLED Nation",
+      "url": "https://skilled-nation.org/partner/sescholarship",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "SKILLED Nation · Bies Family Automotive Scholarship",
+      "url": "https://skilled-nation.org/partner/biesscholarship",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "The Ball Foundation / SKILLED Nation",
+      "url": "https://skilled-nation.org/partner/ballscholarship",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "SKILLED Nation · broader trade scholarship sponsors",
+      "url": "https://skilled-nation.org/apply/start",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2026-12-06T20:35:20.251196Z"
+    },
     {
       "provider": "Family Resource Network NJ disability scholarships",
       "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
@@ -113,71 +178,6 @@
       "provider": "AWS Foundation · welding education awards",
       "url": "https://www.aws.org/career-resources/students/scholarships/",
       "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "ASME — engineering and technical-degree scholarship applications",
-      "url": "https://www.asme.org/asme-programs/students-and-faculty/scholarships",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "Women in Flavor & Fragrance Commerce",
-      "url": "https://wffc.org/membership/scholarships/",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "TurnToTrades Apprenticeship Foundation",
-      "url": "https://turntotrades.com/apply",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "The Lisa Michelle Memorial Fund",
-      "url": "https://thelmmfund.org/scholarships/how-to-apply/",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "mikeroweWORKS",
-      "url": "https://mikeroweworks.org/scholarship/",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "flyExclusive current roles",
-      "url": "https://flyexclusive.com/job-openings",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "Elliott Aviation careers",
-      "url": "https://elliottaviation.com/about-us/careers/",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "NSHSS Foundation",
-      "url": "https://www.nshss.org/scholarships/s/nshss-foundation-makers-and-builders-award/",
-      "at": "2026-12-04T20:53:58.219823Z"
-    },
-    {
-      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
-      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
-      "at": "2026-12-04T20:53:58.219823Z"
     }
   ],
   "discovered": [],
