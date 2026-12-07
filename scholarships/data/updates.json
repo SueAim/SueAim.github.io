@@ -1,9 +1,54 @@
 {
-  "lastAttempt": "2026-12-06T20:35:20.251196Z",
+  "lastAttempt": "2026-12-07T13:46:52.453934Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 349,
-  "sourcesTotal": 375,
+  "sourcesChecked": 343,
+  "sourcesTotal": 382,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
+    {
+      "provider": "National Military Family Association",
+      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
+    {
+      "provider": "AWS Foundation · welding education awards",
+      "url": "https://www.aws.org/career-resources/students/scholarships/",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
+    {
+      "provider": "Wings Over America Scholarship Foundation",
+      "url": "https://woasf.org/scholarships",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
+    {
+      "provider": "flyExclusive current roles",
+      "url": "https://flyexclusive.com/job-openings",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
+    {
+      "provider": "Baloo Living · Dream Builder Grant",
+      "url": "https://balooliving.com/pages/scholarship",
+      "at": "2026-12-07T13:46:52.453934Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -133,51 +178,6 @@
       "provider": "American Welding Society Foundation",
       "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
       "at": "2026-12-05T20:33:08.192454Z"
-    },
-    {
-      "provider": "Women in Flavor & Fragrance Commerce",
-      "url": "https://wffc.org/membership/scholarships/",
-      "at": "2026-12-05T20:33:08.192454Z"
-    },
-    {
-      "provider": "The Lisa Michelle Memorial Fund",
-      "url": "https://thelmmfund.org/scholarships/how-to-apply/",
-      "at": "2026-12-05T20:33:08.192454Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-05T20:33:08.192454Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-05T20:33:08.192454Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-05T20:33:08.192454Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-05T20:33:08.192454Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "American Welding Society Foundation",
-      "url": "https://www.aws.org/career-resources/students/scholarships/welder-training-scholarship/",
-      "at": "2026-12-05T13:12:28.743815Z"
-    },
-    {
-      "provider": "AWS Foundation · welding education awards",
-      "url": "https://www.aws.org/career-resources/students/scholarships/",
-      "at": "2026-12-05T13:12:28.743815Z"
     }
   ],
   "discovered": [],
@@ -225,8 +225,29 @@
       "httpStatus": 429
     },
     {
+      "url": "https://collisionrepaireducationfoundation.org/students-scholarships/",
+      "provider": "3M / Collision Repair Education Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://energyeducation.org/scholarships/",
+      "provider": "Energy Education Foundation · energy and women-in-STEM awards",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://fostersoutriders.com/project/scholarships-for-the-trades/",
+      "provider": "Foster’s Outriders — trade-school scholarship source",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
+      "error": "HTTP 429",
+      "httpStatus": 429
+    },
+    {
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "provider": "OBAP",
       "error": "Page too short to verify content"
     },
     {
@@ -235,8 +256,23 @@
       "error": "Page too short to verify content"
     },
     {
+      "url": "https://pinofoundation.org/scholarships/",
+      "provider": "Pino Family Foundation · aviation maintenance scholarship",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://raa.org/the-regional-airline-association-scholarship-foundation-now-accepting-applications-for-the-2026-scholarship/",
+      "provider": "Regional Airline Association scholarship source",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://standardaero.com/aboutus/careers/",
       "provider": "StandardAero careers / technical training",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://thearafoundation.org/scholarships/",
+      "provider": "ARA Foundation · rental-industry trade scholarship source",
       "error": "Page too short to verify content"
     },
     {
@@ -258,16 +294,41 @@
       "httpStatus": 503
     },
     {
+      "url": "https://verticalavi.org/vertical-aviation-career-pathways/vai-scholarships/",
+      "provider": "Vertical Aviation International",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://w3.ameriflight.com/ap-mechanics/",
+      "provider": "Ameriflight",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://wandaalstonfoundation.org/scholarship",
       "provider": "Wanda Alston Foundation / Tagg emergency education aid",
       "error": "HTTP 404",
       "httpStatus": 404
     },
     {
+      "url": "https://wffc.org/membership/scholarships/",
+      "provider": "Women in Flavor & Fragrance Commerce",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://www.aauw.org/resources/programs/fellowships-grants/career-development-grants/",
       "provider": "AAUW",
       "error": "HTTP 403",
       "httpStatus": 403
+    },
+    {
+      "url": "https://www.bgcf.org/all-scholarships/",
+      "provider": "Blue Grass Community Foundation",
+      "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://www.bgcf.org/scholarships/",
+      "provider": "Blue Grass Community Foundation · current scholarship timeline",
+      "error": "Page too short to verify content"
     },
     {
       "url": "https://www.capeair.com/careers/",
@@ -326,13 +387,18 @@
       "httpStatus": 403
     },
     {
+      "url": "https://www.timeforchangefoundation.org/services/",
+      "provider": "Time for Change · New Horizon scholarship eligibility check",
+      "error": "Page too short to verify content"
+    },
+    {
       "url": "https://www.vanmeterinc.com/company/community/spark-your-success-scholarship",
       "provider": "Van Meter Inc.",
       "error": "Page too short to verify content"
     }
   ],
   "maintenance": {
-    "visibleRecords": 312,
+    "visibleRecords": 317,
     "hiddenExpired": 12,
     "hiddenMissing": 2,
     "restoredThisRun": 0,
