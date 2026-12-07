@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-06",
+  "reviewed": "2026-12-07",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -8720,7 +8720,7 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-11-24",
+      "reviewed": "2026-12-07",
       "added": "2026-11-07",
       "recurring": true,
       "group": "skilled-nation-universal",
@@ -8736,8 +8736,8 @@
       "name": "Schneider Electric SKILLED Scholarship",
       "org": "Schneider Electric / SKILLED Nation",
       "url": "https://skilled-nation.org/partner/sescholarship",
-      "requirements": "Currently enrolled in an approved U.S. trades program, with training ending at least six weeks after the deadline, and pursuing an energy technology career. Eligible examples include facilities maintenance, electrical systems, HVAC, building automation and energy management. No completed degree is specified and current graduate study is excluded under the shared rules. Employees, spouses and dependents are excluded. AIM NJ aircraft maintenance alone is not confirmed.",
-      "note": "CLOSED: November 10, 2026 deadline. The current sponsor page links to an INTEREST LIST, not an open application; no next-round dates are announced. Uses the shared SKILLED Nation application when open. Paid to the school or training center and must be used within a year of acceptance. The sponsor’s optional career community is separate from selection and does not guarantee employment.",
+      "requirements": "Currently enrolled in an approved U.S. trades program, with training ending at least six weeks after the deadline, and pursuing an energy technology career. Eligible examples include facilities maintenance, electrical systems, HVAC, building automation and energy management. No completed degree is specified and current graduate study is excluded under the shared rules. Employees, spouses and dependents are excluded. AIM NJ aircraft maintenance alone is not confirmed. Prior-degree certificate eligibility requires confirmation.",
+      "note": "2026 round CLOSED November 10. Sponsor now announces a 2027 launch, without a month/date; remains a closed reopening watch until more precise intake evidence. Interest list is not an application. School-paid support when awarded, use within a year; optional career community does not guarantee employment.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-06T20:35:20.251196Z",
@@ -8828,25 +8828,26 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-11-07",
+      "reviewed": "2026-12-07",
       "added": "2026-11-07",
       "recurring": true,
       "group": "skilled-nation-universal",
       "ai": "unknown",
       "opens": null,
-      "deadline": null,
-      "status": "rolling",
+      "deadline": "2026-12-31",
+      "status": "open",
       "references": [
         "https://skilled-nation.org/apply/start",
         "https://webportalapp.com/sp/login/skillpointefoundation_homedepot-pathtopro",
-        "https://skilled-nation.org/apply/faqs"
+        "https://skilled-nation.org/apply/faqs",
+        "https://www.pathtopro.com/foundation/"
       ],
       "id": "home-depot-path-to-pro-construction",
       "name": "The Home Depot Foundation Path to Pro Scholarship",
       "org": "The Home Depot Foundation / SKILLED Nation",
-      "url": "https://www.pathtopro.com/foundation/",
-      "requirements": "High school senior, graduate or GED recipient pursuing approved U.S. construction trade training, such as carpentry, electrical, plumbing, HVAC or construction management. Confirm the current two-year institution rule in the program tile. No completed college degree is required in the published description. Sponsor employees and dependents use a separate program. AIM NJ aircraft maintenance is outside the published construction scope.",
-      "note": "Sponsor says applications are accepted year-round. The old Path to Pro portal confirms the move to SKILLED Nation and shows the $2,500 award. Apply through the new shared portal. Scholarship is paid first to the school or training program.",
+      "url": "https://skilled-nation.org/partner/hdfscholarship",
+      "requirements": "High-school senior, graduate or GED recipient enrolled/planning approved U.S. construction-trade training; U.S. citizen or legal resident. Training must finish at least six weeks after the deadline. Published examples include carpentry, construction management, electrical, HVAC and plumbing. Education: no completed college degree specified; exact school/certificate and prior-degree conditions need portal confirmation. AIM aircraft maintenance acceptance is unverified; outside confirmed AIM counts.",
+      "note": "Current administrator page specifies December 31, 2026, replacing the previous year-round description. $2,500 paid first to the school/training institution through the Universal Application. Tools and eligible education costs may be supported. The Southern California program is separate.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-06T20:35:20.251196Z",
@@ -17240,6 +17241,228 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-06"
       }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": 18,
+      "maxAge": null,
+      "stage": "check",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-07",
+      "added": "2026-12-07",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "opens": null,
+      "deadline": "2026-08-15",
+      "id": "431-exchange-legacy-watch",
+      "name": "431 Exchange Scholarship · out-of-state legacy watch",
+      "org": "The 431 Exchange",
+      "url": "https://431exchange.org/scholarship",
+      "amount": "$1,431 · payment destination unconfirmed",
+      "value": 1431,
+      "status": "closed",
+      "requirements": "NJ route is ONLY for descendants or relatives of an Adult Education Center graduate from 1965–1972: these legacy applicants are exempt from Louisiana residence, high-school and school-location rules. Age 18+, financial need, vocational/trade or college enrollment. Education: vocational study accepted; no completed college degree required; major/prior-degree conditions unpublished. Confirm AIM program approval when a new round opens.",
+      "note": "CLOSED August 15, 2026; next dates unannounced. Twice-yearly program; first 100 qualified applications considered. Previous winners use the separate $431 Lift route. Essays, two nonfamily references, finalist enrollment proof and Zoom interview. Funds may cover education/living expenses; payee unconfirmed. Not a general nationwide award. Outside confirmed current AIM counts.",
+      "eligibility": {
+        "citizenship": "Applicant-specific citizenship/status conditions require confirmation; published program/lineage rules apply.",
+        "age": "See published age/education requirements.",
+        "source": "https://431exchange.org/scholarship"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [
+        "Native American / Alaska Native community"
+      ],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "check",
+      "group": "mycache-vocational",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-07",
+      "added": "2026-12-07",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "opens": null,
+      "deadline": null,
+      "id": "bst-bsnc-vocational-award",
+      "name": "Beringia Settlement Trust · vocational training award",
+      "org": "Bering Straits Native Corporation / Beringia Settlement Trust",
+      "url": "https://beringstraits.com/scholarship/",
+      "amount": "Up to $2,000 per semester · vocational route",
+      "value": 2000,
+      "status": "rolling",
+      "ethnicity": [
+        "Native American / Alaska Native community"
+      ],
+      "requirements": "Original BSNC shareholder or qualifying direct lineal descendant; financial need after other aid. Regional residence is NOT required. Education: high-school diploma/GED, vocational enrollment, GPA 2.0; GPA waived if out of high school over 10 years, diploma proof still required. No completed college degree required; prior-degree exclusions unpublished. Submit course cost, schedule, credits/hours and duration.",
+      "note": "Vocational applications due SIX WEEKS BEFORE training starts; confirm whether already-started AIM study or a later term can qualify. Up to $2,000/semester; payment destination unconfirmed. Use shared MyCache vocational portal with organization-specific documentation, not the December 1 higher-education deadline. Outside confirmed current AIM counts.",
+      "references": [
+        "https://my-cache.org/requirements-amounts/",
+        "https://my-cache.org/faqs/",
+        "https://webportalapp.com/sp/login/my-cache_votech_scholarships"
+      ],
+      "eligibility": {
+        "citizenship": "Applicant-specific citizenship/status conditions require confirmation; published program/lineage rules apply.",
+        "age": "No numerical age limit published; see education requirements.",
+        "source": "https://beringstraits.com/scholarship/"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [
+        "Native American / Alaska Native community"
+      ],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "check",
+      "group": "mycache-vocational",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-07",
+      "added": "2026-12-07",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "opens": null,
+      "deadline": null,
+      "id": "kawerak-out-of-region-vocational-grant",
+      "name": "Kawerak · one-time out-of-region training grant",
+      "org": "Kawerak, Inc.",
+      "url": "https://kawerak.org/education-services/vocational-training-assistance/",
+      "amount": "Up to $750 once · out-of-region route",
+      "value": 750,
+      "status": "rolling",
+      "ethnicity": [
+        "Native American / Alaska Native community"
+      ],
+      "requirements": "Kawerak-consortium tribal members who moved outside the region/Alaska may apply for the ONE-TIME $750 exception; additional restrictions require sponsor confirmation. General rules include financial need, unemployment/underemployment, limited job skills, other-aid applications and willingness to drug-test. Education: accredited certificate/degree training; no completed college degree required, prior-degree exclusions unpublished. Under-18 applicants need diploma/GED; otherwise age 18+.",
+      "note": "Apply six weeks before training begins. Standard schedule is 30+ hours/week Monday–Friday; weekends or fewer hours require individual approval. Confirm exception rules, current AIM eligibility and payment route before relying on funding. Covers training costs; regional $1,500/$3,000 awards are NOT the NJ exception. Shared MyCache plus supplemental packet; case management/follow-up, no guaranteed job. Outside confirmed AIM counts.",
+      "references": [
+        "https://my-cache.org/",
+        "https://kawerak.org/download/vocational-training-supplemental-information-forms/?tmstv=1754438259"
+      ],
+      "eligibility": {
+        "citizenship": "Applicant-specific citizenship/status conditions require confirmation; published program/lineage rules apply.",
+        "age": "No numerical age limit published; see education requirements.",
+        "source": "https://kawerak.org/education-services/vocational-training-assistance/"
+      }
+    },
+    {
+      "geo": "unknown",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": 17,
+      "maxAge": null,
+      "stage": "check",
+      "group": "skilled-nation-universal",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-07",
+      "added": "2026-12-07",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "opens": "2027-01-01",
+      "deadline": null,
+      "id": "skilled-nation-general-2027",
+      "name": "SKILLED Nation Scholarship · January 2027 launch",
+      "org": "SKILLED Nation",
+      "url": "https://skilled-nation.org/partner/skillednation",
+      "amount": "2027 amount not published",
+      "value": null,
+      "status": "upcoming",
+      "requirements": "Aspiring skilled professionals pursuing approved community-college, technical-college, trade-school or other training. Published pathways include automotive, HVAC, welding, energy and construction. Education: vocational training accepted; no completed college degree required; current graduate study excluded by general rules. Prior-degree and geographic/program criteria must be checked in the portal. AIM A&P is not named.",
+      "note": "Announced January 1, 2027 opening; rolling review after launch until funds exhausted. Interest list is not an application. Amount and final award-specific terms need confirmation. Payment goes to the approved institution for eligible education/access costs. Shared Universal Application; outside confirmed AIM counts.",
+      "references": [
+        "https://skilled-nation.org/apply/start",
+        "https://skilled-nation.org/apply/faqs"
+      ],
+      "eligibility": {
+        "citizenship": "Applicant-specific citizenship/status conditions require confirmation; published program/lineage rules apply.",
+        "age": "See published age/education requirements.",
+        "source": "https://skilled-nation.org/partner/skillednation"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": 17,
+      "maxAge": null,
+      "stage": "check",
+      "group": "skilled-nation-universal",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-07",
+      "added": "2026-12-07",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "opens": "2027-01-01",
+      "deadline": null,
+      "id": "skilled-nation-health-2027",
+      "name": "SKILLED Nation Health Scholarship · January 2027 launch",
+      "org": "SKILLED Nation",
+      "url": "https://skilled-nation.org/partner/skillednationhealth",
+      "amount": "$2,500 · healthcare training",
+      "value": 2500,
+      "status": "upcoming",
+      "requirements": "U.S. applicants age 17+ pursuing approved healthcare certificate, diploma or associate-degree training that does not require a four-year degree. Examples include nursing assistance, medical/dental assistance, imaging, EMT/paramedic, pharmacy or laboratory technician training. Some pathways need prior credentials. No completed college degree is universally required; prior-degree conditions need confirmation. Current graduate study excluded under general rules. This funds healthcare, not AIM A&P.",
+      "note": "Announced January 1, 2027 opening; rolling deadline after launch. Interest list only today. $2,500 paid to the institution after verified enrollment; proof due within 12 months of award. Shared Universal Application and program-specific criteria; state licensing/clinical requirements vary. Outside confirmed AIM counts.",
+      "references": [
+        "https://skilled-nation.org/apply/start",
+        "https://skilled-nation.org/apply/faqs"
+      ],
+      "eligibility": {
+        "citizenship": "Applicant-specific citizenship/status conditions require confirmation; published program/lineage rules apply.",
+        "age": "See published age/education requirements.",
+        "source": "https://skilled-nation.org/partner/skillednationhealth"
+      }
     }
   ],
   "resources": [
@@ -17710,7 +17933,7 @@
     {
       "name": "SKILLED Nation · broader trade scholarship sponsors",
       "url": "https://skilled-nation.org/apply/start",
-      "note": "General-trade sources include Home Depot, Ball, Schneider Electric, DEWALT, Ford and others. Each award has different trade, location and opening rules; an interest list is not an open scholarship. A&P eligibility needs individual confirmation.",
+      "note": "New announcements: general and Health programs January 1, 2027; DEWALT U.S. mid-January 2027; GE Vernova February 1, 2027. Pulte, Schneider, Norfolk Southern, 3M and Southwire say 2027 without precise dates. Future announcements/interest lists are not open applications; fields and school/geographic rules differ.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-06T20:35:20.251196Z",
@@ -19018,6 +19241,21 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-06"
       }
+    },
+    {
+      "name": "MyCache · vocational requirements and funding",
+      "url": "https://my-cache.org/requirements-amounts/",
+      "note": "BST permits eligible shareholder descendants outside Alaska; Kawerak has a restricted $750 out-of-region exception. Shared portal, organization-specific terms and deadlines; no generic Alaska-resident requirement may be assumed for every partner."
+    },
+    {
+      "name": "The 431 Exchange · legacy-family reopening watch",
+      "url": "https://431exchange.org/scholarship",
+      "note": "Closed Fall 2026. Historical AEC graduate relatives/descendants are exempt from Louisiana residence and school-location rules. Next dates unannounced."
+    },
+    {
+      "name": "NAEMT Foundation · EMR/EMT training scholarships",
+      "url": "https://www.naemt.org/about-naemt/naemt-foundation/foundation-scholarships",
+      "note": "Annual March 1–April 30 window; next dated application not yet verified. Up to $1,000 school-paid for EMR/EMT training, contract/completion and possible repayment obligations. Separate from aviation training."
     }
   ],
   "notes": [
