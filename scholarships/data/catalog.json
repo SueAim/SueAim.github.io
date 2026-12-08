@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-07",
+  "reviewed": "2026-12-08",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -17518,6 +17518,89 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-07"
       }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-08",
+      "added": "2026-12-08",
+      "provider": "association",
+      "relocation": false,
+      "career": "none",
+      "fit": "potential",
+      "recurring": true,
+      "opens": null,
+      "deadline": "2027-02-09",
+      "id": "fcsla-vocational-trade-technical-2027",
+      "name": "FCSLA Life Vocational / Trade / Technical Scholarship",
+      "org": "FCSLA Life",
+      "url": "https://www.fcsla.com/fraternal-department/annual-scholarship-program/",
+      "amount": "$2,000",
+      "value": 2000,
+      "status": "open",
+      "requirements": "Member in good standing for three years, with a policy in the applicant’s own name: permanent life coverage of at least $1,000, term coverage of at least $5,000, or an annuity certificate. Education: high school diploma/GED; accredited U.S. certificate, diploma or associate program, at least 12 clock or credit hours. Currently enrolled or enrolling within six months of the deadline. Earned bachelor’s/advanced degrees and current bachelor’s/advanced-degree enrollment are excluded. Previous FCSLA vocational or undergraduate-college scholarship recipients are ineligible. Qualifying Z-Branch members may apply.",
+      "note": "Up to six $2,000 awards for 2027–28 school expenses. Postmark or electronic-receipt deadline: February 9, 2027. Joint student/school check around July 1; tuition, books, fees and required supplies/equipment only. Withdrawal requires repayment. Official transcript, nonfamily recommendation, approximately 500-word autobiographical statement and enrollment proof required. No A&P certificate or college degree is required for the vocational route; individual membership rules still apply.",
+      "references": [
+        "https://www.fcsla.com/wp-content/uploads/2027-Vocational-Trade-Tech-School-application.pdf",
+        "https://www.fcsla.com/wp-content/uploads/scholarship-FAQs_2026.docx.pdf"
+      ],
+      "eligibility": {
+        "citizenship": "The current application requires a U.S. school; citizenship/immigration restrictions are not published. No NJ residence exclusion is stated.",
+        "age": "No numerical age limit published; high-school diploma/GED and membership requirements apply."
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": 21,
+      "maxAge": 39,
+      "stage": "student",
+      "group": "luso-fraternal-20-30",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-08",
+      "added": "2026-12-08",
+      "provider": "association",
+      "relocation": false,
+      "career": "none",
+      "fit": "potential",
+      "recurring": true,
+      "opens": null,
+      "deadline": null,
+      "id": "luso-vieira-vocational-career-change-watch",
+      "name": "Albert & Catherine Vieira Memorial Scholarship · reopening watch",
+      "org": "Luso-American Fraternal / Education Foundation",
+      "url": "https://lusoamericanfinancial.org/foundation/scholarships-grants/scholarships-grants-eligibility-requirements/",
+      "amount": "$1,000 · next cycle unannounced",
+      "value": 1000,
+      "status": "closed",
+      "requirements": "Luso-American Fraternal member and policyholder in good standing for at least two years; ages 21–39; GPA 2.5 or higher; financial need. Donor’s direct descendants are excluded. Education: trade/business school, vocational or specialty job training qualifies; an alternative route supports college study for a career change. No required completed college degree, named major or prior-degree exclusion is stated. Next-cycle terms need rechecking.",
+      "note": "Closed / awaiting reopening: the current scholarship overview says the application window will be released soon. Undated eligibility guidance says March 1, but no 2027 deadline is confirmed. Nonrenewable award; payment destination unpublished. Transcript, recommendation and photograph required under standing instructions. Shared fraternal application; multiple applications permitted but only one award. No NJ restriction is stated.",
+      "references": [
+        "https://lusoamericanfinancial.org/foundation/scholarships-grants/"
+      ],
+      "eligibility": {
+        "citizenship": "Fraternal membership and policyholding are required. Applicant citizenship restrictions are not published; confirm the next application.",
+        "age": "Combined general and award-specific rules: 21–39."
+      }
     }
   ],
   "resources": [
@@ -19344,6 +19427,31 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-07"
       }
+    },
+    {
+      "name": "FCSLA Life · 2027 vocational scholarship application",
+      "url": "https://www.fcsla.com/wp-content/uploads/2027-Vocational-Trade-Tech-School-application.pdf",
+      "note": "Current $2,000 certificate/diploma/associate award; February 9, 2027 deadline. Existing three-year membership and policyholding required; no bachelor’s/advanced degree."
+    },
+    {
+      "name": "FCSU Financial · vocational / trade scholarship announcement",
+      "url": "https://www.fcsu.com/scholarship/fcsu-scholarship-accepts-applications/",
+      "note": "$1,000 one-time vocational/trade member award; 2027 forms announced for December 2026 but not yet linked. Three-year qualifying insurance/annuity conditions apply. Current application, deadline, certificate and prior-degree details need confirmation; not a confirmed open AIM listing."
+    },
+    {
+      "name": "Luso-American · scholarship reopening notices",
+      "url": "https://lusoamericanfinancial.org/foundation/scholarships-grants/",
+      "note": "Next window unannounced; standing eligibility guidance is not proof of a 2027 opening."
+    },
+    {
+      "name": "Soroptimist Oak Harbor · continuing education reopening lead",
+      "url": "https://www.sioakharbor.org/continuing-education-scholarship",
+      "note": "Women with financial need; certificate/trade study accepted; graduate-degree holders excluded. December 2026 reopening announced, but page still says closed. NJ geographic acceptance, next form, amount and deadline need confirmation; not a confirmed NJ award."
+    },
+    {
+      "name": "KSKJ Life · educational grant reopening lead",
+      "url": "https://kskjlife.com/grants/",
+      "note": "2026–27 recipients announced; annual September member grant, $1,000 paid to student. Full-time technical-school study, ages 17–25 and long-standing policy conditions apply, including post-award retention. NJ eligibility and next-cycle terms require confirmation; not an open AIM listing."
     }
   ],
   "notes": [
