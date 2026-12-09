@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-08",
+  "reviewed": "2026-12-09",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -1605,7 +1605,7 @@
       "amount": "Course tuition + stipend",
       "value": null,
       "status": "open",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-14",
       "opens": null,
       "geo": "national",
       "states": [],
@@ -1617,12 +1617,12 @@
       "minAge": null,
       "maxAge": null,
       "stage": "near-graduation",
-      "requirements": "VAI member; about to graduate from Part 147/equivalent or received A&P within past two years.",
+      "requirements": "VAI member; about to graduate from Part 147/equivalent or received A&P within past two years. Education: near-completion Part 147 certificate training qualifies; no college degree required. Prior college-degree restrictions are not published.",
       "group": null,
       "ai": "unknown",
       "kind": "scholarship",
-      "note": "Specialized maintenance course, not funding for the entire A&P program. Travel terms vary.",
-      "reviewed": "2026-10-28",
+      "note": "Specialized maintenance course, not funding for the entire A&P program. Travel terms vary. Deadline extended to December 14, 2026, 11:59 p.m. Eastern, per VAI’s December 7 announcement; the old December 4 footer is superseded.",
+      "reviewed": "2026-12-09",
       "added": "2026-10-28",
       "provider": "association",
       "relocation": false,
@@ -1636,15 +1636,18 @@
         "httpStatus": 200
       },
       "maintenance": {
-        "hidden": true,
-        "hiddenReason": "expired",
-        "evaluatedOn": "2026-12-08"
+        "hidden": false,
+        "hiddenReason": null,
+        "evaluatedOn": "2026-12-09"
       },
       "monetaryAward": true,
       "eligibility": {
         "citizenship": "U.S. citizenship and green-card eligibility are unconfirmed. Check the current application or ask the sponsor.",
         "age": "No numerical age limit verified in the public rules checked. Ask the sponsor if your eligibility depends on age."
-      }
+      },
+      "references": [
+        "https://verticalavi.org/news/vai-weekly/2027-vai-scholarship-application-period-extended-to-dec-14-2026/"
+      ]
     },
     {
       "id": "vertical-aviation-international-robinson-pete-riedl-amt-scholarship",
@@ -1654,7 +1657,7 @@
       "amount": "Course tuition + stipend",
       "value": null,
       "status": "open",
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-14",
       "opens": null,
       "geo": "national",
       "states": [],
@@ -1666,12 +1669,12 @@
       "minAge": null,
       "maxAge": null,
       "stage": "near-graduation",
-      "requirements": "VAI member; about to graduate from Part 147/equivalent or received A&P within past two years.",
+      "requirements": "VAI member; about to graduate from Part 147/equivalent or received A&P within past two years. Education: near-completion Part 147 certificate training qualifies; no college degree required. Prior college-degree restrictions are not published.",
       "group": null,
       "ai": "unknown",
       "kind": "scholarship",
-      "note": "Specialized maintenance course, not funding for the entire A&P program. Travel terms vary.",
-      "reviewed": "2026-10-28",
+      "note": "Specialized maintenance course, not funding for the entire A&P program. Travel terms vary. Deadline extended to December 14, 2026, 11:59 p.m. Eastern, per VAI’s December 7 announcement; the old December 4 footer is superseded.",
+      "reviewed": "2026-12-09",
       "added": "2026-10-28",
       "provider": "association",
       "relocation": false,
@@ -1685,15 +1688,18 @@
         "httpStatus": 200
       },
       "maintenance": {
-        "hidden": true,
-        "hiddenReason": "expired",
-        "evaluatedOn": "2026-12-08"
+        "hidden": false,
+        "hiddenReason": null,
+        "evaluatedOn": "2026-12-09"
       },
       "monetaryAward": true,
       "eligibility": {
         "citizenship": "U.S. citizenship and green-card eligibility are unconfirmed. Check the current application or ask the sponsor.",
         "age": "No numerical age limit verified in the public rules checked. Ask the sponsor if your eligibility depends on age."
-      }
+      },
+      "references": [
+        "https://verticalavi.org/news/vai-weekly/2027-vai-scholarship-application-period-extended-to-dec-14-2026/"
+      ]
     },
     {
       "id": "eaa-post-secondary-scholarship-program",
@@ -8129,23 +8135,24 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-11-05",
+      "reviewed": "2026-12-09",
       "added": "2026-11-05",
       "recurring": true,
       "group": null,
       "ai": "unknown",
       "opens": null,
-      "deadline": "2026-12-04",
+      "deadline": "2026-12-14",
       "status": "open",
       "references": [
-        "https://www.pathlms.com/vai/courses/291491"
+        "https://www.pathlms.com/vai/courses/291491",
+        "https://verticalavi.org/news/vai-weekly/2027-vai-scholarship-application-period-extended-to-dec-14-2026/"
       ],
       "id": "vai-bell-505-b2-avionics-2027",
       "name": "Bell 505 B2 Integrated Avionics Maintenance Technician Scholarship",
       "org": "Vertical Aviation International",
       "url": "https://verticalavi.org/vertical-aviation-career-pathways/vai-scholarships/",
       "requirements": "VAI membership. The sponsor lists an A&P license or completed avionics technician training within two years. Its prerequisites additionally describe the non-A&P route as an established aviation avionics technician. Confirm that route with VAI. No college degree is specified. Current AIM NJ enrollment alone does not establish eligibility.",
-      "note": "Full tuition for Bell’s 505 B2 avionics course, $1,600 toward travel and lodging, and VERTICON registration for the recipient and a guest. Other travel costs may remain. Deadline 11:59 p.m. Eastern. Apply through VAI’s linked member portal.",
+      "note": "Full tuition for Bell’s 505 B2 avionics course, $1,600 toward travel and lodging, and VERTICON registration for the recipient and a guest. Other travel costs may remain. Deadline 11:59 p.m. Eastern. Apply through VAI’s linked member portal. Deadline extended to December 14, 2026, 11:59 p.m. Eastern, per VAI’s December 7 announcement; the old December 4 footer is superseded.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-08T23:35:57.113542Z",
@@ -8155,7 +8162,7 @@
       "maintenance": {
         "hidden": false,
         "hiddenReason": null,
-        "evaluatedOn": "2026-12-08"
+        "evaluatedOn": "2026-12-09"
       },
       "eligibility": {
         "citizenship": "U.S. citizenship and green-card eligibility are unconfirmed. Check the current application or ask the sponsor.",
@@ -17623,6 +17630,53 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-08"
       }
+    },
+    {
+      "id": "carlyle-tools-max-impact-scholarship",
+      "name": "Carlyle Tools MAX IMPACT Scholarship",
+      "org": "Carlyle Tools / TechForce Foundation",
+      "url": "https://techforce.org/carlyle/",
+      "amount": "$2,500 + fully stocked professional toolbox",
+      "value": 2500,
+      "status": "rolling",
+      "deadline": null,
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "benefits": [
+        "unconfirmed",
+        "tools"
+      ],
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "requirements": "U.S. citizen, permanent resident or approved DACA student enrolled in an accredited skilled-trades program. Aviation technology is expressly included alongside automotive, diesel, collision, heavy equipment, marine and motorcycle programs. Approved FAFSA on file at campus with Student Aid Index below 40,000; DACA financial need verified by campus. Education: current post-secondary technician training required; no completed college degree or particular prior-degree restriction is published. The public rules do not impose current associate/bachelor’s enrollment. Campus/program and need verification still apply.",
+      "group": "techforce",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "note": "Monthly selection of one recipient; official page currently invites applications. No exact monthly cutoff is published. $2,500 monetary award plus a stocked professional toolbox; the public award page does not identify the monetary payee, so unrestricted student cash is not confirmed. Complete TechForce’s General Application and scholarship questions; select the technical school or Other. This uses the shared TechForce application, not an additional independent portal. No employment or interview guarantee is stated.",
+      "reviewed": "2026-12-09",
+      "added": "2026-12-09",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "potential",
+      "recurring": true,
+      "references": [
+        "https://techforce.org/students/",
+        "https://techforce.org/app/sign-up"
+      ],
+      "eligibility": {
+        "citizenship": "U.S. citizen, permanent resident or approved DACA status.",
+        "age": "No numerical age limit published; post-secondary enrollment required.",
+        "source": "https://techforce.org/carlyle/"
+      }
     }
   ],
   "resources": [
@@ -19529,6 +19583,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-08"
       }
+    },
+    {
+      "name": "VAI · official December 2026 deadline extension",
+      "url": "https://verticalavi.org/news/vai-weekly/2027-vai-scholarship-application-period-extended-to-dec-14-2026/",
+      "note": "Dated December 7 announcement extends the 2027 VAI application deadline to December 14, 2026 at 11:59 p.m. Eastern. Award-specific membership and training prerequisites still apply."
     }
   ],
   "notes": [
