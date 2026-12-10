@@ -1,9 +1,59 @@
 {
-  "lastAttempt": "2026-12-10T03:08:52.078465Z",
+  "lastAttempt": "2026-12-10T13:27:50.411455Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 364,
-  "sourcesTotal": 391,
+  "sourcesChecked": 368,
+  "sourcesTotal": 394,
   "changes": [
+    {
+      "provider": "Vocational Training HQ",
+      "url": "https://www.vocationaltraininghq.com/scholarship/",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "AWS Foundation · welding education awards",
+      "url": "https://www.aws.org/career-resources/students/scholarships/",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "Aircraft Mechanics Fraternal Association",
+      "url": "https://www.amfanational.org/index.cfm?page=AMFA20Scholarships&zone=%2Funionactive%2Fview_page.cfm",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "mikeroweWORKS",
+      "url": "https://mikeroweworks.org/scholarship/",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
+    {
+      "provider": "Republic Airways",
+      "url": "https://careers.rjet.com/pathways-and-programs/aircraft-maintenance-apprenticeships/",
+      "at": "2026-12-10T13:27:50.411455Z"
+    },
     {
       "provider": "WTS New Jersey",
       "url": "https://www.wtsinternational.org/chapters/new-jersey/scholarships",
@@ -128,56 +178,6 @@
       "provider": "Pioneer Military Credit",
       "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
       "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "Polish American Cultural Institute of Minnesota",
-      "url": "https://pacim.org/polanie-scholarship/",
-      "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "Kawerak, Inc.",
-      "url": "https://kawerak.org/education-services/vocational-training-assistance/",
-      "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "Elliott Aviation careers",
-      "url": "https://elliottaviation.com/about-us/careers/",
-      "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "Corning",
-      "url": "https://corningjobs.corning.com/job/Big-Flats-Aviation-Maintenance-Technician-Intern-Summer-2027-NY-14814/1443511500/",
-      "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-10T03:08:52.078465Z"
-    },
-    {
-      "provider": "Vocational Training HQ",
-      "url": "https://www.vocationaltraininghq.com/scholarship/",
-      "at": "2026-12-09T13:09:44.834231Z"
-    },
-    {
-      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
-      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
-      "at": "2026-12-09T13:09:44.834231Z"
     }
   ],
   "discovered": [],
@@ -329,15 +329,10 @@
       "url": "https://www.vanmeterinc.com/company/community/spark-your-success-scholarship",
       "provider": "Van Meter Inc.",
       "error": "Page too short to verify content"
-    },
-    {
-      "url": "https://www.wca-intl.org/category/scholarships/",
-      "provider": "Women in Corporate Aviation · scholarship programs",
-      "error": "URLError"
     }
   ],
   "maintenance": {
-    "visibleRecords": 322,
+    "visibleRecords": 324,
     "hiddenExpired": 10,
     "hiddenMissing": 2,
     "restoredThisRun": 0,
