@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-09",
+  "reviewed": "2026-12-10",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -17688,6 +17688,88 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-09"
       }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": null,
+      "ai": "limited",
+      "kind": "scholarship",
+      "reviewed": "2026-12-10",
+      "added": "2026-12-10",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "recurring": true,
+      "opens": "2026-10-01",
+      "deadline": "2027-02-12",
+      "monetaryAward": true,
+      "id": "gfwc-success-for-survivors-2027",
+      "name": "GFWC Success for Survivors Scholarship",
+      "org": "General Federation of Women’s Clubs",
+      "url": "https://www.gfwc.org/scholarship/",
+      "amount": "$3,000",
+      "value": 3000,
+      "status": "open",
+      "benefit": "school",
+      "fit": "potential",
+      "requirements": "Domestic or sexual violence survivor; U.S. citizen or permanent legal resident. Enrolled or planning to enroll in an accredited public/private post-secondary or vocational institution. Education: vocational/technical study accepted; no completed college degree, named major or prior-degree exclusion is published. No college-degree enrollment requirement is stated for the vocational route. Agency/counselor/social-worker verification and references required. The application specifically requests an intimate-partner-abuse service provider; confirm an alternative referee if needed. Open across genders; the form prohibits gender-based discrimination.",
+      "note": "Email-received or postmarked by February 12, 2027, 11:59 p.m. Eastern. Current 2027 form and main timeline resolve the member-portal’s inconsistent 2026 closing-year text. One-time, nonrenewable $3,000; sponsor FAQ says payment goes directly to the institution’s bursar after enrollment/course verification, expected July 2027. One or two reference letters plus provider agreement and personal responses required. Sponsor strongly discourages AI tools; write in your own voice. Reapplicants permitted; repeat-winner eligibility not specified.",
+      "references": [
+        "https://www.gfwc.org/wp-content/uploads/2026/11/2027-Success-for-Survivors-Scholarship-Form_Fillable.pdf",
+        "https://www.gfwcdelaware.org/what-we-do/annual-scholarships"
+      ],
+      "eligibility": {
+        "citizenship": "U.S. citizen or permanent legal resident.",
+        "age": "No numerical age restriction published; post-secondary/vocational study and survivor verification required.",
+        "source": "https://www.gfwc.org/wp-content/uploads/2026/11/2027-Success-for-Survivors-Scholarship-Form_Fillable.pdf"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "check",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-10",
+      "added": "2026-12-10",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "recurring": true,
+      "opens": null,
+      "deadline": null,
+      "monetaryAward": true,
+      "id": "skywater-foundation-vocational-scholarship-watch",
+      "name": "SkyWater Foundation Scholarship · semester-calendar check",
+      "org": "SkyWater Foundation Fund / Scholarship America",
+      "url": "https://scholarshipamerica.org/scholarship/skywater/",
+      "amount": "$10,000 · closed-cycle watch",
+      "value": 10000,
+      "status": "closed",
+      "benefit": "school",
+      "fit": "other-program",
+      "requirements": "High-school graduate/current undergraduate; GPA 3.0+. Full-time study at an accredited two-/four-year institution or vocational-technical school for the upcoming academic year. Education: certificates explicitly qualify if at least one semester/term long AND on a standard academic semester calendar. This is distinct from a two-year degree or 24-month program requirement. AIM NJ’s 21-month, block-based certificate calendar needs confirmation. Undergraduate study only; no prior-degree exclusion or required major published. First-generation and STEM applicants preferred; financial need not considered. Employee/family status is not required.",
+      "note": "CLOSED: posted terms still refer to August 2026 enrollment/payment; no 2027 opening or deadline confirmed. Up to ten nonrenewable $10,000 awards; eligible students may reapply in later years. Institution-payable check mailed to recipient’s home, for tuition, fees, books and required equipment. Not student cash. Current transcript required. Outside confirmed AIM counts pending semester-calendar approval.",
+      "eligibility": {
+        "citizenship": "Citizenship/residency conditions are not published on the current administrator page. No NJ exclusion is stated; confirm the next application.",
+        "age": "No numerical age restriction published; high-school completion and undergraduate study rules apply.",
+        "source": "https://scholarshipamerica.org/scholarship/skywater/"
+      }
     }
   ],
   "resources": [
@@ -19610,6 +19692,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-09"
       }
+    },
+    {
+      "name": "GFWC · current 2027 survivor scholarship application",
+      "url": "https://www.gfwc.org/wp-content/uploads/2026/11/2027-Success-for-Survivors-Scholarship-Form_Fillable.pdf",
+      "note": "Current national vocational-eligible survivor award; February 12, 2027 at 11:59 p.m. Eastern. Agency verification required; no gender restriction."
     }
   ],
   "notes": [
