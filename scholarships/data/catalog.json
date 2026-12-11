@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-10",
+  "reviewed": "2026-12-11",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -17791,6 +17791,45 @@
         "hidden": false,
         "hiddenReason": null,
         "evaluatedOn": "2026-12-11"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-11",
+      "added": "2026-12-11",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "recurring": true,
+      "opens": null,
+      "deadline": null,
+      "monetaryAward": true,
+      "id": "eci-foundation-stem-scholarship-watch",
+      "name": "ECI Foundation STEM Scholarship · institution check",
+      "org": "ECI Foundation / Scholarship America",
+      "url": "https://scholarshipamerica.org/scholarship/eci/",
+      "amount": "$3,500–$7,500 · closed-cycle watch",
+      "value": 7500,
+      "status": "closed",
+      "benefit": "unconfirmed",
+      "fit": "other-program",
+      "requirements": "U.S.-resident high-school seniors, graduates/GED or current undergraduates; GPA 3.0+. Full-time STEM study for the entire upcoming academic year at an accredited U.S. college, university or vocational-technical school. Engineering, construction/trades and energy engineering technology preferred. Education: vocational schools qualify; no explicit associate-degree or 24-month duration requirement. AIM NJ’s 21-month certificate requires confirmation of STEM acceptance, institution classification and transcript credit-hour documentation. Undergraduate study only; prior-degree exclusions are not published.",
+      "note": "CLOSED; annual reapplication permitted, but no next opening/deadline announced. $7,500 at four-year institutions; $3,500 at two-year institutions. Vocational-school award classification needs confirmation. For tuition, fees, books and required supplies/equipment. Scholarship America processes payment in August; payee unpublished. Financial need not considered. Outside confirmed AIM counts.",
+      "eligibility": {
+        "citizenship": "U.S. residence required; citizenship/immigration conditions unpublished.",
+        "age": "No numerical age limit published; educational-stage rules apply.",
+        "source": "https://scholarshipamerica.org/scholarship/eci/"
       }
     }
   ],
