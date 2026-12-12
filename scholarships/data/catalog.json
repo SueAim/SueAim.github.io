@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-11",
+  "reviewed": "2026-12-12",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -8835,13 +8835,13 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-12-07",
+      "reviewed": "2026-12-12",
       "added": "2026-11-07",
       "recurring": true,
       "group": "skilled-nation-universal",
       "ai": "unknown",
       "opens": null,
-      "deadline": "2026-12-31",
+      "deadline": "2026-12-27",
       "status": "open",
       "references": [
         "https://skilled-nation.org/apply/start",
@@ -8853,8 +8853,8 @@
       "name": "The Home Depot Foundation Path to Pro Scholarship",
       "org": "The Home Depot Foundation / SKILLED Nation",
       "url": "https://skilled-nation.org/partner/hdfscholarship",
-      "requirements": "High-school senior, graduate or GED recipient enrolled/planning approved U.S. construction-trade training; U.S. citizen or legal resident. Training must finish at least six weeks after the deadline. Published examples include carpentry, construction management, electrical, HVAC and plumbing. Education: no completed college degree specified; exact school/certificate and prior-degree conditions need portal confirmation. AIM aircraft maintenance acceptance is unverified; outside confirmed AIM counts.",
-      "note": "Current administrator page specifies December 31, 2026, replacing the previous year-round description. $2,500 paid first to the school/training institution through the Universal Application. Tools and eligible education costs may be supported. The Southern California program is separate.",
+      "requirements": "High-school senior, graduate or GED recipient enrolled/planning approved U.S. construction-trade training; U.S. citizen or legal resident. Training must finish at least eight weeks after the deadline. Published examples include carpentry, construction management, electrical, HVAC and plumbing. Education: no completed college degree specified; exact school/certificate and prior-degree conditions need portal confirmation. AIM aircraft maintenance acceptance is unverified; outside confirmed AIM counts.",
+      "note": "Current administrator page and scholarship directory confirm December 27, 2026, replacing the previously published December 31 date. Training must finish at least eight weeks after the deadline. $2,500 paid first to the school/training institution through the Universal Application. Tools and eligible education costs may be supported. The Southern California program is separate.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-12T05:54:10.143997Z",
