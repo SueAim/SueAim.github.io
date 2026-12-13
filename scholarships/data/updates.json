@@ -1,9 +1,24 @@
 {
-  "lastAttempt": "2026-12-13T04:31:18.749807Z",
+  "lastAttempt": "2026-12-13T13:58:49.823528Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
   "sourcesChecked": 368,
-  "sourcesTotal": 395,
+  "sourcesTotal": 396,
   "changes": [
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-13T13:58:49.823528Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-13T13:58:49.823528Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-13T13:58:49.823528Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -163,21 +178,6 @@
       "provider": "Women in HVACR",
       "url": "https://www.womeninhvacr.org/scholarships",
       "at": "2026-12-12T05:54:10.143997Z"
-    },
-    {
-      "provider": "Vocational Training HQ",
-      "url": "https://www.vocationaltraininghq.com/scholarship/",
-      "at": "2026-12-12T05:54:10.143997Z"
-    },
-    {
-      "provider": "Rousseau & Ross, PLLC",
-      "url": "https://www.rousseaurosslaw.com/2027-women-redefining-entrepreneurship-scholarship/",
-      "at": "2026-12-12T05:54:10.143997Z"
-    },
-    {
-      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
-      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
-      "at": "2026-12-12T05:54:10.143997Z"
     }
   ],
   "discovered": [],
@@ -223,6 +223,12 @@
       "provider": "SupplyHouse Foundation",
       "error": "HTTP 429",
       "httpStatus": 429
+    },
+    {
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "provider": "United technician pathways",
+      "error": "HTTP 401",
+      "httpStatus": 401
     },
     {
       "url": "https://cobellscholar.org/scholarships/vocational/",
@@ -339,7 +345,7 @@
     }
   ],
   "maintenance": {
-    "visibleRecords": 324,
+    "visibleRecords": 326,
     "hiddenExpired": 11,
     "hiddenMissing": 2,
     "restoredThisRun": 0,
