@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-12",
+  "reviewed": "2026-12-13",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -17841,6 +17841,91 @@
         "hidden": false,
         "hiddenReason": null,
         "evaluatedOn": "2026-12-12"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "group": "asnt-foundation-scholarships",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-13",
+      "added": "2026-12-13",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "monetaryAward": true,
+      "opens": null,
+      "id": "asnt-ndt-technician-conference-2027",
+      "name": "NDT Technician Scholarship · conference expenses",
+      "org": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/ndt-technician-scholarship",
+      "amount": "$2,500 · approved conference expenses",
+      "value": 2500,
+      "status": "open",
+      "deadline": "2027-01-31",
+      "benefit": "reimbursement",
+      "stage": "check",
+      "requirements": "Currently working NDT technician with fewer than seven years of NDT experience and Level I/II or equivalent ASNT/employer qualification. Must attend the ASNT Annual Conference and designated Foundation activities; cannot already receive full funding for the same costs. Education: no completed degree or current degree-program enrollment requirement published. AIM NJ’s 21-month A&P enrollment alone does not satisfy the NDT work/qualification conditions; outside confirmed AIM counts.",
+      "note": "Open through January 31, 2027. Up to two annual awards reimburse approved registration, short courses, travel, lodging, meals and related expenses against receipts; not tuition or unrestricted cash. Requires a statement of up to 500 words, role/qualification details, conference goals and funding explanation. Photo, publicity consent, conference participation and feedback/testimonial required. Linked shared portal requires sign-in; additional portal terms unreviewed. No employment guarantee.",
+      "references": [
+        "https://asntfoundation.secure-platform.com/site/organizations/main/submissions/details/3676",
+        "https://www.asnt.org/about/newsroom/asnt-foundation-launches-first-scholarship-fully-funded-by-its-boards-to-help-ndt-technicians-grow-their-careers"
+      ],
+      "eligibility": {
+        "citizenship": "No state or citizenship restriction published in the public award terms; NJ applicants must meet the professional criteria and any portal conditions.",
+        "age": "No numerical age limit published; fewer than seven years of NDT experience required.",
+        "source": "https://foundation.asnt.org/funding/ndt-scholarships/ndt-technician-scholarship"
+      }
+    },
+    {
+      "geo": "national",
+      "states": [],
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": 34,
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-13",
+      "added": "2026-12-13",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "monetaryAward": true,
+      "opens": "2027-03-15",
+      "id": "horatio-alger-national-career-technical-2027",
+      "name": "National Career & Technical Scholarship · nonprofit schools",
+      "org": "Horatio Alger Association",
+      "url": "https://horatioalger.org/career-technical-education-scholarships/",
+      "amount": "Up to $2,500",
+      "value": 2500,
+      "status": "upcoming",
+      "deadline": "2027-06-15",
+      "benefit": "unconfirmed",
+      "stage": "student",
+      "requirements": "U.S. citizen under 35; high-school diploma/equivalency completed by July 1; household income $100,000 or less. Plan nonprofit community-college or trade/vocational study, enrolling in an employment-directed associate degree, certificate or diploma by September. Prerequisite-only enrollment excluded. Education: certificate/diploma routes are separate from associate-degree study; no prior-degree exclusion published. Four-year nonprofit institutions require documentation of a qualifying non-bachelor’s program. For-profit schools are expressly excluded, so AIM NJ is outside confirmed matches.",
+      "note": "Announced March 15–June 15, 2027 application window; currently closed and interest form only. National program lists 300 awards of $2,500; actual maximum depends on program length. Supports tuition, tools, supplies and program expenses; semester disbursement requests required. Payee and next application’s additional conditions need confirmation. Other named state/school awards have separate restrictions; do not duplicate them as national opportunities.",
+      "references": [
+        "https://horatioalger.org/career-technical-scholarship-toolkit/"
+      ],
+      "eligibility": {
+        "citizenship": "U.S. citizenship required; national program has no state restriction.",
+        "age": "Must be under 35.",
+        "source": "https://horatioalger.org/career-technical-education-scholarships/"
       }
     }
   ],

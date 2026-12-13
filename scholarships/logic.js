@@ -1,7 +1,7 @@
 (function(root){
 'use strict';
 const labels={open:'Available now',rolling:'Year-round cycles',upcoming:'Available soon',closed:'Closed · next cycle',verify:'Confirm with provider'};
-const benefits={cash:'Cash paid to student',school:'Tuition / school payment',reimbursement:'Tuition reimbursement',exam:'Testing / exam fees',tools:'Tools / tool box',training:'Training / course award','paid-training':'Paid training / stipend role',internship:'Paid internship / apprenticeship',job:'Job placement / referral',unconfirmed:'Payment route unconfirmed'};
+const benefits={cash:'Cash paid to student',school:'Tuition / school payment',reimbursement:'Education / training reimbursement',exam:'Testing / exam fees',tools:'Tools / tool box',training:'Training / course award','paid-training':'Paid training / stipend role',internship:'Paid internship / apprenticeship',job:'Job placement / referral',unconfirmed:'Payment route unconfirmed'};
 function day(){const p=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const v=t=>p.find(x=>x.type===t).value;return v('year')+'-'+v('month')+'-'+v('day');}
 function status(r,today){today=today||day();if(r.deadline&&r.deadline<today)return 'closed';if(r.status==='closed')return 'closed';if(r.status==='upcoming'){if((r.opens&&r.opens<=today)||(r.opensMonth&&r.opensMonth<=today.slice(0,7)))return 'verify';return 'upcoming';}if((r.status==='open'||r.status==='rolling')&&r.reviewed&&Date.parse(today)-Date.parse(r.reviewed)>30*86400000)return 'verify';return r.status;}
 function keepCycle(r,today){return r.recurring===true||['reopens','opens'].some(k=>r[k]&&r[k]>=today)||!!(r.opensMonth&&r.opensMonth>=today.slice(0,7));}
