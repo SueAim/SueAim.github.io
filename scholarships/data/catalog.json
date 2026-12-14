@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-13",
+  "reviewed": "2026-12-14",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -17948,6 +17948,48 @@
         "hidden": false,
         "hiddenReason": null,
         "evaluatedOn": "2026-12-13"
+      }
+    },
+    {
+      "id": "alltricity-craft-certificate-scholarship-2027",
+      "name": "Alltricity Craft/Certificate Scholarships · electric utilities",
+      "org": "Alltricity Scholarship Foundation (formerly RMEL Foundation)",
+      "url": "https://www.alltricitynetwork.org/page/fdtnscholarships",
+      "amount": "$1,500–$3,000+ · award varies",
+      "value": 3000,
+      "status": "open",
+      "opens": "2026-10-15",
+      "deadline": "2027-01-31",
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": "alltricity-foundation-scholarships",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "monetaryAward": true,
+      "reviewed": "2026-12-14",
+      "added": "2026-12-14",
+      "requirements": "High-school senior/graduate or qualifying undergraduate; permanent U.S. resident. Pursue or plan electric-utility-related craft/certificate training, such as linework, operations or renewable energy; program/accreditation details required. Education: craft/certificate route is separate from undergraduate-degree applications; no completed college degree or prior-degree exclusion published. Two-year students planning bachelor’s transfer must not use this application. More than 75% tuition reimbursement disqualifies applicants. AIM NJ’s 21-month aviation-maintenance certificate is not expressly accepted; outside confirmed AIM counts.",
+      "note": "2027–28 cycle: apply by January 31, 2027; notification May, school payment June–July 2027. General awards $1,500–$3,000+; named awards $3,000+, amount varies. Selection considers utility-career goals, motivation, service and academics; recipients provide periodic progress updates. Shared Foundant portal verified; sign-in required and additional application conditions unreviewed. No employment guarantee.",
+      "references": [
+        "https://www.grantinterface.com/Home/Logon?urlkey=rmel&"
+      ],
+      "eligibility": {
+        "citizenship": "Provider requires a permanent U.S. resident; precise immigration-status interpretation needs confirmation. No state restriction published.",
+        "age": "No numerical age limit published; educational-stage rules apply.",
+        "source": "https://www.alltricitynetwork.org/page/fdtnscholarships"
       }
     }
   ],
