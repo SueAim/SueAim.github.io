@@ -1,9 +1,49 @@
 {
-  "lastAttempt": "2026-12-13T13:58:49.823528Z",
+  "lastAttempt": "2026-12-14T03:48:07.525578Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 368,
+  "sourcesChecked": 370,
   "sourcesTotal": 396,
   "changes": [
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-14T03:48:07.525578Z"
+    },
+    {
+      "provider": "National Military Family Association",
+      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
+      "at": "2026-12-14T03:48:07.525578Z"
+    },
+    {
+      "provider": "Family Resource Network NJ disability scholarships",
+      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
+      "at": "2026-12-14T03:48:07.525578Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-12-14T03:48:07.525578Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-14T03:48:07.525578Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-14T03:48:07.525578Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-14T03:48:07.525578Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2026-12-14T03:48:07.525578Z"
+    },
     {
       "provider": "Military OneSource SpouseWorks · credential funding",
       "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
@@ -138,46 +178,6 @@
       "provider": "SKILLED Nation · Bies Family Automotive Scholarship",
       "url": "https://skilled-nation.org/partner/biesscholarship",
       "at": "2026-12-12T14:00:47.333629Z"
-    },
-    {
-      "provider": "The Ball Foundation / SKILLED Nation",
-      "url": "https://skilled-nation.org/partner/ballscholarship",
-      "at": "2026-12-12T14:00:47.333629Z"
-    },
-    {
-      "provider": "SKILLED Nation · broader trade scholarship sponsors",
-      "url": "https://skilled-nation.org/apply/start",
-      "at": "2026-12-12T14:00:47.333629Z"
-    },
-    {
-      "provider": "Offroad Xperts LLC",
-      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-12T14:00:47.333629Z"
-    },
-    {
-      "provider": "mikeroweWORKS",
-      "url": "https://mikeroweworks.org/scholarship/",
-      "at": "2026-12-12T14:00:47.333629Z"
-    },
-    {
-      "provider": "flyExclusive current roles",
-      "url": "https://flyexclusive.com/job-openings",
-      "at": "2026-12-12T14:00:47.333629Z"
-    },
-    {
-      "provider": "Elliott Aviation careers",
-      "url": "https://elliottaviation.com/about-us/careers/",
-      "at": "2026-12-12T14:00:47.333629Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-12T14:00:47.333629Z"
-    },
-    {
-      "provider": "Women in HVACR",
-      "url": "https://www.womeninhvacr.org/scholarships",
-      "at": "2026-12-12T05:54:10.143997Z"
     }
   ],
   "discovered": [],
@@ -225,12 +225,6 @@
       "httpStatus": 429
     },
     {
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "provider": "United technician pathways",
-      "error": "HTTP 401",
-      "httpStatus": 401
-    },
-    {
       "url": "https://cobellscholar.org/scholarships/vocational/",
       "provider": "Indigenous Education, Inc.",
       "error": "HTTP 403",
@@ -239,8 +233,7 @@
     {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
-      "error": "HTTP 429",
-      "httpStatus": 429
+      "error": "Page too short to verify content"
     },
     {
       "url": "https://pbacharities.wufoo.com/forms/mec6ftc0h09vox/",
@@ -298,12 +291,6 @@
       "provider": "Delta TechOps / TechU",
       "error": "HTTP 444",
       "httpStatus": 444
-    },
-    {
-      "url": "https://www.energyjobshop.com/scholarship/",
-      "provider": "Energy Job Shop",
-      "error": "HTTP 403",
-      "httpStatus": 403
     },
     {
       "url": "https://www.firsttechfed.com/discover/scholarships",
