@@ -1,9 +1,34 @@
 {
-  "lastAttempt": "2026-12-15T10:06:39.680020Z",
+  "lastAttempt": "2026-12-15T13:14:13.646286Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 371,
+  "sourcesChecked": 370,
   "sourcesTotal": 397,
   "changes": [
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-15T13:14:13.646286Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-15T13:14:13.646286Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-15T13:14:13.646286Z"
+    },
+    {
+      "provider": "flyExclusive current roles",
+      "url": "https://flyexclusive.com/job-openings",
+      "at": "2026-12-15T13:14:13.646286Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-15T13:14:13.646286Z"
+    },
     {
       "provider": "WTS New Jersey",
       "url": "https://www.wtsinternational.org/chapters/new-jersey/scholarships",
@@ -153,31 +178,6 @@
       "provider": "Council of College and Military Educators",
       "url": "https://www.ccmeonline.org/scholarships",
       "at": "2026-12-14T13:25:03.938840Z"
-    },
-    {
-      "provider": "mikeroweWORKS",
-      "url": "https://mikeroweworks.org/scholarship/",
-      "at": "2026-12-14T13:25:03.938840Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-14T13:25:03.938840Z"
-    },
-    {
-      "provider": "Forward Foundation · military education and mentorship scholarships",
-      "url": "https://fwdfdn.org/pages/apply.html",
-      "at": "2026-12-14T13:25:03.938840Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-14T13:25:03.938840Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-14T13:25:03.938840Z"
     }
   ],
   "discovered": [
@@ -314,6 +314,12 @@
     {
       "url": "https://www.ngpa.org/2026_scholarships",
       "provider": "NGPA",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://www.pma.org/pma-foundation/educational-scholarships/",
+      "provider": "Precision Metalforming Association Educational Foundation",
       "error": "HTTP 403",
       "httpStatus": 403
     },
