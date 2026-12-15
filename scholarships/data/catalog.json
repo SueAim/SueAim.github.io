@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-14",
+  "reviewed": "2026-12-15",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -6651,7 +6651,7 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-11-02",
+      "reviewed": "2026-12-15",
       "added": "2026-11-02",
       "recurring": false,
       "opens": "2027-01-27",
@@ -6668,8 +6668,8 @@
       "amount": "Up to $8,000",
       "value": 8000,
       "status": "upcoming",
-      "requirements": "Women who already hold at least an associate degree or equivalent; no particular prior major stated. U.S. citizens/nationals/permanent residents. Standalone accredited/licensed certificate training in a field with women below 50% representation; evidence required.",
-      "note": "Next round is Summer/Fall 2027; confirm its program-start rules. Published winter/spring start rule is January–June 2027, so an AIM program begun in 2026 does not meet it. No degree-program coursework, licensing exams or exam prep. Paid to grantee. AI assistance limited to supporting original work.",
+      "requirements": "Women with an already completed associate degree or higher, or recognized equivalent; no specific prior major stated. U.S. citizens, nationals or permanent residents. Applied to or accepted into standalone accredited/licensed certificate or training in a field with women below 50% representation; supporting data required. Executive/leadership applicants must already work in an eligible field. Education: a prior degree is required; current degree-program coursework is excluded. An AIM NJ program begun in 2026 does not meet the new-start rule.",
+      "note": "Applications: January 27, 2027 at 9 a.m. EST–March 18 at 5 p.m. EST (provider wording; confirm closing time). Training must START July 1–December 31, 2027. Up to $8,000 paid to the grantee. Licensing exams/exam prep and certificates within degree programs are excluded. Prior national AAUW awards and same-year national AAUW applications have exclusions; see provider rules. AI may assist original work. Exact AIM training approval remains unconfirmed; outside confirmed AIM counts.",
       "sourceHealth": {
         "state": "unconfirmed",
         "checkedAt": "2026-12-15T10:06:39.680020Z",
@@ -7124,7 +7124,7 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-11-02",
+      "reviewed": "2026-12-15",
       "added": "2026-11-02",
       "recurring": false,
       "opens": null,
@@ -7141,8 +7141,8 @@
       "amount": "$5,000",
       "value": 5000,
       "status": "open",
-      "requirements": "U.S. women ages 16–28 as of January 2027; high-school senior, graduate or GED holder continuing in trade-school/community-college automotive maintenance or automotive technology. Requirements also name engineering technology. High-school GPA 2.0 or GED. No completed college degree required; prior-degree exclusions not stated. NJ students in eligible programs may apply; AIM NJ aircraft-maintenance certificate acceptance is not established.",
-      "note": "Tuition and fees paid directly to school. Current application instructions accept online or mailed submissions through March 15, 2027; page explains 'WINDOW CLOSED' as the future closing date. Essays, two references, transcript, video/photo and likeness release requested. Free registration for shared portal; named awards are not separate independent portals. Excluded from AIM counts.",
+      "requirements": "U.S. women ages 16–28 as of January 2027; high-school senior, graduate or GED holder continuing in trade-school/community-college automotive maintenance, automotive technology or automotive repair/collision/mechanic study. High-school OR postsecondary GPA 2.0+, or GED. Education: no completed college degree required; prior-degree exclusions not stated. NJ students in eligible automotive programs may apply. AIM NJ aircraft-maintenance certificate acceptance is not established.",
+      "note": "Tuition and fees paid directly to school. Online or mailed applications due March 15, 2027; mailed entries use the postmark. Award announcement by May 15. Essays, two references, transcript, photo and model release requested; the 1–2-minute video is OPTIONAL. Free registration for shared portal; named awards are not separate independent portals. Excluded from confirmed AIM counts.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-15T10:06:39.680020Z",
