@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-15",
+  "reviewed": "2026-12-16",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -18041,6 +18041,135 @@
         "hidden": false,
         "hiddenReason": null,
         "evaluatedOn": "2026-12-16"
+      }
+    },
+    {
+      "org": "Promotional Products Education Foundation (PPEF)",
+      "url": "https://www.ppef.us/college-scholarships/",
+      "references": [
+        "https://apply.mykaleidoscope.com/program/PPEFGeneral2027"
+      ],
+      "status": "open",
+      "deadline": "2027-03-15",
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "reviewed": "2026-12-16",
+      "added": "2026-12-16",
+      "recurring": false,
+      "group": "ppef-general-2027",
+      "ai": "unknown",
+      "eligibility": {
+        "citizenship": "Citizenship or immigration-status requirement is not published in the current public criteria. No state restriction is published; NJ students are not excluded.",
+        "age": "No numerical age limit is published."
+      },
+      "id": "ppef-one-year-trade-school-2027",
+      "name": "One-Year Scholarship · industry employees / dependents",
+      "amount": "$1,250 merit or $2,250 need-based",
+      "value": 2250,
+      "requirements": "Full-time promotional-products industry employee OR dependent child of one; GPA 3.0+. Trade-school applicants expressly accepted. No completed college degree, particular study major or prior-degree exclusion is published. Current trade-school education is eligible; exact AIM NJ certificate approval needs confirmation. This is not the separate bachelor-degree Chairman’s award.",
+      "note": "2027–28 application due March 15, 2027 at 11:59 p.m. Central. Need-based applicants must provide the FAFSA Student Aid Report. Payment destination is not specified in current public terms. Shared application; only one PPEF award per recipient. Outside confirmed AIM counts pending program approval."
+    },
+    {
+      "org": "Promotional Products Education Foundation (PPEF)",
+      "url": "https://www.ppef.us/college-scholarships/",
+      "references": [
+        "https://apply.mykaleidoscope.com/program/PPEFGeneral2027"
+      ],
+      "status": "open",
+      "deadline": "2027-03-15",
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "reviewed": "2026-12-16",
+      "added": "2026-12-16",
+      "recurring": false,
+      "group": "ppef-general-2027",
+      "ai": "unknown",
+      "eligibility": {
+        "citizenship": "Citizenship or immigration-status requirement is not published in the current public criteria. No state restriction is published; NJ students are not excluded.",
+        "age": "No numerical age limit is published."
+      },
+      "id": "ppef-adult-learner-trade-school-2027",
+      "name": "Adult Learner Scholarship · returning industry employees",
+      "amount": "$1,250",
+      "value": 1250,
+      "requirements": "Full-time promotional-products industry employee entering the FIRST year of college or trade school, out of school for MORE THAN five years and without a recent GPA. Employee children are excluded from this award. Education: no completed degree or required major published; trade school accepted, prior-degree rules and exact AIM certificate approval need confirmation. Current students with recent school grades do not meet the stated returner condition.",
+      "note": "2027–28 application due March 15, 2027 at 11:59 p.m. Central. The usual GPA 3.0 requirement is waived for this award. Essay, résumé and recommendation required. Payment destination unpublished. One shared application and at most one PPEF award; outside confirmed AIM counts."
+    },
+    {
+      "id": "comfort-systems-usa-skilled-2027",
+      "name": "Comfort Systems USA Foundation SKILLED Scholarship",
+      "org": "Comfort Systems USA Foundation / SKILLED Nation",
+      "url": "https://skilled-nation.org/partner/comfortsystems",
+      "references": [
+        "https://skilled-nation.org/media/site/278db3f346-1797352034/comfort-systems-flyer-web.pdf",
+        "https://skilled-nation.org/skilled-nation-scholarship-program-rules"
+      ],
+      "amount": "$2,500",
+      "value": 2500,
+      "status": "upcoming",
+      "opens": "2027-01-19",
+      "deadline": "2027-04-05",
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "benefits": [
+        "school",
+        "tools",
+        "exam"
+      ],
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": 17,
+      "maxAge": null,
+      "stage": "student",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "reviewed": "2026-12-16",
+      "added": "2026-12-16",
+      "recurring": false,
+      "group": "skilled-nation-universal",
+      "ai": "unknown",
+      "requirements": "High-school senior, graduate or GED recipient enrolled or planning enrollment within one year in approved HVAC/R, electrical, plumbing, pipefitting, welding or building automation/controls training. Vocational and industry-certification study accepted; no completed college degree required, prior-degree conditions unpublished. Shared rules require age 17+, U.S. citizenship, permanent residence or other legal U.S. status; previous SkillPointe winners and specified sponsor-family connections excluded. CSUSA/its foundation directors’ or officers’ spouses/dependents excluded. NJ eligible-field students may qualify; AIM aircraft maintenance is not an approved field here.",
+      "note": "Announced January 19–April 5, 2027; interest list only today. $2,500 paid to the approved training institution for tuition, required tools/materials, certification exams and completion costs; use within one year. Shared Universal Application; final program terms recheck at opening. No employment guarantee. Outside confirmed AIM counts.",
+      "eligibility": {
+        "citizenship": "U.S. citizens, permanent legal residents or applicants with other legal U.S. status under shared rules.",
+        "age": "17 or older at application under shared rules."
       }
     }
   ],
