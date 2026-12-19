@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-18",
+  "reviewed": "2026-12-19",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -18151,7 +18151,7 @@
       "id": "comfort-systems-usa-skilled-2027",
       "name": "Comfort Systems USA Foundation SKILLED Scholarship",
       "org": "Comfort Systems USA Foundation / SKILLED Nation",
-      "url": "https://skilled-nation.org/partner/comfortsystems",
+      "url": "https://skilled-nation.org/partner/csusafoundation",
       "references": [
         "https://skilled-nation.org/media/site/278db3f346-1797352034/comfort-systems-flyer-web.pdf",
         "https://skilled-nation.org/skilled-nation-scholarship-program-rules"
@@ -18182,27 +18182,83 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-12-16",
+      "reviewed": "2026-12-19",
       "added": "2026-12-16",
       "recurring": false,
       "group": "skilled-nation-universal",
       "ai": "unknown",
       "requirements": "High-school senior, graduate or GED recipient enrolled or planning enrollment within one year in approved HVAC/R, electrical, plumbing, pipefitting, welding or building automation/controls training. Vocational and industry-certification study accepted; no completed college degree required, prior-degree conditions unpublished. Shared rules require age 17+, U.S. citizenship, permanent residence or other legal U.S. status; previous SkillPointe winners and specified sponsor-family connections excluded. CSUSA/its foundation directors’ or officers’ spouses/dependents excluded. NJ eligible-field students may qualify; AIM aircraft maintenance is not an approved field here.",
-      "note": "Announced January 19–April 5, 2027; interest list only today. $2,500 paid to the approved training institution for tuition, required tools/materials, certification exams and completion costs; use within one year. Shared Universal Application; final program terms recheck at opening. No employment guarantee. Outside confirmed AIM counts.",
+      "note": "Announced January 19–April 5, 2027; interest list only today. Current provider link restored after the former URL returned 404. $2,500 paid to the approved training institution for tuition, required tools/materials, certification exams and completion costs; use within one year. Shared Universal Application; final program terms recheck at opening. No employment guarantee. Outside confirmed AIM counts.",
       "eligibility": {
         "citizenship": "U.S. citizens, permanent legal residents or applicants with other legal U.S. status under shared rules.",
         "age": "17 or older at application under shared rules."
       },
       "sourceHealth": {
-        "state": "missing",
-        "checkedAt": "2026-12-18T23:44:04.066013Z",
-        "lastReached": "2026-12-16T13:26:51.103506Z",
-        "httpStatus": 404
+        "state": "ok",
+        "checkedAt": "2026-12-19T13:12:18.436877Z",
+        "lastReached": "2026-12-19T13:12:18.436877Z",
+        "httpStatus": 200
       },
       "maintenance": {
-        "hidden": true,
-        "hiddenReason": "source-missing",
-        "evaluatedOn": "2026-12-18"
+        "hidden": false,
+        "hiddenReason": null,
+        "evaluatedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "hanif-michael-martin-automotive-high-school-2027",
+      "name": "Hanif Michael Martin Memorial Scholarship Award",
+      "org": "Sonja Kelly / Bold.org",
+      "url": "https://bold.org/scholarships/hanif-michael-martin-scholarship-award/",
+      "references": [
+        "https://bold.org/scholarship-rules/",
+        "https://bold.org/terms-of-use/"
+      ],
+      "amount": "$1,000 per recipient (2 awards)",
+      "value": 1000,
+      "status": "open",
+      "deadline": "2027-11-22",
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [
+        "Underrepresented minority students"
+      ],
+      "veteran": false,
+      "parent": false,
+      "minAge": 14,
+      "maxAge": null,
+      "stage": "future",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "reviewed": "2026-12-19",
+      "added": "2026-12-19",
+      "recurring": false,
+      "group": null,
+      "ai": "unknown",
+      "requirements": "Underrepresented minority HIGH-SCHOOL students pursuing automotive technology. Education: high-school enrollment and automotive study are required; no completed college degree is required, and no prior-degree rule is published. Current postsecondary-only AIM NJ certificate enrollment does not meet the high-school stage or establish automotive eligibility. NJ applicants are not excluded; school must be an accredited U.S. institution under Bold rules. Bold requires age 14+, with parent/guardian consent under 18.",
+      "note": "Official application is open with November 22, 2027 deadline and December 22 winner announcement; third-party November 23 date is incorrect. Two recipients receive $1,000 each, not $2,000 each. Submit a 400–600-word personal essay on automotive mechanics through a Bold account. Tuition checks normally go to the school after enrollment verification; qualified non-tuition expenses may be arranged directly with the winner. No purchase required; automated/scripted or plagiarized applications prohibited. Outside confirmed AIM counts.",
+      "eligibility": {
+        "citizenship": "No citizenship or state-specific restriction published; Bold awards are payable only to U.S. institutions.",
+        "age": "Bold platform minimum age 14; parent/guardian consent under 18.",
+        "source": "https://bold.org/terms-of-use/"
+      },
+      "sourceHealth": {
+        "state": "ok",
+        "checkedAt": "2026-12-19T13:12:18.436877Z",
+        "lastReached": "2026-12-19T13:12:18.436877Z",
+        "httpStatus": 200
+      },
+      "maintenance": {
+        "hidden": false,
+        "hiddenReason": null,
+        "evaluatedOn": "2026-12-19"
       }
     }
   ],
