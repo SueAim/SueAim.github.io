@@ -1,9 +1,54 @@
 {
-  "lastAttempt": "2026-12-19T23:04:40.152193Z",
+  "lastAttempt": "2026-12-20T13:54:10.003258Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 368,
-  "sourcesTotal": 400,
+  "sourcesChecked": 364,
+  "sourcesTotal": 401,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
+    {
+      "provider": "National Military Family Association",
+      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
+    {
+      "provider": "Wings Over America Scholarship Foundation",
+      "url": "https://woasf.org/scholarships",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2026-12-20T13:54:10.003258Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -133,51 +178,6 @@
       "provider": "Military OneSource SpouseWorks · credential funding",
       "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
       "at": "2026-12-19T13:13:53.951171Z"
-    },
-    {
-      "provider": "Marine Corps Scholarship Foundation",
-      "url": "https://www.mcsf.org/cte-financial-aid-faq/",
-      "at": "2026-12-19T13:13:53.951171Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-19T13:13:53.951171Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-19T13:13:53.951171Z"
-    },
-    {
-      "provider": "Kawerak, Inc.",
-      "url": "https://kawerak.org/education-services/vocational-training-assistance/",
-      "at": "2026-12-19T13:13:53.951171Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-19T13:13:53.951171Z"
-    },
-    {
-      "provider": "Union Plus Education Foundation",
-      "url": "https://www.unionplus.org/benefits/education/union-plus-scholarships",
-      "at": "2026-12-18T23:44:04.066013Z"
-    },
-    {
-      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
-      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
-      "at": "2026-12-18T23:44:04.066013Z"
-    },
-    {
-      "provider": "American Legion Auxiliary · nontraditional student awards",
-      "url": "https://www.legion-aux.org/scholarships",
-      "at": "2026-12-18T23:44:04.066013Z"
-    },
-    {
-      "provider": "AVMATS maintenance & component-shop careers",
-      "url": "https://www.avmats.com/careers/",
-      "at": "2026-12-18T23:44:04.066013Z"
     }
   ],
   "discovered": [
@@ -252,7 +252,8 @@
     {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
-      "error": "Page too short to verify content"
+      "error": "HTTP 429",
+      "httpStatus": 429
     },
     {
       "url": "https://pbacharities.wufoo.com/forms/mec6ftc0h09vox/",
@@ -319,6 +320,12 @@
       "httpStatus": 444
     },
     {
+      "url": "https://www.deltazeta.org/foundation/your-gifts-at-work/scholarships/",
+      "provider": "Delta Zeta Foundation",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
       "url": "https://www.firsttechfed.com/discover/scholarships",
       "provider": "First Tech | DCU",
       "error": "TimeoutError"
@@ -330,22 +337,10 @@
       "httpStatus": 403
     },
     {
-      "url": "https://www.greggaviation.com/scholarships.html",
-      "provider": "Gregg Aviation",
-      "error": "HTTP 429",
-      "httpStatus": 429
-    },
-    {
       "url": "https://www.ngpa.org/2026_scholarships",
       "provider": "NGPA",
       "error": "HTTP 403",
       "httpStatus": 403
-    },
-    {
-      "url": "https://www.pama.org/scholarship.html",
-      "provider": "Professional Aviation Maintenance Association",
-      "error": "HTTP 429",
-      "httpStatus": 429
     },
     {
       "url": "https://www.rolltoroll.org/wise-scholarship",
@@ -358,13 +353,50 @@
       "error": "URLError"
     },
     {
-      "url": "https://www.snapon.com/Industrial-Education/Snapon-Program.htm",
-      "provider": "Snap-on Student Excellence Program",
-      "error": "TimeoutError"
-    },
-    {
       "url": "https://www.thejlbc.org/in-action/college-scholarships/",
       "provider": "Junior League of Bergen County · volunteerism scholarship",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://www.unigo.com/scholarships/our-scholarships/do-over-scholarship",
+      "provider": "Unigo",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://www.unigo.com/scholarships/our-scholarships/fifth-month-scholarship",
+      "provider": "Unigo",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://www.unigo.com/scholarships/our-scholarships/flavor-of-the-month-scholarship",
+      "provider": "Unigo",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://www.unigo.com/scholarships/our-scholarships/make-me-laugh-scholarship",
+      "provider": "Unigo",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://www.unigo.com/scholarships/our-scholarships/shout-it-out-scholarship",
+      "provider": "Unigo",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://www.unigo.com/scholarships/our-scholarships/sweet-and-simple-scholarship",
+      "provider": "Unigo",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://www.unigo.com/scholarships/our-scholarships/top-ten-list-scholarship",
+      "provider": "Unigo",
       "error": "HTTP 403",
       "httpStatus": 403
     },
@@ -375,8 +407,8 @@
     }
   ],
   "maintenance": {
-    "visibleRecords": 326,
-    "hiddenExpired": 16,
+    "visibleRecords": 328,
+    "hiddenExpired": 15,
     "hiddenMissing": 3,
     "restoredThisRun": 0,
     "timezone": "America/New_York"
