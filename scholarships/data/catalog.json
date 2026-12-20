@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-19",
+  "reviewed": "2026-12-20",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -262,8 +262,8 @@
       "url": "https://www.airworthy.com/scholarship",
       "amount": "Tuition + exam-fee awards",
       "value": null,
-      "status": "open",
-      "deadline": "2026-10-31",
+      "status": "upcoming",
+      "deadline": null,
       "opens": null,
       "geo": "national",
       "states": [],
@@ -275,12 +275,12 @@
       "minAge": null,
       "maxAge": null,
       "stage": "student",
-      "requirements": "Enrolled in a Part 147 school; intend to test within 12 months of award. Essay up to 500 words, recommendation, official transcript; one combined PDF.",
+      "requirements": "Current Part 147 school enrollment and commitment to FAA testing within 12 months of award. Education: aviation-maintenance certificate study accepted; no completed college degree or particular prior degree required in the published criteria. Prior-degree exclusions, age and citizenship conditions are not published; confirm the next application terms. NJ Part 147 students may assess this route; individual testing readiness still matters.",
       "group": "tbx",
       "ai": "unknown",
       "kind": "scholarship",
-      "note": "One tuition recipient; two exam-fee recipients. Tuition is paid to the institution. These are award categories in one program, not three applications.",
-      "reviewed": "2026-10-28",
+      "note": "Next opportunity announced for FALL 2027; applications are not open and exact opening/deadline dates are unpublished. One tuition recipient (paid to the institution) and two FAA General/Airframe/Powerplant written-exam-fee recipients; current dollar amounts and exam-fee payment route are unpublished. Essay up to 500 words, one recommendation and official Part 147 transcript combined into one PDF. These are categories in one program, not three independent applications. Recheck full fall-cycle terms when released.",
+      "reviewed": "2026-12-20",
       "added": "2026-10-28",
       "provider": "mro",
       "relocation": false,
@@ -294,14 +294,21 @@
         "httpStatus": 200
       },
       "maintenance": {
-        "hidden": true,
-        "hiddenReason": "expired",
-        "evaluatedOn": "2026-12-19"
+        "hidden": false,
+        "hiddenReason": null,
+        "evaluatedOn": "2026-12-20"
       },
       "eligibility": {
         "citizenship": "U.S. citizenship and green-card eligibility are unconfirmed. Check the current application or ask the sponsor.",
         "age": "No numerical age limit verified in the public rules checked. Ask the sponsor if your eligibility depends on age."
-      }
+      },
+      "benefits": [
+        "school",
+        "exam"
+      ],
+      "references": [
+        "https://46916994.fs1.hubspotusercontent-na1.net/hubfs/46916994/Part%20147%20Certified%20School.xlsx.pdf"
+      ]
     },
     {
       "id": "amc-techforce-phoebe-omlie-award",
@@ -18259,6 +18266,49 @@
         "hidden": false,
         "hiddenReason": null,
         "evaluatedOn": "2026-12-19"
+      }
+    },
+    {
+      "id": "macsc-trades-safety-scholarship-2027",
+      "name": "Foundation Safety Scholarship · Tradespeople",
+      "org": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "references": [
+        "https://macsc.org/macsc-scholarship-program/"
+      ],
+      "amount": "Cash award · amount unpublished",
+      "value": null,
+      "status": "open",
+      "deadline": "2027-02-25",
+      "opens": null,
+      "geo": "state",
+      "states": [
+        "NJ"
+      ],
+      "benefit": "cash",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "check",
+      "kind": "scholarship",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "reviewed": "2026-12-20",
+      "added": "2026-12-20",
+      "recurring": false,
+      "group": null,
+      "ai": "unknown",
+      "requirements": "Employed tradespeople working in NJ or another listed region, pursuing safety/industrial-hygiene education without employer reimbursement. Full-time safety professionals excluded. Education: advanced OSHA, CHST/OHST and safety certificates are listed; no completed college degree required. Prior-degree restrictions unpublished. AIM enrollment alone does not satisfy this specialized training requirement. Transcript instructions need clarification for applicants without undergraduate coursework.",
+      "note": "Current 2027 application due February 25; page still says “2026 study year” in one paragraph. Cash paid to individual winners; amount unpublished. Original essay, two signed references (one written within 60 days), transcript and interview required. Online form uses “postmarked” wording: confirm delivery requirements. April 9, 2027 luncheon invitation; publicity/photo conditions apply. Past recipients may reapply. Outside confirmed AIM counts.",
+      "eligibility": {
+        "citizenship": "Not published. NJ WORK location required; residence alone is insufficient.",
+        "age": "No numerical limit published."
       }
     }
   ],
