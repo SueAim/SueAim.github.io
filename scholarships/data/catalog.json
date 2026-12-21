@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-20",
+  "reviewed": "2026-12-21",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -3340,8 +3340,8 @@
     {
       "value": null,
       "status": "upcoming",
-      "deadline": null,
-      "opens": null,
+      "deadline": "2027-01-14",
+      "opens": "2027-01-01",
       "geo": "national",
       "states": [],
       "benefit": "school",
@@ -3355,18 +3355,18 @@
       "group": null,
       "ai": "unknown",
       "kind": "program",
-      "reviewed": "2026-10-28",
+      "reviewed": "2026-12-21",
       "added": "2026-10-28",
       "provider": "airline",
       "relocation": true,
       "career": "conditional-offer",
       "id": "piedmont-tuition-payment",
-      "name": "AMT Tuition Payment Program · 2027 watch",
+      "name": "AMT Tuition Payment Program · 2027 partner-school pathway",
       "org": "Piedmont Airlines",
       "url": "https://piedmont-airlines.com/maintenance/aircraft-maintenance-technician-amt-tuition-payment-program/",
       "amount": "Tuition + tests + tools",
-      "requirements": "Selected partner schools: PIA Hagerstown/Myrtle Beach, Liberty and AIM Norfolk. Conditional employment, background/testing and academic requirements apply.",
-      "note": "2026 applications closed; 2027 details forthcoming, with no opening date published. School receives remaining eligible tuition after aid. Tools supplied if needed. Employment/repayment conditions apply; this is not an AIM NJ cash award.",
+      "requirements": "Partner schools currently listed: PIA Hagerstown, PIA Myrtle Beach and Liberty University. AIM Norfolk and AIM NJ are not on this list. Education: entry to an approved aviation-maintenance program, not a previously completed college degree; prior-degree rules unpublished. Good academic standing, background clearance, A&P certification and employment conditions apply. Requires a different school/program; relocation may be necessary.",
+      "note": "Applications CLOSED today. Spring window January 1–14, 2027; fall window April 1–14, 2027, with no cutoff times published. Applications/instructions appear during each window. School invoices remaining eligible tuition/testing costs after aid; books/nominal fees remain student costs. Required toolbox supplied. Dropout or loss of good standing triggers repayment; confirm full contract obligations. Obtain both A&P ratings within 30 days of graduation and begin work within 90 days; employer failure to hire/start within 90 days after A&P waives repayment. Conditional offer after background clearance; not an AIM NJ tuition award.",
       "benefits": [
         "school",
         "exam",
@@ -14097,8 +14097,8 @@
       "url": "https://aaae.org/foundation",
       "amount": "2027–28 amount unpublished",
       "value": null,
-      "status": "upcoming",
-      "deadline": null,
+      "status": "open",
+      "deadline": "2027-03-12",
       "opens": null,
       "geo": "national",
       "states": [],
@@ -14110,12 +14110,12 @@
       "minAge": null,
       "maxAge": null,
       "stage": "student",
-      "requirements": "Current students in aviation-related study at accredited U.S. or Canadian colleges, universities, technical/vocational schools or trade schools. The trade-school wording covers the type of accredited aviation-maintenance certificate offered at AIM NJ. No specific completed degree or AAAE membership is listed. Confirm the new cycle’s enrollment and school rules.",
-      "group": null,
+      "requirements": "Current aviation-related enrollment at an accredited U.S. or Canadian college, technical/vocational school or trade school. Aviation-maintenance certificate study is an eligible education route; no completed college degree or AAAE membership is listed. Prior-degree exclusions and permanent-resident/citizenship eligibility remain unconfirmed. Eligibility screening and current program rules control; this is not a verified personal match.",
+      "group": "aaae-foundation-2027-28",
       "ai": "unknown",
       "kind": "scholarship",
-      "note": "The Foundation announces December 2026 for its 2027–28 application. The specific opening day, deadline, amount and payee are pending. Earlier terms list up to five $1,500 awards and allow tuition, books and approved school expenses. This listing is the trade-school pathway; some other AAAE awards have college-degree requirements.",
-      "reviewed": "2026-11-17",
+      "note": "2027–28 applications OPEN through the shared AAAE/ISTS portal, due March 12, 2027 at 11:59 p.m. Pacific (March 13 at 07:59 UTC). Account and eligibility form required; at most one AAAE award per academic year. Current amount and payment destination are unpublished. The page labels up to five $1,500 awards as 2025–26 estimates, not guaranteed 2027–28 amounts. Funds cover approved school expenses, not room/board; recheck final terms.",
+      "reviewed": "2026-12-21",
       "added": "2026-11-17",
       "provider": "association",
       "relocation": false,
@@ -14128,9 +14128,9 @@
         "age": "No numerical age limit is stated in the public rules reviewed.",
         "source": "https://aaae.org/foundation"
       },
-      "opensMonth": "2026-12",
       "references": [
-        "https://aaae.org/hubfs/AAAE%20Foundation%20Scholarship%20Listings%202026.pdf?hsLang=en"
+        "https://aaae.org/hubfs/AAAE%20Foundation%20Scholarship%20Listings%202026.pdf?hsLang=en",
+        "https://aim.applyists.net/AAAE"
       ],
       "sourceHealth": {
         "state": "ok",
@@ -18320,6 +18320,47 @@
         "hidden": false,
         "hiddenReason": null,
         "evaluatedOn": "2026-12-20"
+      }
+    },
+    {
+      "id": "dwc-tech-skills-women-tech-scholarships",
+      "name": "Tech Skills / Women and Tech Scholarships",
+      "org": "Digital Workshop Center (DWC)",
+      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
+      "references": [
+        "https://digitalworkshopcenter.com/about/financial-aid/women-in-tech-scholarship/"
+      ],
+      "amount": "25%–100% of DWC tuition",
+      "value": null,
+      "status": "rolling",
+      "deadline": null,
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": 16,
+      "maxAge": null,
+      "stage": "check",
+      "kind": "scholarship",
+      "provider": "school",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "reviewed": "2026-12-21",
+      "added": "2026-12-21",
+      "recurring": false,
+      "group": "dwc-scholarships",
+      "ai": "unknown",
+      "requirements": "Age 16+, U.S. citizen/permanent resident, seeking high-demand tech work and demonstrating financial need following employment change, career disruption or another qualifying circumstance. Women and Tech additionally requires identifying as female. Education: no degree required; DWC certificate prerequisites vary. NJ residents may study live online. Funding is DWC-only and cannot pay AIM tuition; prior-degree exclusions are unpublished.",
+      "note": "One shared application; choose ONE scholarship. No fixed deadline published; current application available. Tuition credit of 25%–100%, not student cash. Equipment/software/books excluded. Full-tuition recipients must pay a $300 nonrefundable materials/administrative fee; session transfers cost $150. Accept within 30 days, register within 60 days of acceptance and finish within one year. Blueprint Basic Digital Literacy excluded. No guaranteed job; outside confirmed AIM counts.",
+      "eligibility": {
+        "citizenship": "U.S. citizen or permanent resident. Nationwide online eligibility explicitly includes NJ.",
+        "age": "16 or older at application."
       }
     }
   ],
