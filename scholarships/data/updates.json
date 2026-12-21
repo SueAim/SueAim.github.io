@@ -1,9 +1,109 @@
 {
-  "lastAttempt": "2026-12-20T23:36:54.026597Z",
+  "lastAttempt": "2026-12-21T14:01:43.416297Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 370,
-  "sourcesTotal": 401,
+  "sourcesChecked": 373,
+  "sourcesTotal": 402,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "SOAR Skills · technical and aviation-maintenance funding",
+      "url": "https://www.loarpllc.com/soar-skills-program/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "Family Resource Network NJ disability scholarships",
+      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "Envoy Air · AIM maintenance partnership updates",
+      "url": "https://www.envoyair.com/2026/10/28/continuing-our-partnership-with-aim/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "Envoy preferred A&P-school partnerships",
+      "url": "https://www.envoyair.com/2025/12/03/envoy-announces-preferred-airframe-powerplant-school-partnerships/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "AGC Education and Research Foundation",
+      "url": "https://www.agc.org/learn/education-and-research-foundation/scholarship-program",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "NBAA",
+      "url": "https://nbaa.org/professional-development/scholarships/william-m-fanning-maintenance-scholarship/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/robert-b-oliver-scholarship",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/ndt-technician-scholarship",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/james-j-treat-scholarship",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/charles-hellier-iii-scholarship",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "ASNT Foundation — NDT scholarships",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "C&L Aviation careers",
+      "url": "https://careers.cla.aero/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
+    {
+      "provider": "Capt Sax Foundation",
+      "url": "https://captsaxfoundation.org/scholarship-application/",
+      "at": "2026-12-21T14:01:43.416297Z"
+    },
     {
       "provider": "Military OneSource SpouseWorks · credential funding",
       "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
@@ -78,106 +178,6 @@
       "provider": "Pioneer Military Credit",
       "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
       "at": "2026-12-20T17:21:38.021691Z"
-    },
-    {
-      "provider": "Offroad Xperts LLC",
-      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-20T17:21:38.021691Z"
-    },
-    {
-      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
-      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
-      "at": "2026-12-20T17:21:38.021691Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-20T17:21:38.021691Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-20T17:21:38.021691Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-20T17:21:38.021691Z"
-    },
-    {
-      "provider": "TOPDON Technology USA",
-      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "National Military Family Association",
-      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "Wings Over America Scholarship Foundation",
-      "url": "https://woasf.org/scholarships",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "Offroad Xperts LLC",
-      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-20T13:54:10.003258Z"
-    },
-    {
-      "provider": "TOPDON Technology USA",
-      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
-      "at": "2026-12-19T23:04:40.152193Z"
-    },
-    {
-      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
-      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
-      "at": "2026-12-19T23:04:40.152193Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-12-19T23:04:40.152193Z"
-    },
-    {
-      "provider": "Metal Supermarkets",
-      "url": "https://www.metalsupermarkets.com/trade-school-scholarship/",
-      "at": "2026-12-19T23:04:40.152193Z"
-    },
-    {
-      "provider": "The Hourglass Foundation",
-      "url": "https://thehourglassfoundation.org/geotab-veteran-scholarship-criteria/",
-      "at": "2026-12-19T23:04:40.152193Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-19T23:04:40.152193Z"
     }
   ],
   "discovered": [
@@ -283,11 +283,6 @@
       "httpStatus": 503
     },
     {
-      "url": "https://vfwauxiliary.org/scholarships/continuing-education/",
-      "provider": "VFW Auxiliary",
-      "error": "TimeoutError"
-    },
-    {
       "url": "https://wandaalstonfoundation.org/scholarship",
       "provider": "Wanda Alston Foundation / Tagg emergency education aid",
       "error": "HTTP 404",
@@ -322,11 +317,6 @@
       "provider": "Delta TechOps / TechU",
       "error": "HTTP 444",
       "httpStatus": 444
-    },
-    {
-      "url": "https://www.ellwoodgroup.com/careers/maintenance-scholarship",
-      "provider": "ELLWOOD",
-      "error": "URLError"
     },
     {
       "url": "https://www.firsttechfed.com/discover/scholarships",
@@ -368,7 +358,7 @@
     }
   ],
   "maintenance": {
-    "visibleRecords": 328,
+    "visibleRecords": 329,
     "hiddenExpired": 15,
     "hiddenMissing": 3,
     "restoredThisRun": 0,
