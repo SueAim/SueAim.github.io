@@ -1,9 +1,109 @@
 {
-  "lastAttempt": "2026-12-21T21:06:03.242907Z",
+  "lastAttempt": "2026-12-22T13:28:05.212983Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 371,
-  "sourcesTotal": 402,
+  "sourcesChecked": 377,
+  "sourcesTotal": 405,
   "changes": [
+    {
+      "provider": "VFW",
+      "url": "https://www.vfw.org/scholarship",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "Blue Umbrella Waterproofing & Foundations",
+      "url": "https://www.blueumbrellawaterproofing.com/scholarship/",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "Scholarships360",
+      "url": "https://scholarships360.org/scholarships/search/making-waves-scholarship-for-women/",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "Jeannette Rankin Foundation",
+      "url": "https://rankinfoundation.org/national-scholar-grant/",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "SkyWest Airlines",
+      "url": "https://jobs.skywest.com/skywest-airlines/jobs/16032?lang=en-us",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/robert-b-oliver-scholarship",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/ndt-technician-scholarship",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/james-j-treat-scholarship",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "ASNT Foundation",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships/charles-hellier-iii-scholarship",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "ASNT Foundation — NDT scholarships",
+      "url": "https://foundation.asnt.org/funding/ndt-scholarships",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "flyExclusive current roles",
+      "url": "https://flyexclusive.com/job-openings",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "Digital Workshop Center (DWC)",
+      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2026-12-22T13:28:05.212983Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -78,106 +178,6 @@
       "provider": "Digital Workshop Center (DWC)",
       "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
       "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "TOPDON Technology USA",
-      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
-      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "SOAR Skills · technical and aviation-maintenance funding",
-      "url": "https://www.loarpllc.com/soar-skills-program/",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "Family Resource Network NJ disability scholarships",
-      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "Envoy Air · AIM maintenance partnership updates",
-      "url": "https://www.envoyair.com/2026/10/28/continuing-our-partnership-with-aim/",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "Envoy preferred A&P-school partnerships",
-      "url": "https://www.envoyair.com/2025/12/03/envoy-announces-preferred-airframe-powerplant-school-partnerships/",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "AGC Education and Research Foundation",
-      "url": "https://www.agc.org/learn/education-and-research-foundation/scholarship-program",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "Offroad Xperts LLC",
-      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "NBAA",
-      "url": "https://nbaa.org/professional-development/scholarships/william-m-fanning-maintenance-scholarship/",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/robert-b-oliver-scholarship",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/ndt-technician-scholarship",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/james-j-treat-scholarship",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/charles-hellier-iii-scholarship",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "ASNT Foundation — NDT scholarships",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-21T14:01:43.416297Z"
-    },
-    {
-      "provider": "C&L Aviation careers",
-      "url": "https://careers.cla.aero/",
-      "at": "2026-12-21T14:01:43.416297Z"
     }
   ],
   "discovered": [
@@ -244,12 +244,6 @@
       "httpStatus": 403
     },
     {
-      "url": "https://jobs.skywest.com/skywest-airlines/jobs/16032?lang=en-us",
-      "provider": "SkyWest Airlines",
-      "error": "HTTP 429",
-      "httpStatus": 429
-    },
-    {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
       "error": "Page too short to verify content"
@@ -280,11 +274,6 @@
       "provider": "U.S. JCI Senate Foundation",
       "error": "HTTP 503",
       "httpStatus": 503
-    },
-    {
-      "url": "https://vfwauxiliary.org/scholarships/continuing-education/",
-      "provider": "VFW Auxiliary",
-      "error": "TimeoutError"
     },
     {
       "url": "https://wandaalstonfoundation.org/scholarship",
@@ -334,11 +323,6 @@
       "httpStatus": 403
     },
     {
-      "url": "https://www.nasrcc.org/scholarship/",
-      "provider": "North Atlantic States Regional Council of Carpenters",
-      "error": "TimeoutError"
-    },
-    {
       "url": "https://www.ngpa.org/2026_scholarships",
       "provider": "NGPA",
       "error": "HTTP 403",
@@ -367,7 +351,7 @@
     }
   ],
   "maintenance": {
-    "visibleRecords": 329,
+    "visibleRecords": 330,
     "hiddenExpired": 15,
     "hiddenMissing": 3,
     "restoredThisRun": 0,
