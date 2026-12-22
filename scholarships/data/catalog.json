@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-21",
+  "reviewed": "2026-12-22",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -18373,6 +18373,47 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-21"
       }
+    },
+    {
+      "id": "dwc-next-mission-veterans-scholarship",
+      "name": "Next Mission Scholarship · veterans’ online tech retraining",
+      "org": "Digital Workshop Center (DWC)",
+      "url": "https://digitalworkshopcenter.com/about/financial-aid/next-mission-scholarship/",
+      "references": [
+        "https://digitalworkshopcenter.com/next-mission-scholarship/apply/"
+      ],
+      "amount": "80% off DWC standard tuition",
+      "value": null,
+      "status": "rolling",
+      "deadline": null,
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": true,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "check",
+      "kind": "scholarship",
+      "provider": "school",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "reviewed": "2026-12-22",
+      "added": "2026-12-22",
+      "recurring": false,
+      "group": "dwc-scholarships",
+      "ai": "unknown",
+      "requirements": "U.S. veterans separated within seven years, or active-duty members within 180 days of separation; Honorable or General (Under Honorable Conditions) discharge. Guard/Reserve may qualify with 180 continuous active-duty days. Individual annual income $30,000–$75,000, including benefits; spouse income excluded. Family members ineligible. Education: DWC certificates only; no completed-degree requirement published, program prerequisites apply. Prior VET TEC study allowed for a program not already completed. Nationwide online, including NJ; not AIM tuition.",
+      "note": "Current separate application; no fixed deadline published. Institutional tuition reduction, not a VA benefit, cash or housing stipend. Applicant owes 20% plus a $100 registration fee. Longer programs use credit-approved financing; some short programs permit direct payments. Confirm total costs before enrolling. Blueprint Basic Digital Literacy excluded. Service/income/ID proof required; one DWC scholarship only. No guaranteed job. Outside confirmed AIM counts.",
+      "eligibility": {
+        "citizenship": "U.S. military-service qualification required; citizenship/PR rule not separately published.",
+        "age": "No numerical age limit published."
+      }
     }
   ],
   "resources": [
@@ -20311,6 +20352,16 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-21"
       }
+    },
+    {
+      "name": "CFESA Cares · food-equipment service and support scholarships",
+      "url": "https://cfesa.com/cfesa-cares-scholarships/",
+      "note": "Service Hero offers up to $2,500 education support plus $1,000 tools; Support Hero offers $2,500. Food-equipment industry interest/work required, age 17+, high-school diploma/equivalent completed or in progress. Annual March 1–July 1 and September 1–December 1 schedule; applications unavailable today. Next dated terms, payment routes and NJ/program approval need confirmation. Not a confirmed AIM award."
+    },
+    {
+      "name": "SAIA Education Foundation · 2027 workforce application",
+      "url": "https://saia.org/training-education/the-saia-education-foundation/",
+      "note": "Official 2027 workforce application announces January 1 opening for construction-related trade/technical, certificate, licensing and apprenticeship study; membership/nomination not required. Four-year/university programs excluded. Amount, deadline and NJ/AIM program acceptance need confirmation; not an open or confirmed AIM listing."
     }
   ],
   "notes": [
