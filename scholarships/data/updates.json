@@ -1,9 +1,119 @@
 {
-  "lastAttempt": "2026-12-22T13:28:05.212983Z",
+  "lastAttempt": "2026-12-22T19:22:55.491828Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
   "sourcesChecked": 377,
   "sourcesTotal": 405,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "PMMI Foundation",
+      "url": "https://www.pmmifoundation.org/scholarships",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Metal Supermarkets",
+      "url": "https://www.metalsupermarkets.com/trade-school-scholarship/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Envoy Air · AIM maintenance partnership updates",
+      "url": "https://www.envoyair.com/2026/10/28/continuing-our-partnership-with-aim/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Envoy preferred A&P-school partnerships",
+      "url": "https://www.envoyair.com/2025/12/03/envoy-announces-preferred-airframe-powerplant-school-partnerships/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/welder-training-scholarship/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "American Welding Society Foundation",
+      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "AWS Foundation · welding education awards",
+      "url": "https://www.aws.org/career-resources/students/scholarships/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Vertical Aviation International",
+      "url": "https://verticalavi.org/vertical-aviation-career-pathways/vai-scholarships/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Two Ten Footwear Foundation · education scholarships",
+      "url": "https://twoten.org/our-programs/college-scholarships/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Digital Workshop Center (DWC)",
+      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "The Columbus Foundation / City Barbeque",
+      "url": "https://columbusfoundation.org/search/scholarships/detail/CityBarbequeScholarshipFund-EmployeesDependents/324",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "Baloo Living · Dream Builder Grant",
+      "url": "https://balooliving.com/pages/scholarship",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "American Postal Workers Union, AFL-CIO",
+      "url": "https://apwu.org/scholarship-programs/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
+    {
+      "provider": "ABYC Foundation",
+      "url": "https://abycinc.org/news/scholarships2027/",
+      "at": "2026-12-22T19:22:55.491828Z"
+    },
     {
       "provider": "VFW",
       "url": "https://www.vfw.org/scholarship",
@@ -68,116 +178,6 @@
       "provider": "ASNT Foundation",
       "url": "https://foundation.asnt.org/funding/ndt-scholarships/ndt-technician-scholarship",
       "at": "2026-12-22T13:28:05.212983Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/james-j-treat-scholarship",
-      "at": "2026-12-22T13:28:05.212983Z"
-    },
-    {
-      "provider": "ASNT Foundation",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships/charles-hellier-iii-scholarship",
-      "at": "2026-12-22T13:28:05.212983Z"
-    },
-    {
-      "provider": "ASNT Foundation — NDT scholarships",
-      "url": "https://foundation.asnt.org/funding/ndt-scholarships",
-      "at": "2026-12-22T13:28:05.212983Z"
-    },
-    {
-      "provider": "flyExclusive current roles",
-      "url": "https://flyexclusive.com/job-openings",
-      "at": "2026-12-22T13:28:05.212983Z"
-    },
-    {
-      "provider": "Digital Workshop Center (DWC)",
-      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
-      "at": "2026-12-22T13:28:05.212983Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-22T13:28:05.212983Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-22T13:28:05.212983Z"
-    },
-    {
-      "provider": "TOPDON Technology USA",
-      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "National Military Family Association",
-      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Envoy Air · AIM maintenance partnership updates",
-      "url": "https://www.envoyair.com/2026/10/28/continuing-our-partnership-with-aim/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Envoy preferred A&P-school partnerships",
-      "url": "https://www.envoyair.com/2025/12/03/envoy-announces-preferred-airframe-powerplant-school-partnerships/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "A Step Ahead Foundation",
-      "url": "https://www.astepaheadfoundation.org/the-step-ahead-scholarship",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Women in Flavor & Fragrance Commerce",
-      "url": "https://wffc.org/membership/scholarships/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Two Ten Footwear Foundation · education scholarships",
-      "url": "https://twoten.org/our-programs/college-scholarships/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Scholarships360",
-      "url": "https://scholarships360.org/scholarships/search/making-waves-scholarship-for-women/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Offroad Xperts LLC",
-      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
-      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "LPGA Amateur Golf Association / LPGA Foundation",
-      "url": "https://lpgaamateurs.com/memberships/scholarship/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Franklin Mint Federal Credit Union Foundation",
-      "url": "https://fmfcufoundation.org/awards/",
-      "at": "2026-12-21T21:06:03.242907Z"
-    },
-    {
-      "provider": "Digital Workshop Center (DWC)",
-      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
-      "at": "2026-12-21T21:06:03.242907Z"
     }
   ],
   "discovered": [
