@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-22",
+  "reviewed": "2026-12-23",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -8788,13 +8788,13 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-12-18",
+      "reviewed": "2026-12-23",
       "added": "2026-11-07",
       "recurring": true,
       "group": "skilled-nation-universal",
       "ai": "unknown",
       "opens": null,
-      "deadline": "2026-12-31",
+      "deadline": "2026-12-29",
       "status": "open",
       "references": [
         "https://skilled-nation.org/apply/start",
@@ -8805,7 +8805,7 @@
       "org": "The Ball Foundation / SKILLED Nation",
       "url": "https://skilled-nation.org/partner/ballscholarship",
       "requirements": "High school seniors, graduates or GED recipients enrolled or planning to enroll in an approved U.S. manufacturing-related trades program. Examples include industrial maintenance, mechatronics, electrical and electronics technology and automation. No completed degree is specified and current graduate study is excluded under the shared rules. Ball employees, spouses and dependents are excluded. NJ is outside the listed priority locations but not excluded by them. AIM NJ aircraft maintenance is not confirmed.",
-      "note": "Applications reviewed as received until funds are spent, with December 31 listed as the cutoff. The shared SKILLED Nation application matches eligible awards. Paid to the school for approved costs, which can include tools. Use within a year of acceptance. Administrator announces portal maintenance December 30–January 1, with service resuming January 2, 2027. No deadline extension is announced. Submit before the outage if applying to this December 31 round.",
+      "note": "Applications reviewed as received until funds are spent, with December 29 listed as the cutoff. The shared SKILLED Nation application matches eligible awards. Paid to the school for approved costs, which can include tools. Use within a year of acceptance. Administrator announces portal maintenance December 30–January 1, with service resuming January 2, 2027. No deadline extension is announced. Submit before the outage if applying to this December 29 round.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-23T00:31:04.181699Z",
