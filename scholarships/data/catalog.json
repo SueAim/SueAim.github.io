@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-23",
+  "reviewed": "2026-12-24",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -6013,8 +6013,8 @@
     {
       "amount": "$2,000",
       "value": 2000,
-      "status": "closed",
-      "deadline": "2026-02-28",
+      "status": "open",
+      "deadline": "2027-02-28",
       "opens": null,
       "geo": "national",
       "states": [],
@@ -6029,7 +6029,7 @@
       "group": null,
       "ai": "unknown",
       "kind": "scholarship",
-      "reviewed": "2026-10-29",
+      "reviewed": "2026-12-24",
       "added": "2026-10-29",
       "provider": "association",
       "relocation": false,
@@ -6038,12 +6038,12 @@
       "recurring": true,
       "monetaryAward": true,
       "id": "amfa-national-scholarship",
-      "name": "AMFA National Scholarship · next-cycle watch",
+      "name": "AMFA National Scholarship · 2027",
       "org": "Aircraft Mechanics Fraternal Association",
       "url": "https://www.amfanational.org/index.cfm?page=AMFA20Scholarships&zone=%2Funionactive%2Fview_page.cfm",
-      "requirements": "Enrolled in an A&P school, university or Transport Canada-approved college working toward A&P/AME; U.S. or Canadian citizen. The 2026 flyer does not require existing A&P or union membership.",
-      "note": "Three 2026 recipients have been announced; no 2027 intake verified. Payment goes to the institution. Closed watch only; not included in available-now or open/upcoming counts.",
-      "recurrenceNote": "Provider expressly awards scholarships once each year; next application dates not announced.",
+      "requirements": "U.S. or Canadian citizens enrolled in an A&P school, university or Transport Canada-approved college toward an A&P/AME license. Education: A&P-school training is accepted; no completed college degree, specific prior-degree major or current degree-program enrollment is required. No prior-degree exclusion, numerical age limit, existing A&P or union-membership requirement is published.",
+      "note": "Three $2,000 awards, paid directly to recipients’ schools. Submit the form, a 500-word career/passion essay and transcripts proving enrollment and grades by February 28, 2027. No cutoff time or timezone is published. No scholarship-linked employment benefit is stated.",
+      "recurrenceNote": "Annual program; the official 2027 application expressly confirms this round and deadline.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-24T00:24:52.812076Z",
@@ -6056,10 +6056,13 @@
         "evaluatedOn": "2026-12-23"
       },
       "eligibility": {
-        "citizenship": "The last published rules required U.S. or Canadian citizenship. Permanent residence alone did not qualify. Confirm the next cycle’s rules.",
-        "age": "No numerical age limit confirmed. Check the current application.",
-        "source": "https://www.amfanational.org/images/pdf_docs/AMFA_Scholarship_flyer_2026.pdf"
-      }
+        "citizenship": "U.S. or Canadian citizenship required; permanent residence alone does not qualify.",
+        "age": "No numerical age limit published; current A&P/AME enrollment is required.",
+        "source": "https://www.amfanational.org/images/pdf_docs/AMFA_Scholarship_Application_2027_fillable.pdf"
+      },
+      "references": [
+        "https://www.amfanational.org/images/pdf_docs/AMFA_Scholarship_Application_2027_fillable.pdf"
+      ]
     },
     {
       "amount": "$4,000 · last published round",
@@ -10174,12 +10177,12 @@
       }
     },
     {
-      "value": null,
-      "amount": "2027 amount to be confirmed",
+      "value": 5000,
+      "amount": "$5,000",
       "monetaryAward": true,
       "geo": "national",
       "states": [],
-      "benefit": "unconfirmed",
+      "benefit": "school",
       "gender": "all",
       "community": [],
       "veteran": false,
@@ -10192,24 +10195,23 @@
       "relocation": false,
       "career": "none",
       "fit": "other-program",
-      "reviewed": "2026-11-09",
+      "reviewed": "2026-12-24",
       "added": "2026-11-09",
       "recurring": true,
-      "group": null,
+      "group": "pmmi-foundation-2027",
       "ai": "unknown",
-      "opens": null,
-      "deadline": null,
+      "opens": "2027-01-04",
+      "deadline": "2027-05-31",
       "status": "upcoming",
       "references": [
         "https://www.pmmi.org/resources"
       ],
       "id": "pmmi-member-family-scholarship-watch",
-      "name": "PMMI Member Family Scholarship · January application watch",
+      "name": "PMMI Member Family Scholarship · 2027",
       "org": "PMMI Foundation",
       "url": "https://www.pmmifoundation.org/scholarships",
-      "opensMonth": "2027-01",
-      "requirements": "Last-round rules: employee or specified immediate relative of an employee at a PMMI member company in good standing, GPA 3.0+, and current accredited North American vocational/technical school or two- or four-year college/university study relevant to business. Mechatronics, packaging and processing are preferred. The employer must be a member, while the school need not be a PMMI education partner. No completed degree is stated. AIM NJ A&P fit is unconfirmed.",
-      "note": "PMMI announces the shared scholarship program reopens in January 2027. This is a recurring member-family award. Confirm its individual dates, study requirements, amount and payment route when the new application posts. The prior cycle listed $5,000.",
+      "requirements": "Employee or immediate family member of an employee of a PMMI member company in good standing; GPA 3.0+; fall 2027 or spring 2028 enrollment at a North American college/university or technical/vocational school. Full- or part-time accepted. Education: vocational study accepted; no completed degree or prior-degree exclusion published. AIM NJ program acceptance needs confirmation.",
+      "note": "Up to fifteen $5,000 awards. Shared application opens January 4 and closes May 31, 2027; no cutoff time/timezone published. Recommendation and employee-relationship verification due June 7. Paid to school for tuition, books, lab fees and required equipment. Winners must respond within five working days. Other matched PMMI awards have separate criteria; one shared application. Outside confirmed AIM counts.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-24T00:24:52.812076Z",
@@ -10222,8 +10224,9 @@
         "evaluatedOn": "2026-12-23"
       },
       "eligibility": {
-        "citizenship": "U.S. citizenship and green-card eligibility are unconfirmed. Check the current application or ask the sponsor.",
-        "age": "No numerical age limit confirmed. Check the current application."
+        "citizenship": "U.S., Canadian and Mexican schools accepted; citizenship/permanent-resident conditions are not specified. Confirm with the provider.",
+        "age": "No numerical age limit published; high-school seniors may apply for eligible fall 2027/spring 2028 enrollment.",
+        "source": "https://www.pmmifoundation.org/scholarships"
       }
     },
     {
