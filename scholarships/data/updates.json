@@ -1,9 +1,29 @@
 {
-  "lastAttempt": "2026-12-24T13:16:09.857216Z",
+  "lastAttempt": "2026-12-24T18:48:03.264437Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 327,
+  "sourcesChecked": 330,
   "sourcesTotal": 405,
   "changes": [
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-24T18:48:03.264437Z"
+    },
+    {
+      "provider": "SOAR Skills · technical and aviation-maintenance funding",
+      "url": "https://www.loarpllc.com/soar-skills-program/",
+      "at": "2026-12-24T18:48:03.264437Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2026-12-24T18:48:03.264437Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-24T18:48:03.264437Z"
+    },
     {
       "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
       "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
@@ -157,26 +177,6 @@
     {
       "provider": "SkyWater Foundation Fund / Scholarship America",
       "url": "https://scholarshipamerica.org/scholarship/skywater/",
-      "at": "2026-12-23T19:01:57.598754Z"
-    },
-    {
-      "provider": "Sempra / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/sempra/",
-      "at": "2026-12-23T19:01:57.598754Z"
-    },
-    {
-      "provider": "Modern Woodmen of America / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/modernwoodmenhs/",
-      "at": "2026-12-23T19:01:57.598754Z"
-    },
-    {
-      "provider": "Modern Woodmen of America / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/modernwoodmen21/",
-      "at": "2026-12-23T19:01:57.598754Z"
-    },
-    {
-      "provider": "Milliman / Scholarship America",
-      "url": "https://scholarshipamerica.org/scholarship/milliman-opportunity-us/",
       "at": "2026-12-23T19:01:57.598754Z"
     }
   ],
@@ -520,11 +520,6 @@
       "httpStatus": 444
     },
     {
-      "url": "https://www.employeeownershipfoundation.org/grants-funding/trustee-scholars",
-      "provider": "Employee Ownership Foundation",
-      "error": "URLError"
-    },
-    {
       "url": "https://www.firsttechfed.com/discover/scholarships",
       "provider": "First Tech | DCU",
       "error": "TimeoutError"
@@ -581,18 +576,6 @@
       "url": "https://www.timeforchangefoundation.org/services/",
       "provider": "Time for Change · New Horizon scholarship eligibility check",
       "error": "Page too short to verify content"
-    },
-    {
-      "url": "https://www.travers.com/scholarship",
-      "provider": "Travers Tool · metalworking tools scholarships",
-      "error": "HTTP 503",
-      "httpStatus": 503
-    },
-    {
-      "url": "https://www.unionplus.org/benefits/education/union-plus-scholarships",
-      "provider": "Union Plus Education Foundation",
-      "error": "HTTP 403",
-      "httpStatus": 403
     },
     {
       "url": "https://www.vanmeterinc.com/company/community/spark-your-success-scholarship",
