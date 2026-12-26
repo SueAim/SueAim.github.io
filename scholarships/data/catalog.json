@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-25",
+  "reviewed": "2026-12-26",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -18530,6 +18530,92 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-25"
       }
+    },
+    {
+      "id": "northwestern-mutual-cancer-survivor-2027",
+      "name": "Northwestern Mutual Childhood Cancer Survivor Scholarship",
+      "org": "Northwestern Mutual Foundation / Scholarship America",
+      "url": "https://scholarshipamerica.org/scholarship/nmsurvivors/",
+      "references": [
+        "https://scholarshipamerica.org/blog/northwestern-mutual-scholarship-helps-childhood-cancer-survivor-avery-gray-author/",
+        "https://northwesternmutual-foundation.com/scholarships/"
+      ],
+      "amount": "Confirm 2027 amount: $5,000 rules / $10,000 announcement",
+      "value": null,
+      "status": "open",
+      "deadline": "2027-02-01",
+      "opens": "2026-12-01",
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": 25,
+      "stage": "student",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-26",
+      "added": "2026-12-26",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "degree-check",
+      "recurring": true,
+      "requirements": "Cancer survivor/current treatment; physician verification required. Age 25 or younger; U.S. citizen/permanent resident; financial need. Education: full-time accredited U.S. undergraduate or vocational-technical study throughout 2027–28. No completed degree required; prior-degree eligibility needs confirmation. Employees/their children of Northwestern Mutual/Foundation/affiliates excluded. Previous recipients use renewal route; one Foundation scholarship only.",
+      "note": "Due February 1, 2027, 3 p.m. Central (21:00 UTC). Rules list $5,000, renewable once until a bachelor’s; December announcement says $10,000. Confirm value. Payment in early August; destination unspecified. Transcript required; credit-hour evidence and full-year enrollment must be confirmed for AIM’s 21-month certificate. Account required; no employment benefit. One award per family/program. Outside confirmed AIM counts.",
+      "eligibility": {
+        "citizenship": "U.S. citizens and permanent residents accepted.",
+        "age": "25 or younger; exact age-assessment date needs confirmation.",
+        "source": "https://scholarshipamerica.org/scholarship/nmsurvivors/"
+      }
+    },
+    {
+      "id": "northwestern-mutual-cancer-sibling-2027",
+      "name": "Northwestern Mutual Childhood Cancer Sibling Scholarship",
+      "org": "Northwestern Mutual Foundation / Scholarship America",
+      "url": "https://scholarshipamerica.org/scholarship/nmsibling/",
+      "references": [
+        "https://scholarshipamerica.org/blog/northwestern-mutual-scholarship-helps-childhood-cancer-survivor-avery-gray-author/",
+        "https://northwesternmutual-foundation.com/scholarships/"
+      ],
+      "amount": "Confirm 2027 amount: $5,000 rules / $10,000 announcement",
+      "value": null,
+      "status": "open",
+      "deadline": "2027-02-01",
+      "opens": "2026-12-01",
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": 25,
+      "stage": "student",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-26",
+      "added": "2026-12-26",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "degree-check",
+      "recurring": true,
+      "requirements": "Sibling of someone treated for, surviving or deceased from childhood cancer; parent/guardian affidavit required. Age 25 or younger; U.S. citizen/permanent resident; financial need. Education: full-time accredited U.S. undergraduate or vocational-technical study throughout 2027–28. No completed degree required; prior-degree eligibility needs confirmation. Employees/their children of Northwestern Mutual/Foundation/affiliates excluded. Previous recipients use renewal route; one Foundation scholarship only.",
+      "note": "Due February 1, 2027, 3 p.m. Central (21:00 UTC). Rules list $5,000, renewable once until a bachelor’s; December announcement says $10,000. Confirm value. Payment in mid-August; destination unspecified. Transcript required; credit-hour evidence and full-year enrollment must be confirmed for AIM’s 21-month certificate. Account required; no employment benefit. Outside confirmed AIM counts.",
+      "eligibility": {
+        "citizenship": "U.S. citizens and permanent residents accepted.",
+        "age": "25 or younger; exact age-assessment date needs confirmation.",
+        "source": "https://scholarshipamerica.org/scholarship/nmsibling/"
+      }
     }
   ],
   "resources": [
@@ -20500,6 +20586,16 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-25"
       }
+    },
+    {
+      "name": "Women in Flavor & Fragrance Commerce · scholarships",
+      "url": "https://wffc.org/membership/scholarships/",
+      "note": "Annual women’s awards for flavor/fragrance study; She Works also requires industry employment. Last round closed December 1, 2026. Certificate/degree and program conditions apply; no confirmed AIM match."
+    },
+    {
+      "name": "Communities Foundation of Texas · individual scholarship criteria",
+      "url": "https://www.cftexas.org/scholarships/apply-for-scholarships/",
+      "note": "Trade-school routes have donor-specific school, residence, employer or disability conditions. Van London supports blind students; verify the individual application. A Texas headquarters does not restrict every award to Texas applicants."
     }
   ],
   "notes": [
