@@ -1,9 +1,64 @@
 {
-  "lastAttempt": "2026-12-26T13:18:00.608697Z",
+  "lastAttempt": "2026-12-26T17:41:43.989516Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 378,
+  "sourcesChecked": 377,
   "sourcesTotal": 408,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "Family Resource Network NJ disability scholarships",
+      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce · scholarships",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "Digital Workshop Center (DWC)",
+      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-26T17:41:43.989516Z"
+    },
     {
       "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
       "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
@@ -123,61 +178,6 @@
       "provider": "Women in Flavor & Fragrance Commerce",
       "url": "https://wffc.org/membership/scholarships/",
       "at": "2026-12-25T18:45:04.771362Z"
-    },
-    {
-      "provider": "SAIA Education Foundation · 2027 workforce application",
-      "url": "https://saia.org/training-education/the-saia-education-foundation/",
-      "at": "2026-12-25T18:45:04.771362Z"
-    },
-    {
-      "provider": "Offroad Xperts LLC",
-      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-25T18:45:04.771362Z"
-    },
-    {
-      "provider": "Mary E. Smith Foundation",
-      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
-      "at": "2026-12-25T18:45:04.771362Z"
-    },
-    {
-      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
-      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
-      "at": "2026-12-25T18:45:04.771362Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-25T18:45:04.771362Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-25T18:45:04.771362Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-25T18:45:04.771362Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-12-25T13:33:43.150403Z"
-    },
-    {
-      "provider": "Women in Flavor & Fragrance Commerce",
-      "url": "https://wffc.org/membership/scholarships/",
-      "at": "2026-12-25T13:33:43.150403Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-25T13:33:43.150403Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-25T13:33:43.150403Z"
     }
   ],
   "discovered": [
@@ -200,6 +200,16 @@
       "provider": "AOPA / CAA · Preferred FBO Employee Scholarship",
       "error": "HTTP 403",
       "httpStatus": 403
+    },
+    {
+      "url": "https://apiqwtc.org/call-for-applications-2027-apiqwtc-scholarship/",
+      "provider": "Asian Pacific Islander Queer Women & Transgender Community",
+      "error": "RemoteDisconnected"
+    },
+    {
+      "url": "https://apiqwtc.org/call-for-applications-2027-terri-higa-memorial-scholarship/",
+      "provider": "Asian Pacific Islander Queer Women & Transgender Community",
+      "error": "RemoteDisconnected"
     },
     {
       "url": "https://awafoundation.org/How_to_Apply",
@@ -349,11 +359,6 @@
       "provider": "Junior League of Bergen County · volunteerism scholarship",
       "error": "HTTP 403",
       "httpStatus": 403
-    },
-    {
-      "url": "https://www.unionplus.org/benefits/education/union-plus-scholarships",
-      "provider": "Union Plus Education Foundation",
-      "error": "TimeoutError"
     },
     {
       "url": "https://www.vanmeterinc.com/company/community/spark-your-success-scholarship",
