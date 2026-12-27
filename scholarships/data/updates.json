@@ -1,9 +1,69 @@
 {
-  "lastAttempt": "2026-12-27T18:05:55.143380Z",
+  "lastAttempt": "2026-12-27T23:57:47.688355Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 379,
+  "sourcesChecked": 378,
   "sourcesTotal": 410,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "National Military Family Association",
+      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "Family Resource Network NJ disability scholarships",
+      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce · scholarships",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "Mary E. Smith Foundation",
+      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2026-12-27T23:57:47.688355Z"
+    },
     {
       "provider": "Women in Flavor & Fragrance Commerce · scholarships",
       "url": "https://wffc.org/membership/scholarships/",
@@ -118,66 +178,6 @@
       "provider": "Cape Air maintenance / TechOps careers",
       "url": "https://www.capeair.com/careers/",
       "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "Offroad Xperts LLC",
-      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "Nucor",
-      "url": "https://nucor.com/careers/",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
-      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "Digital Workshop Center (DWC)",
-      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "Beauty Changes Lives · vocational training scholarships",
-      "url": "https://beautychangeslives.org/scholarships-opportunities/",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "TOPDON Technology USA",
-      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
-      "at": "2026-12-26T17:41:43.989516Z"
-    },
-    {
-      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
-      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
-      "at": "2026-12-26T17:41:43.989516Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-12-26T17:41:43.989516Z"
-    },
-    {
-      "provider": "Family Resource Network NJ disability scholarships",
-      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
-      "at": "2026-12-26T17:41:43.989516Z"
     }
   ],
   "discovered": [
@@ -204,14 +204,12 @@
     {
       "url": "https://automotivescholarships.com/",
       "provider": "University of the Aftermarket Foundation",
-      "error": "HTTP 500",
-      "httpStatus": 500
+      "error": "TimeoutError"
     },
     {
       "url": "https://automotivescholarships.com/scholarships/women-in-auto-care",
       "provider": "Auto Care Association / Women in Auto Care",
-      "error": "HTTP 500",
-      "httpStatus": 500
+      "error": "TimeoutError"
     },
     {
       "url": "https://awafoundation.org/How_to_Apply",
@@ -293,6 +291,11 @@
       "provider": "U.S. JCI Senate Foundation",
       "error": "HTTP 503",
       "httpStatus": 503
+    },
+    {
+      "url": "https://vfwauxiliary.org/scholarships/continuing-education/",
+      "provider": "VFW Auxiliary",
+      "error": "TimeoutError"
     },
     {
       "url": "https://wandaalstonfoundation.org/scholarship",
