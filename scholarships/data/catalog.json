@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-26",
+  "reviewed": "2026-12-27",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -1983,11 +1983,11 @@
       "name": "Future Takes Flight — Aviation Technicians",
       "org": "Sheltair / Avfuel",
       "url": "https://my.avfuel.com/AVTRIP/Maximize-AVTRIP/Scholarship-Opportunities",
-      "amount": "$5,000",
+      "amount": "$5,000 annual program · confirm 2027 terms",
       "value": 5000,
-      "status": "closed",
-      "deadline": "2026-08-31",
-      "opens": null,
+      "status": "upcoming",
+      "deadline": null,
+      "opens": "2027-01-04",
       "geo": "national",
       "states": [],
       "benefit": "school",
@@ -1998,19 +1998,19 @@
       "minAge": null,
       "maxAge": null,
       "stage": "student",
-      "requirements": "Starting or continuing technician coursework or mechanic IA certification.",
+      "requirements": "Starting or continuing aviation-technician coursework for a business-aviation career. Education: the published program accepts technician coursework without requiring a completed college degree or current associate/bachelor enrollment. Mechanic IA certification is a separate advanced option with its own licensing conditions. Prior-degree exclusions and final 2027 school/program conditions are unpublished. Current AIM NJ 21-month certificate students should recheck campus and enrollment eligibility when the new application opens.",
       "group": null,
       "ai": "unknown",
       "kind": "scholarship",
-      "note": "Two aviation-technician awards; joint recipient/institution check. 2026 applications closed.",
-      "reviewed": "2026-10-28",
+      "note": "Sponsor announces January 4, 2027 reopening; not open today. The program page still shows the closed August 31, 2026 round; no 2027 deadline is published. Annual terms advertise two $5,000 technician awards; reconfirm the 2027 roster and amount. Education-only check jointly payable to recipient and chosen institution, endorsed by both; use within one year of award notice. Essays and financial hardship inform selection. No employment benefit is promised.",
+      "reviewed": "2026-12-27",
       "added": "2026-10-28",
       "provider": "association",
       "relocation": false,
       "career": "none",
       "fit": "potential",
       "recurring": true,
-      "recurrenceNote": "Choose Aerospace lists this provider under annual opportunities; current award roster must be confirmed.",
+      "recurrenceNote": "December 14, 2026 sponsor announcement sets the next application opening for January 4, 2027. Final 2027 deadline and application terms need rechecking at launch.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-26T23:42:00.272517Z",
@@ -2025,7 +2025,11 @@
       "eligibility": {
         "citizenship": "U.S. citizenship and green-card eligibility are unconfirmed. Check the current application or ask the sponsor.",
         "age": "No numerical age limit confirmed. Check the current application."
-      }
+      },
+      "references": [
+        "https://www.sheltairaviation.com/news/sheltair-and-avfuel-name-2026-future-takes-flight-scholarship-recipients/",
+        "https://www.avfuel.com/Scholarships/"
+      ]
     },
     {
       "id": "racca-frederick-w-smith-aviation-scholarship",
@@ -20640,6 +20644,16 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-26"
       }
+    },
+    {
+      "name": "NJNAHRO · annual housing-resident scholarship",
+      "url": "https://www.njnahro.org/annual-scholarship",
+      "note": "College and vocational study through a member NJ housing authority; qualifying public-housing/Section 8 residence for at least 12 months. The 2026 form distinguishes high-school seniors and heads of household; agency submission is mandatory. Last initial application closed May 8, 2026; 2027 dates are unannounced. Check the next form for certificate, prior-degree and payment conditions. Not a verified open round."
+    },
+    {
+      "name": "Women in Finishing · Elizabeth Teska FORUM scholarship",
+      "url": "https://womeninfinishing.org/forum.html",
+      "note": "Registration and lodging support for the April 26–28, 2027 Indianapolis FORUM. Requires women employed by an industrial finishing/coatings company; first-time attendees and IFCA/WiF members receive priority. The event page lists March 1, 2027 as the scholarship deadline, without a cutoff time. Verify application availability and full terms; no college-degree condition is published. Conference support, outside confirmed AIM tuition awards."
     }
   ],
   "notes": [
