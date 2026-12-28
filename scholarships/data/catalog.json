@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-27",
+  "reviewed": "2026-12-28",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -18642,6 +18642,50 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-27"
       }
+    },
+    {
+      "id": "grange-ernestine-keiser-2027",
+      "name": "Ernestine Keiser Memorial Scholarship",
+      "org": "Grange Foundation",
+      "url": "https://grangefoundation.org/ernestine-memorial-scholarship/",
+      "references": [
+        "https://form.jotform.com/262045280473151",
+        "https://grangefoundation.org/wp-content/uploads/2026/07/Scholarship_Application_2027_fillable.pdf",
+        "https://newjerseygrange.com/"
+      ],
+      "amount": "$1,000 · payment destination unpublished",
+      "value": 1000,
+      "status": "open",
+      "deadline": "2027-03-01",
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-28",
+      "added": "2026-12-28",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "potential",
+      "recurring": true,
+      "requirements": "Grange member in good standing for at least one year; involvement weighs heavily. Education: accredited certificate, vocational/trade and continuing education programs accepted, full-time or part-time; graduate study and advanced vocational certifications also eligible. No completed college degree or current degree-program enrollment required for the certificate route; no specific major or prior-degree exclusion published. AIM NJ’s 21-month certificate is within the stated study type, subject to individual membership and school eligibility.",
+      "note": "Two $1,000 awards in 2027. Complete application and references must be received by March 1; no cutoff time/timezone published. Payment destination and permitted expense details are unpublished. Two unrelated recommenders: local Grange member and teacher/counselor/mentor. Maximum 500-word essay, headshot and signed media release; top three candidates interviewed, notification by April 30. Maximum two lifetime awards; annual reapplication permitted. No employment benefit.",
+      "eligibility": {
+        "citizenship": "No applicant state or citizenship restriction published in the award rules. NJ Grange members can assess the national award; no personal eligibility is guaranteed.",
+        "age": "No numerical scholarship age limit published.",
+        "source": "https://grangefoundation.org/ernestine-memorial-scholarship/"
+      }
     }
   ],
   "resources": [
@@ -20676,6 +20720,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-27"
       }
+    },
+    {
+      "name": "New Jersey State Grange · Morris No. 105 grant",
+      "url": "https://newjerseygrange.com/PDF/Morris_Grange_Grant_Application.pdf",
+      "note": "Grant for Grange members and their children/grandchildren; separate from the repayable education loan. Provider describes an annual March 31–May 1 application period and variable $150–$300 grants. Form directs payment to a college/university financial-aid office. Certificate-school acceptance and the next dated cycle need confirmation; not a verified open AIM award."
     }
   ],
   "notes": [
