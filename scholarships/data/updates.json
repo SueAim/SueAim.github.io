@@ -1,9 +1,44 @@
 {
-  "lastAttempt": "2026-12-27T23:57:47.688355Z",
+  "lastAttempt": "2026-12-28T13:12:51.841821Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 378,
-  "sourcesTotal": 410,
+  "sourcesChecked": 383,
+  "sourcesTotal": 412,
   "changes": [
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-28T13:12:51.841821Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce · scholarships",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-28T13:12:51.841821Z"
+    },
+    {
+      "provider": "SAIA Education Foundation · 2027 workforce application",
+      "url": "https://saia.org/training-education/the-saia-education-foundation/",
+      "at": "2026-12-28T13:12:51.841821Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-12-28T13:12:51.841821Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-28T13:12:51.841821Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2026-12-28T13:12:51.841821Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-28T13:12:51.841821Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -143,41 +178,6 @@
       "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
       "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
       "at": "2026-12-27T13:22:21.504879Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-27T13:22:21.504879Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-27T13:22:21.504879Z"
-    },
-    {
-      "provider": "Travers Tool · metalworking tools scholarships",
-      "url": "https://www.travers.com/scholarship",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "TOPDON Technology USA",
-      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "National Military Family Association",
-      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
-      "at": "2026-12-26T23:42:00.272517Z"
-    },
-    {
-      "provider": "Cape Air maintenance / TechOps careers",
-      "url": "https://www.capeair.com/careers/",
-      "at": "2026-12-26T23:42:00.272517Z"
     }
   ],
   "discovered": [
@@ -200,16 +200,6 @@
       "provider": "AOPA / CAA · Preferred FBO Employee Scholarship",
       "error": "HTTP 403",
       "httpStatus": 403
-    },
-    {
-      "url": "https://automotivescholarships.com/",
-      "provider": "University of the Aftermarket Foundation",
-      "error": "TimeoutError"
-    },
-    {
-      "url": "https://automotivescholarships.com/scholarships/women-in-auto-care",
-      "provider": "Auto Care Association / Women in Auto Care",
-      "error": "TimeoutError"
     },
     {
       "url": "https://awafoundation.org/How_to_Apply",
@@ -293,11 +283,6 @@
       "httpStatus": 503
     },
     {
-      "url": "https://vfwauxiliary.org/scholarships/continuing-education/",
-      "provider": "VFW Auxiliary",
-      "error": "TimeoutError"
-    },
-    {
       "url": "https://wandaalstonfoundation.org/scholarship",
       "provider": "Wanda Alston Foundation / Tagg emergency education aid",
       "error": "HTTP 404",
@@ -373,7 +358,7 @@
     }
   ],
   "maintenance": {
-    "visibleRecords": 334,
+    "visibleRecords": 335,
     "hiddenExpired": 15,
     "hiddenMissing": 3,
     "restoredThisRun": 0,
