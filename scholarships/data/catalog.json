@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-28",
+  "reviewed": "2026-12-29",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -2641,7 +2641,7 @@
       "url": "https://awam.org/content.aspx?club_id=975301&module_id=312596&page_id=22",
       "amount": "Varies",
       "value": null,
-      "status": "closed",
+      "status": "upcoming",
       "deadline": null,
       "opens": null,
       "geo": "national",
@@ -2654,19 +2654,19 @@
       "minAge": null,
       "maxAge": null,
       "stage": "student",
-      "requirements": "AWAM membership; individual awards vary. Many accept any gender. Maximum five applications.",
+      "requirements": "Current AWAM membership required; individual 2027 sponsor awards and AIM NJ certificate eligibility remain unverified. Education: the program serves students and working technicians, but required degree level/major, prior-degree rules and pre-A&P eligibility vary by award; the 2027 flyer is not yet published. Many awards accept any gender. May seek up to five scholarships per cycle; seven lifetime AWAM awards.",
       "group": "awam",
       "ai": "unknown",
       "kind": "scholarship",
-      "note": "2026 season closed; 2027 window not announced. Includes student, tool and professional-training awards; not all fit unlicensed students.",
-      "reviewed": "2026-10-28",
+      "note": "Announced application window March–May 2027, with no exact opening or deadline days; winners announced July 2027. The page still links the 2026 flyer. Not open today; 2027 amounts, payment routes, tools/training benefits and individual eligibility need verification before confirmed AIM promotion. Do not join or pay based solely on this month-only announcement.",
+      "reviewed": "2026-12-29",
       "added": "2026-10-28",
       "provider": "association",
       "relocation": false,
       "career": "none",
-      "fit": "potential",
+      "fit": "other-program",
       "recurring": true,
-      "recurrenceNote": "Provider announces the 2027 program; exact application window TBA.",
+      "recurrenceNote": "Provider announces March–May 2027 applications and July 2027 winners; exact days and 2027 award roster unannounced.",
       "sourceHealth": {
         "state": "ok",
         "checkedAt": "2026-12-28T22:31:30.109642Z",
@@ -2681,7 +2681,8 @@
       "eligibility": {
         "citizenship": "Varies by sponsor and award. Check the individual application for citizenship and permanent-residency rules.",
         "age": "Varies by sponsor and award. Check the individual application."
-      }
+      },
+      "opensMonth": "2027-03"
     },
     {
       "id": "obap-aerospace-scholarship-program",
@@ -18696,6 +18697,50 @@
         "hidden": false,
         "hiddenReason": null,
         "evaluatedOn": "2026-12-28"
+      }
+    },
+    {
+      "id": "unigo-10k-scholarship-2026",
+      "name": "Unigo $10K Scholarship · judged writing contest",
+      "org": "Unigo",
+      "url": "https://www.unigo.com/scholarships/our-scholarships/unigo-10k-scholarship",
+      "references": [
+        "https://www.unigo.com/scholarships/high-school-students/scholarships-for-high-school-seniors/unigo-10k-scholarship",
+        "https://www.unigo.com/scholarships/our-scholarships/unigo-10k-scholarship/application"
+      ],
+      "amount": "$10,000 · one winner",
+      "value": 10000,
+      "status": "open",
+      "deadline": "2026-12-31",
+      "opens": "2023-01-01",
+      "deadlineUtc": "2027-01-01T07:59:00Z",
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": 14,
+      "maxAge": null,
+      "stage": "student",
+      "group": "unigo-own-scholarships",
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-29",
+      "added": "2026-12-29",
+      "provider": "employer",
+      "relocation": false,
+      "career": "none",
+      "fit": "potential",
+      "recurring": false,
+      "requirements": "Legal resident of a U.S. state/DC, age 14+; accredited college, university or trade-school enrollment now or by fall 2031. Education: trade/certificate study accepted; no completed degree, specific major or prior-degree exclusion stated. Current accredited AIM NJ certificate study fits the published school type; individual school verification remains with Unigo. Sponsor/related-company employees, officers, directors, agents, immediate family and household members excluded.",
+      "note": "Due December 31, 2026, 11:59 p.m. Pacific (January 1, 2027, 2:59 a.m. Eastern). One nonrenewable $10,000 school-paid check after enrollment proof; not student cash. Free account and one original, unpublished English response, maximum 250 words. Judged on writing, creativity, originality and overall excellence; award may be withheld. Submission ownership transfers to sponsor; publicity/marketing terms apply. Apply Now reaches sign-in; authenticated form and individual school selection unreviewed. Distinct from Top Ten List.",
+      "eligibility": {
+        "citizenship": "Legal residence in a U.S. state/DC required; citizenship is not required by the public rule. Other statuses need individual verification.",
+        "age": "14 or older when applying.",
+        "source": "https://www.unigo.com/scholarships/our-scholarships/unigo-10k-scholarship"
       }
     }
   ],
