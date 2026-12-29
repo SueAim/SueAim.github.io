@@ -1,9 +1,84 @@
 {
-  "lastAttempt": "2026-12-29T13:53:37.480958Z",
+  "lastAttempt": "2026-12-29T20:00:13.014758Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 379,
+  "sourcesChecked": 383,
   "sourcesTotal": 413,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "NAHB Professional Women in Building Council / National Housing Endowment",
+      "url": "https://www.nahb.org/nahb-community/councils/professional-women-in-building-council/pwb-nhe-scholarships",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Family Resource Network NJ disability scholarships",
+      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Catholic Order of Foresters",
+      "url": "https://www.catholicforester.org/scholarships/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "CARH Scholarship Foundation",
+      "url": "https://www.carh.org/scholarships/applications/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Broomfield Aviation Scholarship Fund · 2027 watch",
+      "url": "https://www.broomfieldfoundation.org/grants-scholarships/scholarships/spartan-scholarship",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Wings Over America Scholarship Foundation",
+      "url": "https://woasf.org/scholarships",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce · scholarships",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Specialized Carriers & Rigging Foundation",
+      "url": "https://scr-foundation.org/scholarships-grants/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Women of NATE · 2027 tower/communications scholarship source",
+      "url": "https://natehome.com/2026/10/30/investing-in-education-inspiring-success-women-of-nate-launches-2027-scholarship/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "Digital Workshop Center (DWC)",
+      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-29T20:00:13.014758Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -103,81 +178,6 @@
       "provider": "IEC Foundation",
       "url": "https://www.iec-foundation.org/programs#empowerher-scholarship",
       "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Independent Electrical Contractors Foundation",
-      "url": "https://www.iec-foundation.org/apply",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "FCSU Financial · vocational / trade scholarship announcement",
-      "url": "https://www.fcsu.com/scholarship/fcsu-scholarship-accepts-applications/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Family Resource Network NJ disability scholarships",
-      "url": "https://www.familyresourcenetwork.org/education-training/scholarship-opportunities/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Disabled American Veterans",
-      "url": "https://www.dav.org/get-involved/volunteer/dav-scholarships/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Builders Association of Northern New Jersey · construction training awards",
-      "url": "https://www.bannj.org/scholarship-foundation/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "American Welding Society Foundation",
-      "url": "https://www.aws.org/career-resources/students/scholarships/welder-training-scholarship/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "American Welding Society Foundation",
-      "url": "https://www.aws.org/career-resources/students/scholarships/national-scholarships/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "AWS Foundation · welding education awards",
-      "url": "https://www.aws.org/career-resources/students/scholarships/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "AOPA Foundation",
-      "url": "https://www.aopa.org/training-and-safety/students/aopa-flight-training-scholarships",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Women in Flavor & Fragrance Commerce · scholarships",
-      "url": "https://wffc.org/membership/scholarships/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "TechForce Foundation",
-      "url": "https://techforce.org/students/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Carlyle Tools / TechForce Foundation",
-      "url": "https://techforce.org/carlyle/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Offroad Xperts LLC",
-      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "mikeroweWORKS",
-      "url": "https://mikeroweworks.org/scholarship/",
-      "at": "2026-12-28T22:31:30.109642Z"
     }
   ],
   "discovered": [
@@ -252,29 +252,13 @@
     {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
-      "error": "Page too short to verify content"
+      "error": "HTTP 429",
+      "httpStatus": 429
     },
     {
       "url": "https://pbacharities.wufoo.com/forms/mec6ftc0h09vox/",
       "provider": "Professional Beauty Association / Moroccanoil",
       "error": "Page too short to verify content"
-    },
-    {
-      "url": "https://psaairlines.com/aviation-maintenance-pathway-program/",
-      "provider": "PSA Airlines",
-      "error": "HTTP 403",
-      "httpStatus": 403
-    },
-    {
-      "url": "https://psaairlines.com/maintenance-military-transition-program/",
-      "provider": "PSA Airlines",
-      "error": "HTTP 403",
-      "httpStatus": 403
-    },
-    {
-      "url": "https://secondactfoundation.org/get-help/",
-      "provider": "The Second Act Foundation",
-      "error": "URLError"
     },
     {
       "url": "https://standardaero.com/aboutus/careers/",
@@ -348,11 +332,6 @@
     {
       "url": "https://www.ibew351.org/training.aspx?pID=7844&zone=training",
       "provider": "IBEW Local 351 · South Jersey electrical apprenticeship intake",
-      "error": "URLError"
-    },
-    {
-      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
-      "provider": "National Military Family Association",
       "error": "URLError"
     },
     {
