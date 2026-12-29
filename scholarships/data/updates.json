@@ -1,9 +1,74 @@
 {
-  "lastAttempt": "2026-12-28T22:31:30.109642Z",
+  "lastAttempt": "2026-12-29T13:53:37.480958Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
-  "sourcesChecked": 381,
-  "sourcesTotal": 412,
+  "sourcesChecked": 379,
+  "sourcesTotal": 413,
   "changes": [
+    {
+      "provider": "TOPDON Technology USA",
+      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Student Movement Against Cancer · 2027 vocational-entry watch",
+      "url": "https://www.supportsmac.org/cfscholarship",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Citadel Completions",
+      "url": "https://www.citadelcompletions.com/careers/",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Wings Over America Scholarship Foundation",
+      "url": "https://woasf.org/scholarships",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce · scholarships",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "SAIA Education Foundation · 2027 workforce application",
+      "url": "https://saia.org/training-education/the-saia-education-foundation/",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Offroad Xperts LLC",
+      "url": "https://offroadxperts.com/pages/the-offroadxperts-mechanics-scholarship",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Bering Straits Native Corporation / Beringia Settlement Trust",
+      "url": "https://beringstraits.com/scholarship/",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2026-12-29T13:53:37.480958Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -113,71 +178,6 @@
       "provider": "mikeroweWORKS",
       "url": "https://mikeroweworks.org/scholarship/",
       "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Mary E. Smith Foundation",
-      "url": "https://maryesmithfoundation.org/2027-scholarship-application-timeframe/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
-      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "National Technical Honor Society · technical student scholarships",
-      "url": "https://kb.nths.org/article/scholarships",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Digital Workshop Center (DWC)",
-      "url": "https://digitalworkshopcenter.com/about/financial-aid/tech-skills-scholarship/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "United technician pathways",
-      "url": "https://careers.united.com/us/en/united-pathways",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "AAUW Buffalo Branch",
-      "url": "https://aauwbuffalo.org/scholarships/adult-learners-in-transition-scholarships/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "AAUW Buffalo · adult learners and scholarship FAQ",
-      "url": "https://aauwbuffalo.org/scholarships/aauw-scholarships-frequently-asked-questions/",
-      "at": "2026-12-28T22:31:30.109642Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2026-12-28T13:12:51.841821Z"
-    },
-    {
-      "provider": "Women in Flavor & Fragrance Commerce · scholarships",
-      "url": "https://wffc.org/membership/scholarships/",
-      "at": "2026-12-28T13:12:51.841821Z"
-    },
-    {
-      "provider": "SAIA Education Foundation · 2027 workforce application",
-      "url": "https://saia.org/training-education/the-saia-education-foundation/",
-      "at": "2026-12-28T13:12:51.841821Z"
-    },
-    {
-      "provider": "Pioneer Military Credit",
-      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
-      "at": "2026-12-28T13:12:51.841821Z"
-    },
-    {
-      "provider": "OBAP",
-      "url": "https://obap.org/outreach-programs/scholarships/",
-      "at": "2026-12-28T13:12:51.841821Z"
-    },
-    {
-      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
-      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
-      "at": "2026-12-28T13:12:51.841821Z"
     }
   ],
   "discovered": [
@@ -252,13 +252,29 @@
     {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
-      "error": "HTTP 429",
-      "httpStatus": 429
+      "error": "Page too short to verify content"
     },
     {
       "url": "https://pbacharities.wufoo.com/forms/mec6ftc0h09vox/",
       "provider": "Professional Beauty Association / Moroccanoil",
       "error": "Page too short to verify content"
+    },
+    {
+      "url": "https://psaairlines.com/aviation-maintenance-pathway-program/",
+      "provider": "PSA Airlines",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://psaairlines.com/maintenance-military-transition-program/",
+      "provider": "PSA Airlines",
+      "error": "HTTP 403",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://secondactfoundation.org/get-help/",
+      "provider": "The Second Act Foundation",
+      "error": "URLError"
     },
     {
       "url": "https://standardaero.com/aboutus/careers/",
@@ -324,11 +340,6 @@
       "error": "TimeoutError"
     },
     {
-      "url": "https://www.gocivilairpatrol.com/programs/cadets/cadetinvest/scholarships",
-      "provider": "Civil Air Patrol",
-      "error": "URLError"
-    },
-    {
       "url": "https://www.gofoodservice.com/scholarship",
       "provider": "GoFoodservice",
       "error": "HTTP 403",
@@ -337,6 +348,11 @@
     {
       "url": "https://www.ibew351.org/training.aspx?pID=7844&zone=training",
       "provider": "IBEW Local 351 · South Jersey electrical apprenticeship intake",
+      "error": "URLError"
+    },
+    {
+      "url": "https://www.militaryfamily.org/state-of-the-military-family-programs/spouses-scholarships/military-spouse-scholarship-faqs/",
+      "provider": "National Military Family Association",
       "error": "URLError"
     },
     {
@@ -368,7 +384,7 @@
     }
   ],
   "maintenance": {
-    "visibleRecords": 335,
+    "visibleRecords": 336,
     "hiddenExpired": 15,
     "hiddenMissing": 3,
     "restoredThisRun": 0,
