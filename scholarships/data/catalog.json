@@ -18805,6 +18805,47 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-30"
       }
+    },
+    {
+      "id": "malco-hvac-head-of-class-tools",
+      "name": "HVAC Head of the Class · instructor-nominated tool award",
+      "org": "Malco Tools",
+      "url": "https://www.malcotools.com/educators-resources/hvac-head-of-the-class-program/",
+      "amount": "Free HVAC Service Kit · dollar value unpublished",
+      "value": null,
+      "status": "rolling",
+      "deadline": null,
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "tools",
+      "monetaryAward": false,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "near-graduation",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2026-12-30",
+      "added": "2026-12-30",
+      "addedAt": "2026-12-30T13:21:01Z",
+      "provider": "tools",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": true,
+      "requirements": "Graduating HVAC student selected by the program instructor; requests come from a school, union or training organization. U.S./Canada form accepts state/province and institutional shipping details; no NJ exclusion published. Education: HVAC training required; no academic degree level, prior-degree exclusion or numerical age/GPA condition published. Aircraft-maintenance/AIM certificate acceptance is not established; this is a separate HVAC-program opportunity.",
+      "note": "Instructor submits the current request form at least 30 days before graduation; no fixed annual cutoff published. Selected graduate receives an HVAC Service Kit; provider states no additional Malco evaluation. Kit includes a Turbo Shear, extension bits, hex drivers, ratcheting handle and measuring tape. Graduating classmates receive a hex driver and cap. Shipped through the training organization's address; no cash, wages or employment guarantee. Do not self-nominate through the instructor form.",
+      "recurrenceNote": "Current graduation-based request program; confirm supplies and current terms with the instructor before relying on delivery.",
+      "eligibility": {
+        "citizenship": "U.S. and Canadian training organizations may request awards; no student citizenship condition published.",
+        "age": "No numerical student age limit published.",
+        "source": "https://www.malcotools.com/educators-resources/hvac-head-of-the-class-program/"
+      }
     }
   ],
   "resources": [
@@ -20871,6 +20912,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-30"
       }
+    },
+    {
+      "name": "FlyingForHours · announced 2027 aviation scholarship reopening",
+      "url": "https://www.flyingforhours.com/scholarships",
+      "note": "Applications currently closed; provider says a new application will open in 2027 without an exact date. Lists $1,000 AMT Excellence (General written completed; pursuing Airframe/Powerplant) and $1,000 Service Members (veteran/first responder pursuing pilot or AMT certification), with U.S. citizen/resident conditions. Payment route, full school/degree/prior-degree rules and next application remain unverified. Source for reopening checks, not an available-now award."
     }
   ],
   "notes": [
