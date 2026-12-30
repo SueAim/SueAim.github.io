@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-29",
+  "reviewed": "2026-12-30",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -18753,6 +18753,47 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-29"
       }
+    },
+    {
+      "id": "chime-scholars-foundation-2026-2027",
+      "name": "Chime Scholars Foundation Scholarship · closed-cycle watch",
+      "org": "Chime Scholars Foundation",
+      "url": "https://www.chime.com/about-us/chime-scholars-foundation/students/",
+      "amount": "Up to $5,000 per year · school-paid",
+      "value": 5000,
+      "status": "closed",
+      "deadline": null,
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "school",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": null,
+      "ai": "limited",
+      "kind": "scholarship",
+      "reviewed": "2026-12-30",
+      "added": "2026-12-30",
+      "addedAt": "2026-12-30T13:18:25Z",
+      "provider": "foundation",
+      "relocation": false,
+      "career": "none",
+      "fit": "potential",
+      "recurring": true,
+      "requirements": "All ages; Pell-eligible student and school/program, minimum $2,500 financial need and cumulative GPA 2.5. FAFSA submission summary, transcript and school declaration required. Education: trade/vocational and certificate programs accepted; no completed college degree or current degree enrollment required for that route. Prior bachelor's holders and postgraduate study excluded. No particular certificate major published; individual AIM NJ Pell/program eligibility must be verified.",
+      "note": "2026–27 intake is closed; next opening/deadline unannounced. Checks go directly to the school annually for educational expenses. Annual renewal application required; trade/technical support may continue up to three years, subject to eligibility and enrollment. Chime membership is unnecessary. Sponsor permits AI brainstorming/editing with authentic personal examples. Separate loan-repayment program is not this tuition scholarship; no employment guarantee.",
+      "recurrenceNote": "Renewable annual scholarship with multiple cohorts; no next application dates assumed.",
+      "eligibility": {
+        "citizenship": "Federal Pell Grant eligibility required; verify the applicant's citizenship or eligible-noncitizen status and program. No NJ exclusion published.",
+        "age": "Students of all ages accepted.",
+        "source": "https://www.chime.com/about-us/chime-scholars-foundation/students/"
+      }
     }
   ],
   "resources": [
@@ -20803,6 +20844,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2026-12-29"
       }
+    },
+    {
+      "name": "Davis-Putter Scholarship Fund · certificate and activist education grants",
+      "url": "https://www.davisputter.org/apply/application-information",
+      "note": "Need-based support for students already active in progressive social-change organizing in the U.S.; accredited trade/technical certificate study is expressly included. FAQ also requires college credits, so AIM's nondegree certificate must be confirmed. Prior undergraduate degree holders and graduate students may apply. Annual January–April timeline and a 2027-linked portal appear, but portal access/current round terms could not be verified. Outside confirmed open AIM awards; do not assume a two-year duration or current degree requirement resolves the credit condition."
     }
   ],
   "notes": [
