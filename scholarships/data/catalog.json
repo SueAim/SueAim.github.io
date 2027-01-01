@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2026-12-31",
+  "reviewed": "2027-01-01",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -3347,7 +3347,7 @@
     },
     {
       "value": null,
-      "status": "upcoming",
+      "status": "verify",
       "deadline": "2027-01-14",
       "opens": "2027-01-01",
       "geo": "national",
@@ -3363,7 +3363,7 @@
       "group": null,
       "ai": "unknown",
       "kind": "program",
-      "reviewed": "2026-12-21",
+      "reviewed": "2027-01-01",
       "added": "2026-10-28",
       "provider": "airline",
       "relocation": true,
@@ -3374,7 +3374,7 @@
       "url": "https://piedmont-airlines.com/maintenance/aircraft-maintenance-technician-amt-tuition-payment-program/",
       "amount": "Tuition + tests + tools",
       "requirements": "Partner schools currently listed: PIA Hagerstown, PIA Myrtle Beach and Liberty University. AIM Norfolk and AIM NJ are not on this list. Education: entry to an approved aviation-maintenance program, not a previously completed college degree; prior-degree rules unpublished. Good academic standing, background clearance, A&P certification and employment conditions apply. Requires a different school/program; relocation may be necessary.",
-      "note": "Applications CLOSED today. Spring window January 1–14, 2027; fall window April 1–14, 2027, with no cutoff times published. Applications/instructions appear during each window. School invoices remaining eligible tuition/testing costs after aid; books/nominal fees remain student costs. Required toolbox supplied. Dropout or loss of good standing triggers repayment; confirm full contract obligations. Obtain both A&P ratings within 30 days of graduation and begin work within 90 days; employer failure to hire/start within 90 days after A&P waives repayment. Conditional offer after background clearance; not an AIM NJ tuition award.",
+      "note": "Spring 2027 applications are announced OPEN January 1–14; fall window April 1–14, with no cutoff times published. The linked application download needs access confirmation; follow current provider instructions before preparing a submission. School invoices remaining eligible tuition/testing costs after aid; books/nominal fees remain student costs. Required toolbox supplied. Dropout or loss of good standing triggers repayment; confirm full contract obligations. Obtain both A&P ratings within 30 days of graduation and begin work within 90 days; employer failure to hire/start within 90 days after A&P waives repayment. Conditional offer after background clearance; partner-school pathway, not continuing AIM NJ tuition funding.",
       "benefits": [
         "school",
         "exam",
@@ -3398,7 +3398,10 @@
       "eligibility": {
         "citizenship": "U.S. citizenship and green-card eligibility are unconfirmed. Check the current application or ask the sponsor.",
         "age": "No numerical age limit confirmed. Check the current application."
-      }
+      },
+      "references": [
+        "https://piedmont-airlines.com/wp-content/uploads/2026/12/REC_TPP-Application_Q426_form_12-22-2026.docx"
+      ]
     },
     {
       "value": 5000,
@@ -5543,7 +5546,7 @@
     {
       "geo": "national",
       "states": [],
-      "benefit": "unconfirmed",
+      "benefit": "school",
       "monetaryAward": true,
       "gender": "all",
       "community": [],
@@ -5557,7 +5560,7 @@
       "relocation": false,
       "career": "none",
       "fit": "potential",
-      "reviewed": "2026-10-29",
+      "reviewed": "2027-01-01",
       "added": "2026-10-29",
       "addedAt": "2026-10-29T11:45:22.463Z",
       "recurring": true,
@@ -5577,10 +5580,10 @@
       "amount": "$1,000–$2,500 per term",
       "value": 2500,
       "minValue": 1000,
-      "status": "upcoming",
+      "status": "verify",
       "opensMonth": "2027-01",
-      "requirements": "Survivors of intimate-partner abuse residing in the U.S., including NJ, who are U.S. citizens/permanent residents; separated from the abuser for 1–10 years, with critical financial need. Accredited technical/vocational programs and any major can qualify; for-profit schools are considered at lowest funding priority. Prior degree holders are not automatically excluded; first-undergraduate students receive preference.",
-      "note": "Current fall cycle has ended; provider announces the next January 1–March 1 application window. Confirm 2027 portal availability before applying. Professional and personal recommendations, financial documentation and an academic plan are required. Awards are based on enrollment; payment route needs confirmation. Sensitive personal details go only to the provider, never to this directory.",
+      "requirements": "U.S.-resident survivors of intimate-partner abuse, including NJ, who are U.S. citizens/permanent residents; physically separated from the abuser for 1–10 years, with critical financial need. Accredited technical/vocational programs and any major accepted; for-profit schools receive lowest funding priority. Education: no completed college degree or current degree-program enrollment required for the technical route. Prior degree holders not automatically excluded; first-undergraduate students receive preference.",
+      "note": "Provider publishes a January 1–March 1 cycle, with decisions starting May 31; no cutoff time is published. The application route reaches account sign-in, but the dated 2027 intake inside the account remains unconfirmed. Two recommendations (one professional, one personal), financial documents and academic plan required. Distribution options: direct school payment for cost of attendance, or Charitable Adjunct Assistance paid directly to the student under provider guidelines. Spending reports required before further payments. Submit sensitive details only to the provider.",
       "recurrenceNote": "Published application cycles are August 1–October 1 and January 1–March 1. Opening month is a next-cycle watch, not an open application.",
       "sourceHealth": {
         "state": "unconfirmed",
@@ -5596,7 +5599,11 @@
       "eligibility": {
         "citizenship": "U.S. citizens and lawful permanent residents (green-card holders) may apply.",
         "age": "No numerical age limit confirmed. Check the current application."
-      }
+      },
+      "benefits": [
+        "school",
+        "cash"
+      ]
     },
     {
       "geo": "national",
