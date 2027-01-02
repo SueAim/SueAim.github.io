@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "reviewed": "2027-01-01",
+  "reviewed": "2027-01-02",
   "scope": "New Jersey residents and students attending New Jersey schools; nationwide and international providers accepting NJ applicants",
   "records": [
     {
@@ -6130,16 +6130,16 @@
       }
     },
     {
-      "amount": "$2,202–$2,203 · last published round",
-      "value": 2203,
-      "status": "closed",
-      "deadline": "2026-05-21",
+      "amount": "$1,592–$1,593 per recipient · two awards",
+      "value": 1593,
+      "status": "open",
+      "deadline": "2027-05-01",
       "opens": null,
       "geo": "state",
       "states": [
         "NJ"
       ],
-      "benefit": "unconfirmed",
+      "benefit": "school",
       "gender": "all",
       "community": [],
       "veteran": false,
@@ -6150,7 +6150,7 @@
       "group": null,
       "ai": "unknown",
       "kind": "scholarship",
-      "reviewed": "2026-10-29",
+      "reviewed": "2027-01-02",
       "added": "2026-10-29",
       "provider": "foundation",
       "relocation": false,
@@ -6162,9 +6162,9 @@
       "name": "Dave Russell Memorial Scholarship for Skilled Trades",
       "org": "Russell Family / Bold.org",
       "url": "https://bold.org/scholarships/dave-russell-memorial-scholarship-for-skilled-trades/",
-      "minValue": 2202,
-      "requirements": "NJ resident; high-school senior interested in a trade or current trade-school student. No A&P or university degree requirement stated.",
-      "note": "2026 round awarded; two recipients shared $4,405. Prior 2025 and 2026 rounds are documented. No future opening confirmed; retained only for reopening checks. Short written or video response; payment route needs confirmation.",
+      "minValue": 1592,
+      "requirements": "NJ resident who is a high-school senior interested in trades or a current trade-school student. Education: no completed college degree or current degree-program enrollment required for the trade-school route; no specific trade major or prior-degree exclusion published. Current AIM NJ certificate students can assess this general trade-school award without holding A&P. Enrollment verification required before payment.",
+      "note": "2027 round open: two awards, $1,593 and $1,592; winners announced June 1. Due May 1; no cutoff time/timezone published. Free Bold account required. Respond in 5–500 words or a video of three minutes or less about your trade choice and helping others. Video must use a public YouTube link or a Google Drive link viewable by anyone with the link. Checks normally go to the school for tuition; qualified non-tuition expenses follow provider distribution rules. Under-18 applicants need parental consent. No employment promise.",
       "recurrenceNote": "Provider displays 2025 and 2026 awards. Recheck for future applications; never roll dates forward.",
       "sourceHealth": {
         "state": "unconfirmed",
@@ -6180,7 +6180,11 @@
       "eligibility": {
         "citizenship": "U.S. citizenship and green-card eligibility are unconfirmed. Check the current application or ask the sponsor.",
         "age": "No numerical age limit confirmed. Check the current application."
-      }
+      },
+      "references": [
+        "https://bold.org/scholarship-rules/",
+        "https://bold.org/apply/"
+      ]
     },
     {
       "amount": "Up to $5,000",
@@ -18867,6 +18871,46 @@
         "hiddenReason": null,
         "evaluatedOn": "2027-01-01"
       }
+    },
+    {
+      "id": "teamsters-local-701-scholarship-2027",
+      "name": "Teamsters Local 701 Scholarship Fund · graduating dependents",
+      "org": "Teamsters Local Union 701",
+      "url": "https://www.teamsterslocal701.org/forms/local-701-scholarship-2027.pdf?v=2",
+      "amount": "Amount unpublished",
+      "value": null,
+      "status": "open",
+      "deadline": "2027-03-01",
+      "opens": null,
+      "geo": "national",
+      "states": [],
+      "benefit": "unconfirmed",
+      "monetaryAward": true,
+      "gender": "all",
+      "community": [],
+      "veteran": false,
+      "parent": false,
+      "minAge": null,
+      "maxAge": null,
+      "stage": "student",
+      "group": null,
+      "ai": "unknown",
+      "kind": "scholarship",
+      "reviewed": "2027-01-02",
+      "added": "2027-01-02",
+      "addedAt": "2027-01-02T13:49:42Z",
+      "provider": "association",
+      "relocation": false,
+      "career": "none",
+      "fit": "other-program",
+      "recurring": false,
+      "requirements": "Son, daughter or financial dependent of an active Local 701 member in good standing. Must graduate high school in spring/summer 2027 and plan full-time fall 2027 enrollment at an accredited college, community college, technical school or vocational/trade program. No particular trade major or completed college degree required; prior-degree exclusions unpublished. Separate high-school-entry route, not funding for current AIM NJ students who do not meet this condition.",
+      "note": "Completed mailed application must be postmarked by March 1, 2027; no cutoff time published. Official form requires secondary-school transcript, school recommendation, community character recommendation and an essay of at most 500 words about labor unions. Amount, number of awards, permitted expenses and payment destination are unpublished. Submit directly to the union using its form; no scholarship-linked job benefit.",
+      "eligibility": {
+        "citizenship": "No citizenship or applicant-state restriction published in the checked application; the Local 701 family relationship is mandatory.",
+        "age": "No numerical age limit published; 2027 high-school graduation condition applies.",
+        "source": "https://www.teamsterslocal701.org/forms/local-701-scholarship-2027.pdf?v=2"
+      }
     }
   ],
   "resources": [
@@ -20949,6 +20993,11 @@
         "hiddenReason": null,
         "evaluatedOn": "2027-01-01"
       }
+    },
+    {
+      "name": "First Choice Financial FCU · 2027 member scholarships",
+      "url": "https://www.fcffcu.org/connect/community/scholarships",
+      "note": "Current members in good standing may apply in one category; ten $1,000 awards include two trade-school awards for 2026–27 high-school seniors. Postmark deadline January 30, 2027. Adult Learner route is for college/university study; certificate acceptance needs confirmation. April 23 award meeting/pickup conditions apply. NJ membership and specific school/program fit are not verified; outside confirmed AIM awards."
     }
   ],
   "notes": [
