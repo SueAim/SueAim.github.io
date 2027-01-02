@@ -1,9 +1,89 @@
 {
-  "lastAttempt": "2027-01-01T19:54:50.056590Z",
+  "lastAttempt": "2027-01-02T01:13:52.209271Z",
   "lastSuccessful": "2026-10-28T13:55:45.848501Z",
   "sourcesChecked": 386,
   "sourcesTotal": 417,
   "changes": [
+    {
+      "provider": "Precision Metalforming Association Educational Foundation",
+      "url": "https://www.pma.org/pma-foundation/educational-scholarships/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Military OneSource SpouseWorks · credential funding",
+      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Delta Zeta Foundation",
+      "url": "https://www.deltazeta.org/foundation/your-gifts-at-work/scholarships/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Danish Sisterhood · vocational certificate funding",
+      "url": "https://www.danishsisterhood.org/scholarshipsandgrants",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Chugach Heritage Foundation",
+      "url": "https://www.chugachheritagefoundation.org/scholarships/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Women in Flavor & Fragrance Commerce · scholarships",
+      "url": "https://wffc.org/membership/scholarships/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "The Lisa Michelle Memorial Fund",
+      "url": "https://thelmmfund.org/scholarships/how-to-apply/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "SKILLED Nation",
+      "url": "https://skilled-nation.org/partner/skillednation",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Pioneer Military Credit",
+      "url": "https://pioneermilitarycredit.com/military-spouse-scholarship/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "OBAP",
+      "url": "https://obap.org/outreach-programs/scholarships/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Madison Area AAUW",
+      "url": "https://madisonareaaauw.org/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Mid-Atlantic Construction Safety Council (MACSC)",
+      "url": "https://macsc.org/macsc-foundation-application-tradespeople/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "National Technical Honor Society · technical student scholarships",
+      "url": "https://kb.nths.org/article/scholarships",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Orr Smith / Greater Pike — first responders and their children",
+      "url": "https://greaterpike.org/news/orr-smith-foundation-establishes-scholarship-fund-for-first-responders-and-their-families-at-greater-pike/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "United technician pathways",
+      "url": "https://careers.united.com/us/en/united-pathways",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
+    {
+      "provider": "Beauty Changes Lives · vocational training scholarships",
+      "url": "https://beautychangeslives.org/scholarships-opportunities/",
+      "at": "2027-01-02T01:13:52.209271Z"
+    },
     {
       "provider": "TOPDON Technology USA",
       "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
@@ -98,86 +178,6 @@
       "provider": "Beauty Changes Lives / Borboleta",
       "url": "https://beautychangeslives.org/offer/borboleta-pro-path-esthetics-scholarship/",
       "at": "2027-01-01T19:54:50.056590Z"
-    },
-    {
-      "provider": "Asian Pacific Islander Queer Women & Transgender Community",
-      "url": "https://apiqwtc.org/call-for-applications-2027-apiqwtc-scholarship/",
-      "at": "2027-01-01T19:54:50.056590Z"
-    },
-    {
-      "provider": "EAA Aviation Foundation",
-      "url": "https://www2.eaa.org/eaa/learn-to-fly/scholarships/post-secondary-scholarships",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "W. Wright Foundation",
-      "url": "https://www.wwrightfoundation.org/",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "Women in HVACR",
-      "url": "https://www.womeninhvacr.org/scholarships",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "Union Plus Education Foundation",
-      "url": "https://www.unionplus.org/benefits/education/union-plus-scholarships",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "TOPDON Technology USA",
-      "url": "https://www.topdon.us/pages/techs-of-tomorrow-scholarship",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "Soroptimist",
-      "url": "https://www.soroptimist.org/our-work/live-your-dream-awards/apply-for-the-live-your-dream-awards.html",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "Ronald Reagan Presidential Foundation and Institute / GE Aerospace",
-      "url": "https://www.reaganfoundation.org/education/workforce-readiness-scholarship",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "Public Works Association of New Jersey",
-      "url": "https://www.pwanj.com/scholarships/",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "P.E.O. STAR · high-school-entry scholarship source",
-      "url": "https://www.peointernational.org/educational-support/star-scholarship/eligibility-and-application-process/",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "P.E.O.",
-      "url": "https://www.peointernational.org/educational-support/program-for-continuing-education/eligibility-and-application-process/",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "New Jersey State Elks Association",
-      "url": "https://www.njelks.org/index.php?Itemid=62&id=43&option=com_content&view=category",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "National Women in Roofing — NEWS professional-development scholarship",
-      "url": "https://www.nationalwomeninroofing.org/news-scholarship",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "NAEMT Foundation · EMR/EMT training scholarships",
-      "url": "https://www.naemt.org/about-naemt/naemt-foundation/foundation-scholarships",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "Military OneSource SpouseWorks · credential funding",
-      "url": "https://www.militaryonesource.mil/benefits/spouseworks-scholarship/",
-      "at": "2027-01-01T13:56:45.339418Z"
-    },
-    {
-      "provider": "Metal Supermarkets",
-      "url": "https://www.metalsupermarkets.com/trade-school-scholarship/",
-      "at": "2027-01-01T13:56:45.339418Z"
     }
   ],
   "discovered": [
@@ -252,7 +252,8 @@
     {
       "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/Intern-Co-op---Aircraft-Maintenance-Technician--Fall-2027--_00023974",
       "provider": "Marathon Petroleum",
-      "error": "Page too short to verify content"
+      "error": "HTTP 429",
+      "httpStatus": 429
     },
     {
       "url": "https://pbacharities.wufoo.com/forms/mec6ftc0h09vox/",
